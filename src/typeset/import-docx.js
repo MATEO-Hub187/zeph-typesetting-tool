@@ -215,7 +215,16 @@ function extractTextboxBoxes(rawDoc, out, numMap) {
     // main body parser does, so the naive <w:p> scan below never grabs a stray cell
     // paragraph as if it were top-level box content, and the table itself survives as
     // its own ordered item instead of being silently dropped.
-    const { masked: tbMasked, tables: tbTables } = maskTables(tbm[1]);
+    // A converter (PDF to Word) draws a box as a GROUP of shapes: the label ("IFYAKUCITA 1:")
+    // in one text box, the instructions in the next. When the first text box holds only the
+    // label, the group's other text boxes are the box's body.
+    let tbInner = tbm[1];
+    const labelOnly = (tbInner.match(/<w:p\b/g) || []).length === 1;
+    if (labelOnly) {
+      const more = [...d.matchAll(/<w:txbxContent>([\s\S]*?)<\/w:txbxContent>/g)].slice(1);
+      if (more.length) tbInner += more.map((x) => x[1]).join("");
+    }
+    const { masked: tbMasked, tables: tbTables } = maskTables(tbInner);
     const paras = [...tbMasked.matchAll(/<w:p\b[\s\S]*?<\/w:p>|@@TBL\d+@@/g)]
       .map((p) => p[0].startsWith("@@TBL")
         ? { isTable: true, rows: parseTableRows(tbTables[+p[0].match(/\d+/)[0]]) }
@@ -2149,7 +2158,9 @@ async function importDocx(docxPath, opts = {}) {
       // a PDF comment's pop-up note ("2026-09-11 21:12:36 / ---- / Include …") came across
       // as a text box too: it is a reviewer's note, not book text, so it goes
       // (the reviewer's name may come first: "muson 2026-09-13 08:52:49 ----")
-      if (inner && inner.length && inner.every((x) => /^.{0,40}?\d{4}-\d\d-\d\d \d\d:\d\d:\d\d\s*-{5,}/s.test(txt(x)))) { notes++; i = e; continue; }
+      // (some converters leave the stamp off: the note is then just a long dashed rule and
+      // the reviewer's words under it)
+      if (inner && inner.length && inner.every((x) => /^(?:.{0,40}?\d{4}-\d\d-\d\d \d\d:\d\d:\d\d\s*-{5,}|-{20,})/s.test(txt(x)))) { notes++; i = e; continue; }
       if (inner) { n += inner.length; held.push(inner.join("")); out += (keepArt ? el : "") + `<!--TXBX${held.length - 1}-->`; }
       else out += el;
       i = e;

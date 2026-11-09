@@ -1,0 +1,361 @@
+{
+  "language": "bemba",
+  "localLabels": true,
+  "coversInBook": true,
+  "unwrapTextboxes": true,
+  "tidyConverted": true,
+  "collapseSpaces": true,
+  "editAll": [
+    {
+      "find": "umo mwalasala",
+      "with": "musale"
+    },
+    {
+      "find": "ukulanshanya, Kalemba",
+      "with": "ukulanshanya, kalemba"
+    },
+    {
+      "find": "M Mu mabumba",
+      "with": "Mu mabumba"
+    },
+    {
+      "find": "yakululandafye",
+      "with": "yakulandafye"
+    },
+    {
+      "find": "Calitilica",
+      "with": "ca Litilica"
+    }
+  ],
+  "edit": [
+    {
+      "find": "Imilimo Ya litilica",
+      "with": "Imilimo Ya Litilica"
+    },
+    {
+      "find": "Secondary school mu",
+      "with": "Secondary School mu"
+    },
+    {
+      "find": "kafundhisha",
+      "with": "kafundisha"
+    },
+    {
+      "find": "icitungu ca mikoti.",
+      "with": "Icitungu ca Mikoti."
+    },
+    {
+      "find": "& Public Relations",
+      "with": "na Public Relations"
+    },
+    {
+      "find": "Languages and English",
+      "with": "Languages na mu Cingeleshi"
+    },
+    {
+      "find": "apo bafikile mumasambililo",
+      "with": "apo bafikile mu masambililo"
+    },
+    {
+      "find": "ya ntambi na mikalile.",
+      "with": "ya ntambi na mu mikalile."
+    },
+    {
+      "find": "apo cilingile. Ici cilepilibula",
+      "with": "apo cilingile, ici cilepilibula"
+    },
+    {
+      "find": "mufilangililo mufintu ificitika",
+      "with": "mufilangililo fya fintu ficitika,"
+    },
+    {
+      "find": "na ku ntungulushi shonse",
+      "with": "na kuntungulushi shonse"
+    },
+    {
+      "find": "iciputulwa Icilolekesha",
+      "with": "Iciputulwa Icilolekesha"
+    },
+    {
+      "find": "yaabo nailenga ukuti",
+      "with": "yaabo yalengele ukuti"
+    },
+    {
+      "find": "abantu afikukila",
+      "with": "abantu abafikukila"
+    },
+    {
+      "find": "Ukuanga ubupilibulo bwa litilica bwenu",
+      "with": "Ukupanga ubupilibulo bwa Litilica bwenu"
+    },
+    {
+      "find": "KWAPA MPEELA YA MUTWE",
+      "with": "KWAPAMPELA YA MUTWE"
+    },
+    {
+      "find": "yalipuasnako",
+      "with": "yalipusanako"
+    },
+    {
+      "find": "ifi, Lelo mu",
+      "with": "ifi leelo mu"
+    },
+    {
+      "find": "Utucole,",
+      "with": "Utucooleko,"
+    },
+    {
+      "find": "yacita mubwishika",
+      "with": "yacita mu bwikashi"
+    },
+    {
+      "find": "imisango ya litilica yakulandafye mu cipande",
+      "with": "imisango ya Litilica yakulandafye mu cipande"
+    },
+    {
+      "find": "imisango ya litilica yakukemba",
+      "with": "imisango ya Litilica yakulemba"
+    },
+    {
+      "find": "uyu mutwe, Twalaesha",
+      "with": "uyu mutwe, twalaesha"
+    },
+    {
+      "find": "ubukakankala",
+      "with": "ubukankala"
+    },
+    {
+      "find": "1.Londolola mu miseela",
+      "with": "Londolola mu miseela"
+    },
+    {
+      "find": "amapalanya, Ifiunda,",
+      "with": "amapalanya, ifiunda,"
+    },
+    {
+      "find": "ifyo ilyashi katampa",
+      "with": "ifyo ilyashi litampa"
+    },
+    {
+      "find": "shakufwailamo Umutwe mwilyashi",
+      "with": "shakufwailamo umutwe mwilyashi"
+    },
+    {
+      "find": "ulelandapo. liba lisambililo",
+      "with": "ulelandapo. Liba lisambililo"
+    },
+    {
+      "find": "KWA PA MPELA Y.A MUUTWE",
+      "with": "KWA PA MPELA YA MUTWE"
+    },
+    {
+      "find": "Londololeni ubukankala bwa impika",
+      "with": "Londolola ubukankala bwa impika"
+    },
+    {
+      "find": "na muntu wa bubili",
+      "with": "na umuntu wa bubili"
+    },
+    {
+      "find": "ubusuma bwakumfwika bwino.",
+      "with": "ubusuma ubumfwika mu fyakulya ifyo walya nangu ifyo uleelya."
+    },
+    {
+      "find": "ifishitilwe",
+      "with": "ifishicitilwe"
+    },
+    {
+      "find": "inshila umuntu aleelandilamo.",
+      "with": "icitundu umuntu alelanda."
+    },
+    {
+      "find": "Mulandu  : icilefwaikwa ukucita, ukwishiba mukuleemba",
+      "with": "Umulandu : ilyashi ilyo umusambi aleenekelwa ukubelenga."
+    },
+    {
+      "find": "mumutima nteeka.",
+      "with": "mu mutima-nteeka."
+    },
+    {
+      "find": "Sondwelela  : ukucita icintu icakulekelesha.",
+      "with": "Ukusondwelela : ukupwilikisha umulimo uo ulebomba nangu ilyashi ilyo uleshimika."
+    },
+    {
+      "find": "Tanshi : icakubalilapo",
+      "with": "Intanshi/ Icantanshi : icakubalilapo"
+    },
+    {
+      "find": "ubwishibilo pacintu.",
+      "with": "ubwishibilo pa cintu."
+    }
+  ],
+  "deleteExact": [
+    "nangula ukulanda.",
+    "LITILICA MU CIBEMBA - FOMU 1",
+    "LITILICA MU CIBEMBA - FOMU 1 Intendekelo Yacisambililo Calitilica",
+    "LITILICA MU CIBEMBA - FOMU 1 Imisango Ya Litilica",
+    "INTENDEKELO YA CISAMBILILO CA LITILICA",
+    "IMISANGO YA LITILICA",
+    "IMILIMO YA LITIlLICA",
+    "LITILICA YA KULANDAFYE",
+    "LITILICA YALEMBWA",
+    "IFISOLOBELO FYA MU LITILICA",
+    "ILYASHI: IFISOLOBELO FYA ILYASHI",
+    "ICITABO CA MUSAMBI",
+    "ii",
+    "vi",
+    "vii",
+    "Imisango Ya Litilica",
+    "Litilica Yakulandafye",
+    "Litilica Yalembwa",
+    "Ifisolobelo Fyamulitilica",
+    "Ilyashi: Ifisolobelo Fya Ilyashi",
+    "AYALI MULI ICI CITABO",
+    "Intendekelo Yacisambililo Calitilica"
+  ],
+  "setHeading": [
+    {
+      "find": "UMUTWE: 1.1",
+      "as": "h1",
+      "text": "UMUTWE 1.1: INTENDEKELO YA CISAMBILILO CA LITILICA"
+    },
+    {
+      "find": "UMUTWE: 1.2",
+      "as": "h1",
+      "text": "UMUTWE 1.2: IMISANGO YA LITILICA"
+    },
+    {
+      "find": "UMUTWE 1.3:",
+      "as": "h1",
+      "text": "UMUTWE 1.3: IMILIMO YA LITILICA"
+    },
+    {
+      "find": "UMUTWE 1.4",
+      "as": "h1",
+      "text": "UMUTWE 1.4: LITILICA YA KULANDAFYE"
+    },
+    {
+      "find": "UMUTWE 1.5",
+      "as": "h1",
+      "text": "UMUTWE 1.5: LITILICA YALEMBWA"
+    },
+    {
+      "find": "UMUTWE: 1.6",
+      "as": "h1",
+      "text": "UMUTWE 1.6: IFISOLOBELO FYA MU LITILICA"
+    },
+    {
+      "find": "UMUTWE: 1.7",
+      "as": "h1",
+      "text": "UMUTWE 1.7: ILYASHI: IFISOLOBELO FYA ILYASHI"
+    },
+    {
+      "find": "Imisango ya Litilica yakulandafye",
+      "as": "h3",
+      "all": true
+    },
+    {
+      "find": "Imisango ya Litilica ya Kulemba",
+      "as": "h3",
+      "all": true
+    },
+    {
+      "find": "UBULONDOLOSHI BWA MUTWE UNOONO:",
+      "as": "label",
+      "all": true
+    },
+    {
+      "find": "UBULONDOLOSHI BWA MUTWE UNOONO",
+      "as": "label",
+      "all": true
+    },
+    {
+      "find": "PERMANENT SECRETARY (ADMINISTRATION) MINISTRY OF EDUCATION",
+      "as": "label",
+      "all": true
+    },
+    {
+      "find": "ZAMBIA EDUCATIONAL PUBLISHING HOUSE",
+      "as": "label",
+      "all": true
+    },
+    {
+      "find": "Noriana Muneku (Ms.)",
+      "as": "label",
+      "all": true
+    },
+    {
+      "find": "Beatrice Chirwa (Dr) Board Chairperson",
+      "as": "label",
+      "all": true
+    },
+    {
+      "find": "Agness Mumba Wilkins (PhD)",
+      "as": "label",
+      "all": true
+    },
+    {
+      "find": "Managing Director/Chief Executive Officer ZAMBIA EDUCATIONAL PUBLISHING HOUSE",
+      "as": "label",
+      "all": true
+    },
+    {
+      "find": "IFYAKUICITILA CILA MUSAMBI PA LWAKWE (INDIVIDUAL  EXERCISE)",
+      "as": "label",
+      "text": "UMULIMO",
+      "all": true
+    },
+    {
+      "find": "IFYAKUIBOMBELA CILA MUSAMBI PALWAKWE (INDIVIDUAL  EXERCISE)",
+      "as": "label",
+      "text": "UMULIMO",
+      "all": true
+    },
+    {
+      "find": "IFYAKUICITILA CILA MUSAMBI PALWAKWE (INDIVIDUAL  EXERCISE)",
+      "as": "label",
+      "text": "UMULIMO",
+      "all": true
+    },
+    {
+      "find": "IFYAKUICITILA CILA MUSAMBI PALWAKWE (INDIVIDUAL EXER-CISE)",
+      "as": "label",
+      "text": "UMULIMO",
+      "all": true
+    },
+    {
+      "find": "FYAKUICITILA CILA MUSAMBI PALWAKWE (INDIVIDUAL  EXERCISE)",
+      "as": "label",
+      "text": "UMULIMO",
+      "all": true
+    },
+    {
+      "find": "IFYAKUIBOMBELA CILA MUSAMBI (INDIVIUAL EXERCISE)",
+      "as": "label",
+      "text": "UMULIMO",
+      "all": true
+    },
+    {
+      "find": "UBUPILIBULO BWA MASHIWI YAMO-YAMO",
+      "as": "h1",
+      "text": "UBUPILIBULO BWA MASHIWI YAMO-YAMO AYALI MULI ICI CITABO"
+    },
+    {
+      "find": "IFYABOMFESHIWE PA KULEMBA IFILI MUCITABO",
+      "as": "h1",
+      "text": "IFYABOMFESHIWE PA KULEMBA IFILI MU CITABO"
+    }
+  ],
+  "topSections": "^UMUTWE\\s*:?\\s*1\\.\\d+\\s*:?\\s*$",
+  "tightSection": [
+    {
+      "title": "AMASHIWI YA KUTOTELA",
+      "spacing": "1.1em",
+      "sig": "8mm"
+    }
+  ],
+  "remove": [
+    "IMG-20260201-WA0058.jpg"
+  ],
+  "rejoinSplitBoxes": true
+}

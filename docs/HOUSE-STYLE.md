@@ -146,6 +146,7 @@ off, so a change only touches the books that opt in. Keys:
 |---|---|
 | `setMarker` | force the list marker of a question/answer part (when a diagram throws numbering off) |
 | `unlist` | convert a paragraph the importer mis-parsed as a list item back to a plain paragraph |
+| `rejoinSplitBoxes` | `true`: a PDF-converted book loses an activity box's tail at a page break (the rest of its line and the closing "( … )" note arrive as loose paragraphs after the box). A box not yet ending in its note takes those back; a complete box is left alone |
 | `dropMath` | delete a stray math segment by exact Typst source |
 | `tables` | rebuild a badly-built table as an explicit grid |
 

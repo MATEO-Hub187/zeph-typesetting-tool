@@ -21,6 +21,43 @@ function applyOverrides(blocks, ov) {
     }
     console.log(`   italicSections: ${n} line(s) set in italics`);
   }
+  // rejoinSplitBoxes: true — a manuscript converted from a PDF loses an activity box's tail
+  // when the box crossed a page: the rest of its instruction line and the closing italic
+  // "(Abasambi bafwile …)" note arrive as loose paragraphs right AFTER the box. An activity
+  // whose body does not yet end in its "( … )" note takes those back: lowercase-led
+  // paragraphs are joined onto its last line, and a "( … )" paragraph closes it (set in the
+  // italic note style). A box that already ends in its note is left alone, so a lowercase
+  // paragraph after a complete box (the end of a sentence from elsewhere) is not stolen.
+  if (ov.rejoinSplitBoxes) {
+    const plainOf = (p) => (p.segs || []).map((s) => s.t || "").join("").trim();
+    const isNote = (p) => /^\(.*\)$/s.test(plainOf(p));
+    let n = 0;
+    for (let i = 0; i < blocks.length; i++) {
+      const box = blocks[i];
+      if (!box || box.t !== "activity" || !Array.isArray(box.body) || !box.body.length) continue;
+      let took = false;
+      while (i + 1 < blocks.length) {
+        const next = blocks[i + 1];
+        if (!next || next.t !== "para" || !Array.isArray(next.segs)) break;
+        const last = box.body[box.body.length - 1];
+        if (isNote(last)) break;
+        const text = plainOf(next);
+        if (isNote(next)) {
+          box.body.push({ t: "para", segs: next.segs.map((s) => ({ ...s, it: true, c: "25408F" })) });
+        } else if (/^[a-z]/.test(text) && Array.isArray(last.segs) && last.segs.length) {
+          const a = last.segs.slice(), b2 = next.segs.slice();
+          const tail = a[a.length - 1];
+          a[a.length - 1] = { ...tail, t: String(tail.t || "").replace(/\s+$/, "") };
+          b2[0] = { ...b2[0], t: String(b2[0].t || "").replace(/^\s+/, "") };
+          last.segs = /[.:;!?]$/.test(plainOf({ segs: a })) ? [...last.segs, ...next.segs] : [...a, { ...tail, t: " " }, ...b2];
+        } else break;
+        blocks.splice(i + 1, 1); took = true;
+        if (isNote(box.body[box.body.length - 1])) break;
+      }
+      if (took) n++;
+    }
+    console.log(`   rejoinSplitBoxes: ${n} box(es) given their tail back`);
+  }
   // unbox: ["box title", …] — undo a false exercise/assessment box: a front-matter section
   // such as "3. Assessment Strategies" reads to the box-detector like an assessment and
   // swallows everything after it. Replace the box with a plain heading followed by its
