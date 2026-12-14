@@ -268,7 +268,8 @@ function reorderBackmatter(blocks) {
 // non-empty block" would destroy that section instead of crediting anyone.
 const LAYOUT_CREDIT = "Ng`ambi Teddy (B.Sc)";
 
-function fillLayoutCredit(blocks) {
+function fillLayoutCredit(blocks, creditOverride) {
+  const credit = creditOverride || LAYOUT_CREDIT;   // a book may name its own typesetter ("layoutCredit")
   // Manuscripts word this credit several ways — "Cover and Book Layout:", "Cover
   // designed by:", "Book layout by:", "Design and layout:" — and matching only the
   // first spelling left the credit unfilled on any book using another. The ICT Form 2
@@ -298,7 +299,7 @@ function fillLayoutCredit(blocks) {
       // printed with no label at all.
       const inline = !dotMatch && plain.match(/:\s*(\S.*)$/);
       if (inline && /\p{L}/u.test(inline[1])) {
-        if (inline[1].trim() !== LAYOUT_CREDIT) editBlockText(b, inline[1].trim(), LAYOUT_CREDIT);
+        if (inline[1].trim() !== credit) editBlockText(b, inline[1].trim(), credit);
         return;
       }
       let nameIdx = -1;
@@ -319,8 +320,8 @@ function fillLayoutCredit(blocks) {
         }
       }
       if (nameIdx >= 0) {
-        if (blockPlain(arr[nameIdx]).trim() !== LAYOUT_CREDIT) {
-          setBlockSegs(arr[nameIdx], [{ t: LAYOUT_CREDIT, b: false, it: false, c: null }]);
+        if (blockPlain(arr[nameIdx]).trim() !== credit) {
+          setBlockSegs(arr[nameIdx], [{ t: credit, b: false, it: false, c: null }]);
         }
         // Space the credit from whatever ZEPH statement (publisher block, "First
         // Published by:", …) follows it, unless a blank line already does the job.
@@ -330,7 +331,7 @@ function fillLayoutCredit(blocks) {
         // (now dot-free) label, then a gap so the name never runs straight into
         // whatever follows.
         arr.splice(i + 1, 0,
-          { t: "para", segs: [{ t: LAYOUT_CREDIT, b: false, it: false, c: null }], align: b.align || "center" },
+          { t: "para", segs: [{ t: credit, b: false, it: false, c: null }], align: b.align || "center" },
           { t: "vspace", h: "4mm" });
       }
       return;

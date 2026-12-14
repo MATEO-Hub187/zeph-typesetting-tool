@@ -594,7 +594,7 @@ async function typesetOne(docxPath, themeName) {
   unboldLeadProse(blocks);
   if (!ov.keepActivityWording) ensureOrIndividually(blocks);   // keepActivityWording: a CDC-approved text keeps its own "In groups,"
   normaliseQuestionMarkBold(blocks);
-  fillLayoutCredit(blocks);  // credit the typesetter on the "Cover and Book Layout:" line
+  fillLayoutCredit(blocks, ov.layoutCredit);  // credit the typesetter on the "Cover and Book Layout:" line
   labelIntroductions(blocks);
   boldAuthorNames(blocks);
 
