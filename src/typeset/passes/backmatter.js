@@ -293,6 +293,14 @@ function fillLayoutCredit(blocks) {
       // the name gets inserted as a brand new line below.
       const dotMatch = plain.match(DOTLEADER);
       if (dotMatch) editBlockText(b, dotMatch[0], "");
+      // A label that already carries a name on its own line ("Cover Design: Boykin Kabulo")
+      // is filled in place: adding our name as a separate line below it left that name
+      // printed with no label at all.
+      const inline = !dotMatch && plain.match(/:\s*(\S.*)$/);
+      if (inline && /\p{L}/u.test(inline[1])) {
+        if (inline[1].trim() !== LAYOUT_CREDIT) editBlockText(b, inline[1].trim(), LAYOUT_CREDIT);
+        return;
+      }
       let nameIdx = -1;
       if (!dotMatch) {
         // The name (or a dot-leader placeholder, or someone's self-credit) sits on its

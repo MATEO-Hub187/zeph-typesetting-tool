@@ -6,16 +6,66 @@
   "coverImage": "media/commerce-cover.png",
   "subtopicsRunOn": true,
   "unwrapTextboxes": true,
-  "deleteExact": ["TABLE OF CONTENT", "Commerce Form 1 - Teacher’s Guide", "xii"],
-  "authors": ["Mary Kalesu", "Jason Mashekwa"],
+  "deleteExact": [
+    "TABLE OF CONTENT",
+    "Commerce Form 1 - Teacher’s Guide",
+    "xii"
+  ],
+  "authors": [
+    "Mary Kalesu",
+    "Jason Mashekwa"
+  ],
   "removeRange": [
-    { "from": "Preparing documents used in Home Trade", "to": "THE AUTHORS" }
+    {
+      "from": "Preparing documents used in Home Trade",
+      "to": "THE AUTHORS"
+    }
   ],
   "setHeading": [
-    { "find": "TOPIC 1.1:", "text": "TOPIC 1.1: COMMERCE", "as": "h1", "mergeNext": true },
-    { "find": "TOPIC 1.2:", "text": "TOPIC 1.2: PRODUCTION", "as": "h1", "mergeNext": true },
-    { "find": "TOPIC 1.3:", "text": "TOPIC 1.3: HOME TRADE", "as": "h1", "mergeNext": true },
-    { "find": "TOPIC 4:", "text": "TOPIC 1.4: CONTRACTS", "as": "h1", "mergeNext": true },
-    { "find": "TOPIC 1.5:", "text": "TOPIC 1.5: ENTREPRENEURSHIP", "as": "h1", "mergeNext": true }
+    {
+      "find": "TOPIC 1.1:",
+      "text": "TOPIC 1.1: COMMERCE",
+      "as": "h1",
+      "mergeNext": true
+    },
+    {
+      "find": "TOPIC 1.2:",
+      "text": "TOPIC 1.2: PRODUCTION",
+      "as": "h1",
+      "mergeNext": true
+    },
+    {
+      "find": "TOPIC 1.3:",
+      "text": "TOPIC 1.3: HOME TRADE",
+      "as": "h1",
+      "mergeNext": true
+    },
+    {
+      "find": "TOPIC 4:",
+      "text": "TOPIC 1.4: CONTRACTS",
+      "as": "h1",
+      "mergeNext": true
+    },
+    {
+      "find": "TOPIC 1.5:",
+      "text": "TOPIC 1.5: ENTREPRENEURSHIP",
+      "as": "h1",
+      "mergeNext": true
+    }
+  ],
+  "replaceBlocks": [
+    {
+      "find": "Edited by: Muteletwa Clement Typesetting: Boykin Kabulo",
+      "with": [
+        {
+          "para": "Edited by: Muteletwa Clement",
+          "center": true
+        },
+        {
+          "para": "Typesetting: Ng`ambi Teddy (B.Sc)",
+          "center": true
+        }
+      ]
+    }
   ]
 }
