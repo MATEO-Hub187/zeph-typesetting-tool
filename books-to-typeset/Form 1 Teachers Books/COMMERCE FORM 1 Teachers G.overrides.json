@@ -1,6 +1,8 @@
 {
   "coversInBook": true,
   "straightAuthors": true,
+  "isbn": "978-9982-01-803-6",
+  "barcode": true,
   "coverImage": "media/commerce-cover.png",
   "subtopicsRunOn": true,
   "unwrapTextboxes": true,

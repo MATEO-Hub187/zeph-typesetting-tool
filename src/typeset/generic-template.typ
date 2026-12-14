@@ -1443,7 +1443,39 @@
 // ---- back cover (series): the last page, echoing the front cover's geometry.
 // The ISBN/barcode are added by the press later, so we only RESERVE a clean
 // box for them and otherwise carry the book identity + publisher branding. ----
-#let backcover(lines, logo, isbn) = {
+// EAN-13 barcode (an ISBN-13 is one), drawn as vector bars at 100% magnification (0.33 mm
+// module): quiet zones, the 3 guard patterns, the digits below. `code` is 13 digits.
+#let ean13(code, mod: 0.33mm, h: 16mm) = {
+  let L = ("0001101", "0011001", "0010011", "0111101", "0100011", "0110001", "0101111", "0111011", "0110111", "0001011")
+  let G = ("0100111", "0110011", "0011011", "0100001", "0011101", "0111001", "0000101", "0010001", "0001001", "0010111")
+  let R = ("1110010", "1100110", "1101100", "1000010", "1011100", "1001110", "1010000", "1000100", "1001000", "1110100")
+  let par = ("LLLLLL", "LLGLGG", "LLGGLG", "LLGGGL", "LGLLGG", "LGGLLG", "LGGGLL", "LGLGLG", "LGLGGL", "LGGLGL")
+  let ds = code.clusters().map(int)
+  let p = par.at(ds.at(0))
+  let bits = "101"
+  for i in range(6) { bits += if p.at(i) == "L" { L.at(ds.at(i + 1)) } else { G.at(ds.at(i + 1)) } }
+  bits += "01010"
+  for i in range(6) { bits += R.at(ds.at(i + 7)) }
+  bits += "101"
+  // merge runs of equal modules into single rectangles (no hairline seams between bars)
+  let runs = ()
+  let cur = bits.at(0)
+  let n = 0
+  for c in bits.clusters() {
+    if c == cur { n += 1 } else { runs.push((cur, n)); cur = c; n = 1 }
+  }
+  runs.push((cur, n))
+  let dig = 3.6mm
+  box(width: 113 * mod, height: h + dig)[
+    #place(top + left, dx: 11 * mod, stack(dir: ltr, ..runs.map(r => rect(width: r.at(1) * mod, height: h, fill: if r.at(0) == "1" { black } else { none }, stroke: none))))
+    #set text(font: "Arial", size: 7.5pt, fill: black)
+    #place(top + left, dx: 1 * mod, dy: h - 0.5mm, box(width: 9 * mod, align(right)[#str(ds.at(0))]))
+    #place(top + left, dx: 14 * mod, dy: h + 0.4mm, box(width: 42 * mod, align(center)[#ds.slice(1, 7).map(str).join()]))
+    #place(top + left, dx: 61 * mod, dy: h + 0.4mm, box(width: 42 * mod, align(center)[#ds.slice(7).map(str).join()]))
+  ]
+}
+
+#let backcover(lines, logo, isbn, barcode: false) = {
   // keep the cover palette even in a black-and-white interior (see cover()).
   let T = (..T, primary: T.covPrimary, primary2: T.covPrimary2, accent: T.covAccent, signature: T.covSignature, cyan: T.covCyan, ink: T.covInk, rulec: T.covRulec)
   // ---------- SYLLABUS back cover: solid subject field + a RESERVED white ISBN/barcode
@@ -1510,8 +1542,12 @@
     #place(top + left, polygon(fill: accentc, (176mm, 250mm), (176mm, 215mm), (137mm, 250mm)))
     // ISBN: if known, print it in the box; otherwise reserve the clean box for the
     // press to add the ISBN + barcode at print time.
-    #place(top + center, dy: 150mm, box(width: 60mm, height: 30mm, fill: white, stroke: 0.7pt + luma(60%), radius: 1pt)[
-      #align(center + horizon)[#if isbn != none { text(size: 11pt, weight: "bold", fill: black)[ISBN #isbn] } else { text(size: 8pt, fill: luma(55%))[ISBN & barcode] }]])
+    #place(top + center, dy: 150mm, box(width: 60mm, height: if barcode and isbn != none { 32mm } else { 30mm }, fill: white, stroke: 0.7pt + luma(60%), radius: 1pt)[
+      #align(center + horizon)[#if barcode and isbn != none {
+        text(font: "Arial", size: 8.5pt, weight: "bold", fill: black)[ISBN #isbn]
+        v(1.2mm)
+        ean13(isbn.replace(regex("[^0-9]"), ""))
+      } else if isbn != none { text(size: 11pt, weight: "bold", fill: black)[ISBN #isbn] } else { text(size: 8pt, fill: luma(55%))[ISBN & barcode] }]])
     #place(bottom + center, dy: -12mm, align(center)[
       #if logo != none [ #image("_media/" + logo.file, height: 10mm) #v(2mm) ]
       #text(size: 8.5pt, fill: onfield)[#if T.printedBy != "" { T.printedBy } else [Printed by]] #linebreak()

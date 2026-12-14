@@ -840,6 +840,8 @@ async function typesetOne(docxPath, themeName) {
 
   // An ISBN supplied in the overrides is shown on the covers (no barcode).
   if (ov.isbn) for (const b of blocks) if (b.t === "cover" || b.t === "backcover") b.isbn = ov.isbn;
+  // "barcode": true — draw the ISBN's EAN-13 barcode (the ISBN above it) in the back cover's white box
+  if (ov.isbn && ov.barcode) for (const b of blocks) if (b.t === "backcover") b.barcode = true;
 
   // Workspace for the compiler: a temp dir holding a _media/ subfolder so the
   // imported images resolve. The template is inlined, so no other files needed.

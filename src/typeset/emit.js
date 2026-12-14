@@ -229,7 +229,7 @@ function emit(blocks) {
       // paragraph gap for the blocks that follow (tightSection; see typeset-docx.js)
       case "parspacing": out += `#set par(spacing: ${b.v})\n`; break;
       case "signature": out += `#signature(${arr(b.lines, (l) => `(text: ${S(l.text)}, bold: ${l.bold ? "true" : "false"})`)})\n`; break;
-      case "backcover": out += `#backcover(${strArr(b.lines || [])}, ${b.logo ? `(file: ${S(b.logo.file)})` : "none"}, ${b.isbn ? S(b.isbn) : "none"})\n`; break;
+      case "backcover": out += `#backcover(${strArr(b.lines || [])}, ${b.logo ? `(file: ${S(b.logo.file)})` : "none"}, ${b.isbn ? S(b.isbn) : "none"}${b.barcode ? ", barcode: true" : ""})\n`; break;
       case "h1": {
         const m = b.text.match(TOPIC_RE);
         if (m) out += `#topicbanner(${S(m[1].replace(/\.+$/, ""))}, ${S(m[2].trim())}, ${S(b.text)})\n`;
