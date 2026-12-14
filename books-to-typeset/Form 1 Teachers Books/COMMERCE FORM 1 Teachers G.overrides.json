@@ -85,5 +85,46 @@
     }
   ],
   "joinSplitTables": true,
-  "referencesInPlace": true
+  "referencesInPlace": true,
+  "tableWidths": [
+    {
+      "find": "Developing suitable business idea",
+      "widths": [
+        0.85,
+        1.6,
+        1.6,
+        2.1,
+        2.8,
+        2.1,
+        2.6
+      ]
+    }
+  ],
+  "editCell": [
+    {
+      "find": "Specific Com-\npetences",
+      "with": "Specific Competences",
+      "bold": true
+    },
+    {
+      "find": "ENTREPRE-NEURSHIP",
+      "with": "ENTREPRENEURSHIP"
+    },
+    {
+      "find": "busi-ness",
+      "with": "business"
+    },
+    {
+      "find": "Princi-ples",
+      "with": "Principles"
+    },
+    {
+      "find": "Oppor-tunities",
+      "with": "Opportunities"
+    },
+    {
+      "find": "Plan-ning",
+      "with": "Planning"
+    }
+  ]
 }
