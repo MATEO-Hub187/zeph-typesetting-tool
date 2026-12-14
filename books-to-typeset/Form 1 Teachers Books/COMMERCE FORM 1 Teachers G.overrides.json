@@ -1,6 +1,7 @@
 {
   "coversInBook": true,
   "straightAuthors": true,
+  "coverImage": "media/commerce-cover.png",
   "subtopicsRunOn": true,
   "unwrapTextboxes": true,
   "deleteExact": ["TABLE OF CONTENT", "Commerce Form 1 - Teacher’s Guide", "xii"],
