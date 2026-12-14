@@ -73,5 +73,15 @@
     {
       "find": "Deputy Head at Mapalo"
     }
+  ],
+  "mdReplaceExact": [
+    {
+      "find": "Mary Kalesu holds a Masters in Computer Science, a Bachelor’s Degree in Education and a Diploma in Education. She is an accomplished teacher having saved the Ministry of Education for over 24 years. She currently saves as Head of Department – Business Studies and Finance at Malasha Secondary School in Ndola.",
+      "with": "**Mary Kalesu** holds a Masters in Computer Science, a Bachelor’s Degree in Education and a Diploma in Education. She is an accomplished teacher having served the Ministry of Education for over 24 years. She currently serves as Head of Department – Business Studies and Finance at Malasha Secondary School in Ndola."
+    },
+    {
+      "find": "Jason Mashekwa holds Masters of Education (ICU), Bachelor of Arts in Education (Kwame Nkrumah University), Diploma in Education (Nkrumah College of Education), ZDA, FIA, Cert. in Clearing, Forwarding and Shipping Management and Cert. in Computer Studies. He is an accomplished author, having authored more than 20 academic books. He currently saves as Deputy Head at Mapalo",
+      "with": "**Jason Mashekwa** holds Masters of Education (ICU), Bachelor of Arts in Education (Kwame Nkrumah University), Diploma in Education (Nkrumah College of Education), ZDA, FIA, Cert. in Clearing, Forwarding and Shipping Management and Cert. in Computer Studies. He is an accomplished author, having authored more than 20 academic books. He currently serves as Deputy Head at Mapalo"
+    }
   ]
 }
