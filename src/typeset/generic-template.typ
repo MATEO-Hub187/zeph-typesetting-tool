@@ -1444,7 +1444,7 @@
 // The ISBN/barcode are added by the press later, so we only RESERVE a clean
 // box for them and otherwise carry the book identity + publisher branding. ----
 // EAN-13 barcode (an ISBN-13 is one), drawn as vector bars at 100% magnification (0.33 mm
-// module): quiet zones, the 3 guard patterns, the digits below. `code` is 13 digits.
+// module): quiet zones and the 3 guard patterns; no digits under it (the ISBN is printed above). `code` is 13 digits.
 #let ean13(code, mod: 0.33mm, h: 16mm) = {
   let L = ("0001101", "0011001", "0010011", "0111101", "0100011", "0110001", "0101111", "0111011", "0110111", "0001011")
   let G = ("0100111", "0110011", "0011011", "0100001", "0011101", "0111001", "0000101", "0010001", "0001001", "0010111")
@@ -1465,13 +1465,9 @@
     if c == cur { n += 1 } else { runs.push((cur, n)); cur = c; n = 1 }
   }
   runs.push((cur, n))
-  let dig = 3.6mm
-  box(width: 113 * mod, height: h + dig)[
+  // (no digits under the bars: the ISBN is printed above them)
+  box(width: 113 * mod, height: h)[
     #place(top + left, dx: 11 * mod, stack(dir: ltr, ..runs.map(r => rect(width: r.at(1) * mod, height: h, fill: if r.at(0) == "1" { black } else { none }, stroke: none))))
-    #set text(font: "Arial", size: 7.5pt, fill: black)
-    #place(top + left, dx: 1 * mod, dy: h - 0.5mm, box(width: 9 * mod, align(right)[#str(ds.at(0))]))
-    #place(top + left, dx: 14 * mod, dy: h + 0.4mm, box(width: 42 * mod, align(center)[#ds.slice(1, 7).map(str).join()]))
-    #place(top + left, dx: 61 * mod, dy: h + 0.4mm, box(width: 42 * mod, align(center)[#ds.slice(7).map(str).join()]))
   ]
 }
 
