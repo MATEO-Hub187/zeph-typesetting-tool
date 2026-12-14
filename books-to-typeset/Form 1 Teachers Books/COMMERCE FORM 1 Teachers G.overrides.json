@@ -68,5 +68,10 @@
       ]
     }
   ],
-  "layoutCredit": "Matthews Banda"
+  "layoutCredit": "Matthews Banda",
+  "mergePara": [
+    {
+      "find": "Deputy Head at Mapalo"
+    }
+  ]
 }
