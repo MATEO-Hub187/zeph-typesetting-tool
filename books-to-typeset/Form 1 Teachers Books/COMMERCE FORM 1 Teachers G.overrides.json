@@ -98,6 +98,15 @@
         2.1,
         2.6
       ]
+    },
+    {
+      "find": "Facilitate the presentations from different groups",
+      "widths": [
+        1.25,
+        3,
+        1.55,
+        1.8
+      ]
     }
   ],
   "editCell": [
@@ -125,6 +134,66 @@
     {
       "find": "Plan-ning",
       "with": "Planning"
+    },
+    {
+      "find": "INTRODUC-TION",
+      "with": "INTRODUCTION"
+    },
+    {
+      "find": "DEVELOP-MENT",
+      "with": "DEVELOPMENT"
+    },
+    {
+      "find": "presen-tations",
+      "with": "presentations"
+    },
+    {
+      "find": "ques-tions",
+      "with": "questions"
+    },
+    {
+      "find": "inter-ests",
+      "with": "interests"
+    },
+    {
+      "find": "sugges-tions",
+      "with": "suggestions"
+    },
+    {
+      "find": "expe-riences",
+      "with": "experiences"
+    },
+    {
+      "find": "tech-nologies",
+      "with": "technologies"
+    },
+    {
+      "find": "opportuni-ties",
+      "with": "opportunities"
+    },
+    {
+      "find": "con-ferences",
+      "with": "conferences"
+    },
+    {
+      "find": "an-swering",
+      "with": "answering"
+    },
+    {
+      "find": "ASSESS-MENT",
+      "with": "ASSESSMENT"
+    },
+    {
+      "find": "CONCLU-SION",
+      "with": "CONCLUSION"
+    },
+    {
+      "find": "under-standing",
+      "with": "understanding"
+    },
+    {
+      "find": "ASSESMENT",
+      "with": "ASSESSMENT"
     }
   ]
 }
