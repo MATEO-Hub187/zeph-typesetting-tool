@@ -173,6 +173,14 @@ function reorderBackmatter(blocks) {
 
   // Case 1: Standalone References heading block
   let refIdx = blocks.findIndex((b) => b && (b.t === "h1" || b.t === "h2" || b.t === "head" || b.t === "label" || b.t === "para") && /^references\b/i.test(getText(b).trim()));
+  // (a Heading-2 "References:" inside a lesson plan or an activity is NOT the book's references
+  // section: a real list runs a short way to the next h1, but this would sweep most of the book
+  // to the back — leave it where it is)
+  if (refIdx >= 0 && blocks[refIdx].t === "h2") {
+    let e = refIdx + 1;
+    while (e < blocks.length && blocks[e].t !== "h1" && !/^GLOSSARY\b/i.test(getText(blocks[e]).trim())) e++;
+    if (e - refIdx > blocks.length * 0.4) refIdx = -1;
+  }
   if (refIdx >= 0) {
     refHeader = { t: "h1", text: "REFERENCES" };
     let j = refIdx + 1;

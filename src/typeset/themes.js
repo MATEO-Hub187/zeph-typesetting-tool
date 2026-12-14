@@ -287,6 +287,9 @@ const THEMES = {
   art:       zeph({ subject: "Art and Design",     signature: "e08a2f", primary: "b5451f", primary2: "d97b3f", accent: "2f9e8c", cyan: "2f9e8c", tocUnitsOnly: true }),
   // Geography — an "atlas" palette: deep map-green land, ochre contour-line
   // accent, and map-water blue. Form 2 gets its own cartographic cover + header.
+  // Commerce (Form 1-4): a business blue with a gold accent and a teal third colour, clear of
+  // geography's green and travel's teal.
+  commerce:  zeph({ subject: "Commerce", signature: "1f4e8c", primary: "1f4e8c", primary2: "3b7bc4", accent: "e0a32e", cyan: "2fa39a" }),
   geography: zeph({ subject: "Geography",          signature: "18704a", primary: "18704a", primary2: "2a9668", accent: "d98a2b", cyan: "2b7fb8", coverStyle: "form2" }),
   // Agricultural Science (Form 1) — a "harvest" palette: olive-leaf green primary with
   // a wheat-gold accent and a rain-blue third colour, kept clear of geography's deep map
@@ -391,6 +394,7 @@ function autoTheme(name) {
   if (/travel|tourism/i.test(name)) return "travel";
   if (/art\s*(and|&|,)?\s*(design|crafts?)|art\s+and\s+design/i.test(name)) return "art";
   if (/geograph/i.test(name)) return "geography";
+  if (/commerce/i.test(name)) return "commerce";
   if (/musical\s*arts?/i.test(name)) return "musicalarts";
   if (/agricultur/i.test(name)) return "agriculture";
   if (/food\s*(and|&)?\s*nutrition|nutrition/i.test(name)) return "foodnutrition";

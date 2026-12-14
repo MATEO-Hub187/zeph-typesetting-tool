@@ -123,7 +123,9 @@ function applySeriesFront(blocks, { numberLessons = true, fmSpacing = "1.9em" } 
   let b = blocks.map((x, i) =>
     (firstUnit0 < 0 || i < firstUnit0) && !x.noPromote &&
     (x.t === "label" || x.t === "head" || x.t === "h2" || x.t === "h3" || x.t === "listitem" || x.t === "para") &&
-    (FM.test(fmText(x)) || lexFront(x))
+    // (a heading is short: a long "General Competences: analytical thinking, critical thinking, …"
+    // line from a sample lesson plan is body text that merely starts like one)
+    ((FM.test(fmText(x)) && fmText(x).length <= 80) || lexFront(x))
       ? { t: "h1", text: fmText(x) } : x);
   // we place our own table of contents, so drop any auto/imported one
   b = b.filter((x) => x.t !== "toc");
