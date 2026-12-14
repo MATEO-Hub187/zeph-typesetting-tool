@@ -636,7 +636,7 @@ async function typesetOne(docxPath, themeName) {
   // Group each lesson's header metadata into one distinct 14pt panel (Teacher's Guide).
   if (ov.polish) blocks = groupLessonMeta(blocks);
   reorderFrontmatter(blocks);   // house-style front-matter order (see the function)
-  reorderBackmatter(blocks);
+  reorderBackmatter(blocks, { referencesInPlace: !!ov.referencesInPlace });
 
   // Primary Learner's Books drop the teacher/curriculum scaffolding (Sub-Topics,
   // Specific Competences, Acronyms, Glossary, List of Figures, References). Gated on the

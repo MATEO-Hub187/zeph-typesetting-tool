@@ -83,5 +83,7 @@
       "find": "Jason Mashekwa holds Masters of Education (ICU), Bachelor of Arts in Education (Kwame Nkrumah University), Diploma in Education (Nkrumah College of Education), ZDA, FIA, Cert. in Clearing, Forwarding and Shipping Management and Cert. in Computer Studies. He is an accomplished author, having authored more than 20 academic books. He currently saves as Deputy Head at Mapalo",
       "with": "**Jason Mashekwa** holds Masters of Education (ICU), Bachelor of Arts in Education (Kwame Nkrumah University), Diploma in Education (Nkrumah College of Education), ZDA, FIA, Cert. in Clearing, Forwarding and Shipping Management and Cert. in Computer Studies. He is an accomplished author, having authored more than 20 academic books. He currently serves as Deputy Head at Mapalo"
     }
-  ]
+  ],
+  "joinSplitTables": true,
+  "referencesInPlace": true
 }

@@ -158,7 +158,7 @@ function formatGlossary(blocks) {
   }
 }
 
-function reorderBackmatter(blocks) {
+function reorderBackmatter(blocks, { referencesInPlace = false } = {}) {
   const getText = (b) => {
     if (!b) return "";
     if (typeof b === "string") return b;
@@ -176,6 +176,9 @@ function reorderBackmatter(blocks) {
   // (a Heading-2 "References:" inside a lesson plan or an activity is NOT the book's references
   // section: a real list runs a short way to the next h1, but this would sweep most of the book
   // to the back — leave it where it is)
+  // referencesInPlace (book override): the manuscript's only "References:" heading is a sub-heading
+  // of a sample lesson plan, not the book's references section — never move it
+  if (referencesInPlace) refIdx = -1;
   if (refIdx >= 0 && blocks[refIdx].t === "h2") {
     let e = refIdx + 1;
     while (e < blocks.length && blocks[e].t !== "h1" && !/^GLOSSARY\b/i.test(getText(blocks[e]).trim())) e++;
