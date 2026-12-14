@@ -1194,7 +1194,7 @@
         // little — one long line ran off the band and under the ZEPH logo)
         #let many = byline.len() > 3
         #let half = calc.ceil(byline.len() / 2)
-        #place(top + center, dy: if many { 199mm } else { 201mm }, rotate(-2deg, reflow: false, box(fill: T.primary, inset: (x: 15pt, y: if many { 5pt } else { 8pt }), radius: 4pt)[
+        #place(top + center, dy: if many { 199mm } else { 201mm }, rotate(if T.at("authorsTilt", default: true) { -2deg } else { 0deg }, reflow: false, box(fill: T.primary, inset: (x: 15pt, y: if many { 5pt } else { 8pt }), radius: 4pt)[
           #set par(leading: 0.45em)
           #align(center)[#text(fill: white, weight: "bold", size: if many { 10pt } else { 12pt }, tracking: 0.3pt)[#if many [#byline.slice(0, half).join("   •   ") \ #byline.slice(half).join("   •   ")] else [#byline.join("   •   ")]]]]))
       ]

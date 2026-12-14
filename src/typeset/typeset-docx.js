@@ -1021,6 +1021,8 @@ async function typesetOne(docxPath, themeName) {
   }
   if (ov.captionSize) themeOverrides.capSize = ov.captionSize;
   // "boxStripe": false — plain tinted activity/exercise/assessment boxes, no thick left border
+  // "straightAuthors": true — the authors name tag on the front cover sits level instead of tilted 2°
+  if (ov.straightAuthors) themeOverrides.authorsTilt = false;
   if (ov.boxStripe === false) themeOverrides.boxStripe = false;   // e.g. "12pt" (see capsz in the template)
   // The colours the AUTHOR gave text runs in the manuscript (a blue sub-topic line, a red
   // word) print black in a black-and-white book: nothing in it is coloured. White text is

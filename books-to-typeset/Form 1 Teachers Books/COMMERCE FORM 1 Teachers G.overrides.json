@@ -1,5 +1,6 @@
 {
   "coversInBook": true,
+  "straightAuthors": true,
   "subtopicsRunOn": true,
   "unwrapTextboxes": true,
   "deleteExact": ["TABLE OF CONTENT", "Commerce Form 1 - Teacher’s Guide", "xii"],
