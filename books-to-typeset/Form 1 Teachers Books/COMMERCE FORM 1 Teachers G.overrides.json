@@ -84,6 +84,12 @@
       "find": "Edited by: Muteletwa Clement Typesetting: Boykin Kabulo",
       "with": [
         {
+          "raw": {
+            "t": "vspace",
+            "h": "3.5mm"
+          }
+        },
+        {
           "para": "Edited by: Muteletwa Clement",
           "center": true
         },
