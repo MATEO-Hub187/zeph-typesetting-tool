@@ -1442,6 +1442,20 @@ function applyOverrides(blocks, ov) {
     }
     if (!done) console.warn("!  boldFind not matched:", bf.find);
   }
+  // boldLines: ["exact block text", …] — set EVERY block whose whole trimmed plain text equals
+  // the entry in bold (all matches, not just the first). For a sub-heading the manuscript left
+  // in regular weight while its siblings ("1. Production" / "3. Distribution") are bold, e.g.
+  // the numbered sub-heads of an answer key. Tree-aware like boldFind; maths runs untouched.
+  for (const bl of ov.boldLines || []) {
+    let n = 0;
+    const target = bl.replace(/\s+/g, " ").trim();
+    for (const b of flat) {
+      if (!b.segs || blockPlain(b).replace(/\s+/g, " ").trim() !== target) continue;
+      for (const s of b.segs) if (!s.m) s.b = true;
+      n++;
+    }
+    if (!n) console.warn("!  boldLines not matched:", bl.slice(0, 50));
+  }
   // stripUnderline: ["exact block text", …] — remove the underline decoration from every
   // run of any block whose trimmed plain text equals the entry. Tree-aware (reaches box/
   // activity/exercise bodies). Use where the manuscript underlined a line that should not
