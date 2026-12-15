@@ -396,7 +396,7 @@
       "end": true
     },
     {
-      "find": " single disease or localized drought",
+      "find": " single disease or localised drought",
       "end": true
     },
     {
@@ -625,6 +625,14 @@
     {
       "find": "judgment",
       "with": "judgement"
+    },
+    {
+      "find": "conceptualizing",
+      "with": "conceptualising"
+    },
+    {
+      "find": "texturizing",
+      "with": "texturising"
     }
   ],
   "splitBefore": [
@@ -642,7 +650,7 @@
     "Stalling Design: Smartphone Sales",
     "European Market Trade-Advertising Strategy",
     "The Concept of Trade Advertising",
-    "Digitizing the Wholesale Catalogue via E-Commerce",
+    "Digitising the Wholesale Catalogue via E-Commerce",
     "As the “Mbasela Baker,” I would:",
     "Develop a Marketing Plan for a New Product or Service:",
     "Conduct a Feasibility Study on Starting a Small-Scale Enterprise in Zambia:",
@@ -671,13 +679,13 @@
     "Farming Community Assessment",
     "Replaced Manual Kneading",
     "Software Used to Track Inventory",
-    "How Computerized Ovens Improve Quality",
+    "How Computerised Ovens Improve Quality",
     "Why ERP Software Helps Reduce Waste",
     "Role of CAD in Packaging",
     "Tool to Standardise Cake Size",
     "Automation for Cassava Processing",
     "How Mobile Payment Improves Cash Flow",
-    "Manual vs. Computerized Ovens",
+    "Manual vs. Computerised Ovens",
     "Effect on Worker Skill Requirements",
     "How Digital Marketing Connects Production to Consumer",
     "Evaluation: “Technology reduces employment in production.”",
@@ -953,6 +961,78 @@
     {
       "from": "M2DURATION",
       "to": "M2 DURATION"
+    },
+    {
+      "from": "entraliz",
+      "to": "entralis"
+    },
+    {
+      "from": "omputeriz",
+      "to": "omputeris"
+    },
+    {
+      "from": "igitiz",
+      "to": "igitis"
+    },
+    {
+      "from": "ncentiviz",
+      "to": "ncentivis"
+    },
+    {
+      "from": "rioritiz",
+      "to": "rioritis"
+    },
+    {
+      "from": "uthoriz",
+      "to": "uthoris"
+    },
+    {
+      "from": "apitaliz",
+      "to": "apitalis"
+    },
+    {
+      "from": "ategoriz",
+      "to": "ategoris"
+    },
+    {
+      "from": "iviliz",
+      "to": "ivilis"
+    },
+    {
+      "from": "ertiliz",
+      "to": "ertilis"
+    },
+    {
+      "from": "ormaliz",
+      "to": "ormalis"
+    },
+    {
+      "from": "ocaliz",
+      "to": "ocalis"
+    },
+    {
+      "from": "onetiz",
+      "to": "onetis"
+    },
+    {
+      "from": "otoriz",
+      "to": "otoris"
+    },
+    {
+      "from": "ptimiz",
+      "to": "ptimis"
+    },
+    {
+      "from": "asteuriz",
+      "to": "asteuris"
+    },
+    {
+      "from": "ersonaliz",
+      "to": "ersonalis"
+    },
+    {
+      "from": "aralyz",
+      "to": "aralys"
     }
   ],
   "tables": [
@@ -1000,6 +1080,9 @@
       "scope": [
         "Secondhand school shoes – K50"
       ]
+    },
+    {
+      "find": "To stand out against established competitors like Shoprite and Pick n Pay,"
     }
   ]
 }
