@@ -1459,6 +1459,38 @@ function applyOverrides(blocks, ov) {
     }
     if (!n) console.warn("!  boldLines not matched:", bl.slice(0, 50));
   }
+  // uniformMarkers: true — a list marker takes the weight of its item's first run, so a run of
+  // numbered items where only SOME start with bold text shows a mix of bold and plain numerals
+  // (1. 2. bold, 3. plain, 4. bold). Within each run of consecutive items of the same marker
+  // kind (1. 2. / a. b. / i. ii.) and nesting level, give every marker the run's majority
+  // weight (a tie goes bold). Item text is untouched; bullets are ignored.
+  if (ov.uniformMarkers) {
+    const kind = (m, prev) => /^\d+(\.\d+)*\.?$/.test(m) ? "d" : /^[a-z]\.$/.test(m) && !(/^(i|v|x)\.$/.test(m) && prev !== "h") ? "l" : /^[ivx]+\.$/.test(m) ? "r" : "";
+    let runs = new Map(), prevLetter = "";
+    const close = () => {
+      for (const items of runs.values()) {
+        if (items.length < 2) continue;
+        const nb = items.filter((x) => x.bold).length;
+        if (nb === 0 || nb === items.length) continue;
+        const mb = nb * 2 >= items.length;
+        for (const x of items) x.b.markerBold = mb;
+      }
+      runs = new Map();
+    };
+    for (const b of flat) {
+      if (b.t !== "listitem") { close(); continue; }
+      const m = String(b.marker || "•");
+      if (m === "•") continue;
+      const k = kind(m, prevLetter);
+      if (!k) continue;
+      if (k === "l") prevLetter = m[0]; else if (k === "d") prevLetter = "";
+      const key = k + (b.nest || 1);
+      const first = (b.segs || []).find((x) => String(x.t || "").trim() !== "");
+      if (!runs.has(key)) runs.set(key, []);
+      runs.get(key).push({ b, bold: !!(first && first.b) });
+    }
+    close();
+  }
   // stripUnderline: ["exact block text", …] — remove the underline decoration from every
   // run of any block whose trimmed plain text equals the entry. Tree-aware (reaches box/
   // activity/exercise bodies). Use where the manuscript underlined a line that should not

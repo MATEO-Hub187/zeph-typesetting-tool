@@ -268,7 +268,7 @@ function emit(blocks) {
       case "numbond": out += `#numbond(${S(b.whole)}, ${S(b.a)}, ${S(b.b)})\n`; break;
       case "vspace": out += `#v(${b.h || "6mm"})\n`; break;
       case "listitem": {
-        const li = `#listitem(${segArr(b.segs)}, ${S(b.marker || "•")}${b.sylIndent ? ", indent: true" : ""}${b.nest ? `, lvl: ${b.nest}` : ""})\n`;
+        const li = `#listitem(${segArr(b.segs)}, ${S(b.marker || "•")}${b.sylIndent ? ", indent: true" : ""}${b.nest ? `, lvl: ${b.nest}` : ""}${b.markerBold === undefined ? "" : `, mb: ${b.markerBold}`})\n`;
         // an item that OPENS a deeper list ("(i) Kafundisha" over its bullets) stays with
         // its first sub-item instead of being left alone at the foot of a page
         const nx = blocks[bi + 1];

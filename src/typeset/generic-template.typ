@@ -1949,9 +1949,9 @@
   ("frac(" in s.at("t", default: "")) or ("mat(" in s.at("t", default: "")) or
   ("sqrt(" in s.at("t", default: "")) or ("root(" in s.at("t", default: "")) or
   ("binom(" in s.at("t", default: ""))))
-#let listitem(ss, marker, indent: false, lvl: 0) = {
+#let listitem(ss, marker, indent: false, lvl: 0, mb: auto) = {
   // `indent` pushes a bullet in a numbered syllabus section under its heading text.
-  if indent { return pad(left: 7mm, listitem(ss, marker)) }
+  if indent { return pad(left: 7mm, listitem(ss, marker, mb: mb)) }
   // `lvl` (lesson-plan lists): nest the item under its label (1) or under a numbered
   // step (2), with a fixed-width marker column so every item's text starts in line.
   if lvl > 0 {
@@ -1969,7 +1969,8 @@
   // stray bold to remove. Match the marker's weight to the item's own first run
   // instead of forcing bold, so it always agrees with its text.
   let firstseg = ss.find(s => s.t.trim() != "")
-  let contentBold = firstseg != none and firstseg.at("b", default: false)
+  // `mb` (override `uniformMarkers`) forces the marker weight so a list shows one weight.
+  let contentBold = if mb != auto { mb } else { firstseg != none and firstseg.at("b", default: false) }
   grid(columns: (auto, 1fr), column-gutter: 7pt, align: (left + top, left + top),
     text(fill: if isbullet { iaccent2 } else { T.primary }, weight: if isbullet { "regular" } else if contentBold { "bold" } else { "regular" })[#marker],
     par[#segs(ss)])
