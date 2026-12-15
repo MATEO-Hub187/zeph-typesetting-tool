@@ -523,6 +523,10 @@
           "marker": "v."
         }
       ]
+    },
+    {
+      "find": "End of Topic Test: TOPIC 5 – ENTREPRENEURSHIP",
+      "with": []
     }
   ],
   "layoutCredit": "Matthews Banda",
@@ -1359,6 +1363,45 @@
     },
     {
       "find": "To stand out against established competitors like Shoprite and Pick n Pay,"
+    },
+    {
+      "find": "Specific Problem:"
+    },
+    {
+      "find": "Self-Reliance Definition:"
+    },
+    {
+      "find": "Decision Evaluation:"
+    },
+    {
+      "find": "Youths Employed:"
+    },
+    {
+      "find": "Non-Monetary Improvements:"
+    },
+    {
+      "find": "Micro-Business Role Creation:"
+    },
+    {
+      "find": "Economic Breakdown of 25 Jobs:"
+    },
+    {
+      "find": "Lower Taxes Policy Evaluation:"
+    },
+    {
+      "find": "Materials Used:"
+    },
+    {
+      "find": "Exact Problem Solved:"
+    },
+    {
+      "find": "Standard Business vs. Innovative Startup:"
+    },
+    {
+      "find": "Sustainability Assessment:"
+    },
+    {
+      "find": "Household Tool Invention:"
     }
   ],
   "unbold": [
