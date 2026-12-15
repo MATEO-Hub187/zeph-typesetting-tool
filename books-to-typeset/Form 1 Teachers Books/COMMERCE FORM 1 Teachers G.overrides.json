@@ -480,6 +480,27 @@
           "marker": "iii."
         }
       ]
+    },
+    {
+      "find": "1. Legal Description of the Incapacity",
+      "with": [
+        {
+          "listitem": "**Legal Description of the Incapacity**",
+          "marker": "i."
+        }
+      ]
+    },
+    {
+      "find": "Incapacitated at Formation vs. Subsequent Insanity Incapacitated at Formation:",
+      "with": [
+        {
+          "listitem": "**Incapacitated at Formation vs. Subsequent Insanity**",
+          "marker": "iii."
+        },
+        {
+          "head": "Incapacitated at Formation:"
+        }
+      ]
     }
   ],
   "layoutCredit": "Matthews Banda",
@@ -1232,6 +1253,14 @@
     {
       "from": "partnership firm instantly",
       "to": "partnership firm instantly."
+    },
+    {
+      "from": "due to subsequent physical or mental incapacity",
+      "to": "due to subsequent physical or mental incapacity."
+    },
+    {
+      "from": "immediate frustration and automatic discharge",
+      "to": "immediate frustration and automatic discharge."
     }
   ],
   "tables": [
