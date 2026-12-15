@@ -153,68 +153,23 @@
     },
     {
       "find": "Soap (K20)•  Chitenge material (K40)",
-      "with": [
-        {
-          "listitem": "Soap (K20)",
-          "marker": "•"
-        },
-        {
-          "listitem": "Chitenge material (K40)",
-          "marker": "•"
-        }
-      ]
+      "with": []
     },
     {
       "find": "Bottled water (K5)•  Soft drink (K7)",
-      "with": [
-        {
-          "listitem": "Bottled water (K5)",
-          "marker": "•"
-        },
-        {
-          "listitem": "Soft drink (K7)",
-          "marker": "•"
-        }
-      ]
+      "with": []
     },
     {
       "find": "Paracetamol (K5)•  Phone charger (K20)",
-      "with": [
-        {
-          "listitem": "Paracetamol (K5)",
-          "marker": "•"
-        },
-        {
-          "listitem": "Phone charger (K20)",
-          "marker": "•"
-        }
-      ]
+      "with": []
     },
     {
       "find": "Exercise book (K20)•  Biscuits (K6)",
-      "with": [
-        {
-          "listitem": "Exercise book (K20)",
-          "marker": "•"
-        },
-        {
-          "listitem": "Biscuits (K6)",
-          "marker": "•"
-        }
-      ]
+      "with": []
     },
     {
       "find": "Face mask (K3)•  Airtime (K10) (Context-dependent)",
-      "with": [
-        {
-          "listitem": "Face mask (K3)",
-          "marker": "•"
-        },
-        {
-          "listitem": "Airtime (K10) *(Context-dependent)*",
-          "marker": "•"
-        }
-      ]
+      "with": []
     },
     {
       "find": "Activity 2.5",
@@ -532,14 +487,6 @@
     {
       "find": "judgment",
       "with": "judgement"
-    },
-    {
-      "find": "1kg mealie meal (K10)",
-      "with": "• 1kg mealie meal (K10)"
-    },
-    {
-      "find": "•New earphones (K25)",
-      "with": "• New earphones (K25)"
     }
   ],
   "splitBefore": [
@@ -867,6 +814,57 @@
     {
       "from": "necessary for survival or basic functioning",
       "to": "necessary for survival or basic functioning."
+    },
+    {
+      "from": "should prioritize these items",
+      "to": "should prioritise these items"
+    }
+  ],
+  "tables": [
+    {
+      "match": "Secondhand school shoes",
+      "columns": [
+        "Needs",
+        "Wants"
+      ],
+      "rows": [
+        [
+          "1kg mealie meal (K10)",
+          "New earphones (K25)"
+        ],
+        [
+          "Secondhand school shoes (K50)",
+          "Packet of sweets (K5)"
+        ],
+        [
+          "Soap (K20)",
+          "Chitenge material (K40)"
+        ],
+        [
+          "Bottled water (K5)",
+          "Soft drink (K7)"
+        ],
+        [
+          "Paracetamol (K5)",
+          "Phone charger (K20)"
+        ],
+        [
+          "Exercise book (K20)",
+          "Biscuits (K6)"
+        ],
+        [
+          "Face mask (K3)",
+          "Airtime (K10) (Context-dependent)"
+        ]
+      ]
+    }
+  ],
+  "boldFind": [
+    {
+      "find": "Secondhand school shoes",
+      "scope": [
+        "Secondhand school shoes – K50"
+      ]
     }
   ]
 }
