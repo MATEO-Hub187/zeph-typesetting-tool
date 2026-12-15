@@ -1282,10 +1282,6 @@
       "to": "K5,800.00 − K5,200.00 = K600.00"
     },
     {
-      "from": "«Legal Critics,»",
-      "to": "“Legal Critics,”"
-    },
-    {
       "from": "as to all the partners",
       "to": "as to all the partners."
     },
@@ -1328,6 +1324,22 @@
     {
       "from": "built a strong, reliable internal distribution network",
       "to": "built a strong, reliable internal distribution network."
+    },
+    {
+      "from": "(Encourage local examples)",
+      "to": "(Encourage local examples)."
+    },
+    {
+      "from": "(Focus on visible packaging)",
+      "to": "(Focus on visible packaging)."
+    },
+    {
+      "from": "«",
+      "to": "“"
+    },
+    {
+      "from": "»",
+      "to": "”"
     }
   ],
   "tables": [
