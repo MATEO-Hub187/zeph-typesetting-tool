@@ -88,8 +88,20 @@
           "center": true
         },
         {
+          "raw": {
+            "t": "vspace",
+            "h": "3.5mm"
+          }
+        },
+        {
           "para": "Typesetting: Matthews Banda",
           "center": true
+        },
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3.5mm"
+          }
         }
       ]
     },
