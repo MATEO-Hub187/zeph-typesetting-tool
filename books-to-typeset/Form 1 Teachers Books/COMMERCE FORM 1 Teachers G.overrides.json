@@ -67,6 +67,11 @@
       "near": "Activity 2.5 (Sorting Game)",
       "text": "Describing Needs and Wants",
       "as": "head"
+    },
+    {
+      "find": "Section 1Section 2: Discussion Questions",
+      "text": "Section 1: Discussion Questions",
+      "as": "head"
     }
   ],
   "replaceBlocks": [
@@ -1062,7 +1067,8 @@
     "Conduct a Survey on the Impact of Documents Used in Home Trade on Local Businesses:",
     "Develop a Business Plan for a Small-Scale Enterprise, Incorporating Documents Used in Home Trade Principles:",
     "If the contract allowed Mutale to use apprentices...",
-    "Displays/Advertisements"
+    "Displays/Advertisements",
+    "A manufacturing company can contribute to:"
   ],
   "subtext": [
     {
@@ -1340,6 +1346,10 @@
     {
       "from": "»",
       "to": "”"
+    },
+    {
+      "from": "sulfur",
+      "to": "sulphur"
     }
   ],
   "tables": [
