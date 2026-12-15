@@ -505,6 +505,24 @@
     {
       "find": "Items on store shelves and in print advertisements are classified as invitations to treat to protect businesses from commercial ruin. If advertisements were binding offers, a merchant could be sued for breach of contract if they ran out of stock, or if a typographical layout error forced them to sell expensive items at a massive loss to an unlimited number of buyers.",
       "with": []
+    },
+    {
+      "find": "For Local Shops: Workers spend their wages locally on groceries, transport, and utilities, which boosts the revenues of neighborhood shops and keeps money circulating within the local economy.",
+      "with": [
+        {
+          "listitem": "**For Local Shops:** Workers spend their wages locally on groceries, transport, and utilities, which boosts the revenues of neighbourhood shops and keeps money circulating within the local economy.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Critical Evaluation of Lower Taxes for Job-Creating Entrepreneurs (e.g., Liseli)",
+      "with": [
+        {
+          "listitem": "**Critical Evaluation of Lower Taxes for Job-Creating Entrepreneurs (e.g., Liseli)**",
+          "marker": "v."
+        }
+      ]
     }
   ],
   "layoutCredit": "Matthews Banda",
@@ -1275,6 +1293,22 @@
     {
       "from": "legally frustrates and discharges the contract",
       "to": "legally frustrates and discharges the contract."
+    },
+    {
+      "from": "neighborhood grocery",
+      "to": "neighbourhood grocery"
+    },
+    {
+      "from": "to avoid paying their fair share",
+      "to": "to avoid paying their fair share."
+    },
+    {
+      "from": "elderly neighbors",
+      "to": "elderly neighbours"
+    },
+    {
+      "from": "Her neighbors shop",
+      "to": "Her neighbours shop"
     }
   ],
   "tables": [
