@@ -59,7 +59,7 @@
     },
     {
       "find": "specialisation and division of labor increase factory efficiency:",
-      "text": "specialisation and division of labour increase factory efficiency:",
+      "text": "Specialisation and division of labour increase factory efficiency:",
       "as": "head"
     },
     {
@@ -189,6 +189,131 @@
         {
           "listitem": "**Present:** Have each group briefly present their categorisation and reasoning to the class.",
           "marker": "5."
+        }
+      ]
+    },
+    {
+      "find": "Converting physical surplus into everyday necessities:",
+      "with": []
+    },
+    {
+      "find": "Chanda uses a standardised, monetary system. She sells her overall surplus for cash revenue, which she deposits into a bank. This money acts as a universal medium of exchange. Instead of trading overalls for potatoes directly, she uses debit cards or cash to purchase groceries and housing in Ndola, relying on the bank to securely store and transfer the value.",
+      "with": []
+    },
+    {
+      "find": "Activities and Exercises Activity 1.1",
+      "with": [
+        {
+          "head": "Activities and Exercises"
+        }
+      ]
+    },
+    {
+      "find": "The analytical comparison below demonstrates the budget differences: Publisher Option Calculation DetailsTotal Cost to School",
+      "with": [
+        {
+          "para": "The analytical comparison below demonstrates the budget differences:"
+        },
+        {
+          "raw": {
+            "t": "table",
+            "rows": [
+              [
+                {
+                  "text": "Publisher Option",
+                  "imgs": [],
+                  "seg": [
+                    {
+                      "t": "Publisher Option",
+                      "b": true,
+                      "it": false,
+                      "c": null
+                    }
+                  ]
+                },
+                {
+                  "text": "Calculation Details",
+                  "imgs": [],
+                  "seg": [
+                    {
+                      "t": "Calculation Details",
+                      "b": true,
+                      "it": false,
+                      "c": null
+                    }
+                  ]
+                },
+                {
+                  "text": "Total Cost to School",
+                  "imgs": [],
+                  "seg": [
+                    {
+                      "t": "Total Cost to School",
+                      "b": true,
+                      "it": false,
+                      "c": null
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "Current Publisher (With 10% Discount)",
+                  "imgs": []
+                },
+                {
+                  "text": "100 X K150.00 = K15,000.00 − K1,500.00",
+                  "imgs": []
+                },
+                {
+                  "text": "K13,500.00",
+                  "imgs": []
+                }
+              ],
+              [
+                {
+                  "text": "Rival Publisher (No Discount)",
+                  "imgs": []
+                },
+                {
+                  "text": "100 books X K140.00",
+                  "imgs": []
+                },
+                {
+                  "text": "K14,000.00",
+                  "imgs": []
+                }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "find": "Current Publisher (With 10% Discount) 100 X K150.00",
+      "with": []
+    },
+    {
+      "find": "K13,500.00",
+      "with": []
+    },
+    {
+      "find": "= K15,000.00 - K1,500.00",
+      "with": []
+    },
+    {
+      "find": "Rival Publisher (No Discount) 100 books X K140.00 K14,000.00",
+      "with": []
+    },
+    {
+      "find": "Opportunities for innovation and differentiation Challenges include:",
+      "with": [
+        {
+          "listitem": "Opportunities for innovation and differentiation",
+          "marker": "3."
+        },
+        {
+          "para": "Challenges include:"
         }
       ]
     }
@@ -353,6 +478,19 @@
     {
       "find": "projects sales of K10,000 per month,",
       "end": true
+    },
+    {
+      "find": "This approach not only enhances learners’",
+      "end": true
+    },
+    {
+      "find": "the skilled baker)",
+      "end": true
+    },
+    {
+      "find": "traditional embroidery, and final emb",
+      "end": true,
+      "glue": true
     }
   ],
   "mdReplaceExact": [
@@ -661,38 +799,24 @@
     "Conduct a Survey on the Impact of Entrepreneurship on Local Communities:",
     "Evaluating Mbasela",
     "Distribution Channel and Vulnerable Link",
-    "Changing consumer preferences",
     "How Target Market Affects Product Selection",
     "Legal Right to Sue the Witness",
     "If Transport Failed",
-    "Competition from other retailers",
     "Response to a New Competitor with Lower Prices",
     "Evidentiary Value with an Unreachable Witness",
     "Advertising Chant/Sign",
-    "Opportunities for innovation and differentiation Challenges include:",
     "How Trading Hours Match Customer Habits",
     "Identification of Roles in the Transaction",
     "Using Mobile Money",
-    "Increasing consumer spending power",
     "Why a Witness is an External Party",
     "How Communication Helped",
-    "Growing demand for goods and services",
     "Definition of Roles",
     "Aids to Trade in the Scenario",
-    "Legal and regulatory requirements",
     "Critique of Chilufya’s Argument and Liability",
     "Trade is buying and selling of goods and services",
-    "Financing and funding",
     "Comparison of Vulnerabilities vs. Security",
-    "Competition and market share",
     "Validity of Non-Written/Informal Contracts",
-    "Location and accessibility",
     "Legal Definition of a Simple Business Contract",
-    "Market research and demand",
-    "Managing sales and payments",
-    "Providing customer service",
-    "Displaying and promoting goods",
-    "Buying and stocking goods",
     "Four Aids to Trade in the Scenario",
     "Three Home Trade Documents:",
     "Trade Discount vs. Cash Discount:",
@@ -700,7 +824,10 @@
     "Debit Note vs. Credit Note Mix-up Correction:",
     "Cash Discount Evaluation:",
     "vi. Invoice Preparation:",
-    "Definition of Wholesale Trade:"
+    "Definition of Wholesale Trade:",
+    "Step 1: Calculate Balance (a)",
+    "Step 2: Calculate Balance (b)",
+    "Step 3: Calculate Credit Note Value (c)"
   ],
   "subtext": [
     {
@@ -818,6 +945,14 @@
     {
       "from": "should prioritize these items",
       "to": "should prioritise these items"
+    },
+    {
+      "from": "throughout the wee",
+      "to": "throughout the week."
+    },
+    {
+      "from": "M2DURATION",
+      "to": "M2 DURATION"
     }
   ],
   "tables": [
