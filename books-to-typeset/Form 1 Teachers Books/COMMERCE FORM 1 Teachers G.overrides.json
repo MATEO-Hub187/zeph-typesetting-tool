@@ -316,6 +316,18 @@
           "para": "Challenges include:"
         }
       ]
+    },
+    {
+      "find": "Using Competition Research to Set Prices James can use a market-oriented pricing strategy:",
+      "with": [
+        {
+          "listitem": "**Using Competition Research to Set Prices**",
+          "marker": "5."
+        },
+        {
+          "para": "James can use a market-oriented pricing strategy:"
+        }
+      ]
     }
   ],
   "layoutCredit": "Matthews Banda",
@@ -1033,6 +1045,10 @@
     {
       "from": "aralyz",
       "to": "aralys"
+    },
+    {
+      "from": "and mobile network airtime",
+      "to": "and mobile network airtime."
     }
   ],
   "tables": [
