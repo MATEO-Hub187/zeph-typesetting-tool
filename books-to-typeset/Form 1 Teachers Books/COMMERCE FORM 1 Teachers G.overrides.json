@@ -72,6 +72,11 @@
       "find": "Section 1Section 2: Discussion Questions",
       "text": "Section 1: Discussion Questions",
       "as": "head"
+    },
+    {
+      "find": "Part 1: Disscussion Questions",
+      "text": "Part 1: Discussion Questions",
+      "as": "head"
     }
   ],
   "replaceBlocks": [
@@ -718,6 +723,10 @@
       "find": "traditional embroidery, and final emb",
       "end": true,
       "glue": true
+    },
+    {
+      "find": "Instruct them to sort each activity into “Primary,”",
+      "end": true
     }
   ],
   "mdReplaceExact": [
