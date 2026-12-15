@@ -527,6 +527,17 @@
     {
       "find": "End of Topic Test: TOPIC 5 – ENTREPRENEURSHIP",
       "with": []
+    },
+    {
+      "find": "Lower storage risk: The farmer avoids losses from pests, rotting, or theft while waiting for mReduced marketing costs: Dealing with one buyer saves time and cuts down on negotiation and administrative hassles.any small buyers to turn up.",
+      "with": [
+        {
+          "para": "**Lower storage risk:** The farmer avoids losses from pests, rotting, or theft while waiting for many small buyers to turn up."
+        },
+        {
+          "para": "**Reduced marketing costs:** Dealing with one buyer saves time and cuts down on negotiation and administrative hassles."
+        }
+      ]
     }
   ],
   "layoutCredit": "Matthews Banda",
@@ -1313,6 +1324,10 @@
     {
       "from": "Her neighbors shop",
       "to": "Her neighbours shop"
+    },
+    {
+      "from": "built a strong, reliable internal distribution network",
+      "to": "built a strong, reliable internal distribution network."
     }
   ],
   "tables": [
