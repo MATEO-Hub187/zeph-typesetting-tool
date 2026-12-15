@@ -1780,6 +1780,17 @@ function applyOverrides(blocks, ov) {
     if (to < 0) { console.warn("!  moveBefore target not matched:", mv.before); blocks.splice(from, 0, blk); continue; }
     blocks.splice(to, 0, blk);
   }
+  // stickyLeadIns: true — a short paragraph that introduces the picture right after it
+  // ("Study the picture below.") is kept on the same page as that picture instead of being
+  // left alone at the foot of a page with the picture on the next.
+  if (ov.stickyLeadIns) {
+    for (let i = 0; i + 1 < blocks.length; i++) {
+      const b = blocks[i];
+      if (b.t !== "para" || !/^(image|imagerow)$/.test(blocks[i + 1].t)) continue;
+      const plain = blockPlain(b).trim();
+      if (plain.length <= 90 && /\b(below|following|shown|picture|pictures|diagram|image|photo)\b/i.test(plain)) b.sticky = true;
+    }
+  }
   // moveSectionBefore: [{ find, before, until? }] — like moveBefore, but lifts a WHOLE
   // SECTION (the heading whose text contains `find`, plus every block after it up to —
   // but not including — the NEXT heading) and re-inserts the whole span immediately

@@ -147,6 +147,7 @@ off, so a change only touches the books that opt in. Keys:
 | Key | What it does |
 |---|---|
 | `setMarker` | force the list marker of a question/answer part (when a diagram throws numbering off) |
+| `stickyLeadIns` | `true` keeps a short lead-in paragraph ("Study the picture below.") on the same page as the picture right after it, instead of stranding it at a page foot |
 | `unlist` | convert a paragraph the importer mis-parsed as a list item back to a plain paragraph |
 | `dropMath` | delete a stray math segment by exact Typst source |
 | `tables` | rebuild a badly-built table as an explicit grid |

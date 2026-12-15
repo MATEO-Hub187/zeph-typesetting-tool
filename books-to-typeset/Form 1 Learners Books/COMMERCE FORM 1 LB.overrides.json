@@ -968,6 +968,10 @@
     {
       "from": "viewing centers",
       "to": "viewing centres"
+    },
+    {
+      "from": "dicussed",
+      "to": "discussed"
     }
   ],
   "boldLines": [],
@@ -1034,5 +1038,21 @@
         ]
       ]
     }
+  ],
+  "moveBefore": [
+    {
+      "find": "imp_image8",
+      "before": "Figure 2.1 Bread production"
+    },
+    {
+      "find": "imp_image10",
+      "before": "Figure 2.3 Stages of production"
+    }
+  ],
+  "stickyLeadIns": true,
+  "unbold": [
+    "for one person and",
+    "for another, bas",
+    "it fits this category and not the other, referring to the char"
   ]
 }
