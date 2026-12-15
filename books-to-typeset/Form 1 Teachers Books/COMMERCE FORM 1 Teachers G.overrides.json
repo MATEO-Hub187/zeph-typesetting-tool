@@ -410,6 +410,76 @@
           "para": "Grand Total = K3,750.00 + K3,000.00 = K6,750.00"
         }
       ]
+    },
+    {
+      "find": "Phase 4: Debrief and Reflection (15-20 minutes)",
+      "with": [
+        {
+          "head": "Phase 4: Debrief and Reflection (15-20 minutes)"
+        }
+      ]
+    },
+    {
+      "find": "Class Discussion: Lead a discussion on key takeaways: clear communication, element emphasis, contracts in business.",
+      "with": [
+        {
+          "listitem": "**Class Discussion:** Lead a discussion on key takeaways: clear communication, element emphasis, contracts in business.",
+          "marker": "1."
+        }
+      ]
+    },
+    {
+      "find": "Individual Reflection: Learners answer the reflection questions in their notebooks.",
+      "with": [
+        {
+          "listitem": "**Individual Reflection:** Learners answer the reflection questions in their notebooks.",
+          "marker": "2."
+        }
+      ]
+    },
+    {
+      "find": "Scenario 1: Discharge by Performance",
+      "with": [
+        {
+          "head": "Scenario 1: Discharge by Performance"
+        }
+      ]
+    },
+    {
+      "find": "The “Perfect Performance Rule” Defined",
+      "with": [
+        {
+          "listitem": "**The “Perfect Performance Rule” Defined**",
+          "marker": "a."
+        }
+      ]
+    },
+    {
+      "find": "Full Discharge Mechanism",
+      "with": [
+        {
+          "listitem": "**Full Discharge Mechanism**",
+          "marker": "b."
+        }
+      ]
+    },
+    {
+      "find": "Legal Right to Reject Post-Performance",
+      "with": [
+        {
+          "listitem": "**Legal Right to Reject Post-Performance**",
+          "marker": "c."
+        }
+      ]
+    },
+    {
+      "find": "Defense of Mwansa’s Decision",
+      "with": [
+        {
+          "listitem": "**Defence of Mwansa’s Decision**",
+          "marker": "iii."
+        }
+      ]
     }
   ],
   "layoutCredit": "Matthews Banda",
@@ -1150,6 +1220,18 @@
     {
       "from": "K5,800.00 – K5,200.00 = K600",
       "to": "K5,800.00 − K5,200.00 = K600.00"
+    },
+    {
+      "from": "«Legal Critics,»",
+      "to": "“Legal Critics,”"
+    },
+    {
+      "from": "as to all the partners",
+      "to": "as to all the partners."
+    },
+    {
+      "from": "partnership firm instantly",
+      "to": "partnership firm instantly."
     }
   ],
   "tables": [
