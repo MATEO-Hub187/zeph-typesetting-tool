@@ -328,6 +328,53 @@
           "para": "James can use a market-oriented pricing strategy:"
         }
       ]
+    },
+    {
+      "find": "Calculation: (100 text books XK150.00 Total Raw Value: K15,000.00",
+      "with": [
+        {
+          "para": "**Calculation:** 100 text books X K150.00"
+        },
+        {
+          "para": "**Total Raw Value: K15,000.00**"
+        }
+      ]
+    },
+    {
+      "find": "Account Entry Identification",
+      "with": [
+        {
+          "listitem": "**Account Entry Identification**",
+          "marker": "a."
+        }
+      ]
+    },
+    {
+      "find": "Step 1: Calculate Balance (a)",
+      "with": [
+        {
+          "listitem": "**Step 1: Calculate Balance (a)**",
+          "marker": "b."
+        }
+      ]
+    },
+    {
+      "find": "Step 2: Calculate Balance (b)",
+      "with": [
+        {
+          "listitem": "**Step 2: Calculate Balance (b)**",
+          "marker": "c."
+        }
+      ]
+    },
+    {
+      "find": "Step 3: Calculate Credit Note Value (c)",
+      "with": [
+        {
+          "listitem": "**Step 3: Calculate Credit Note Value (c)**",
+          "marker": "d."
+        }
+      ]
     }
   ],
   "layoutCredit": "Matthews Banda",
@@ -1049,6 +1096,14 @@
     {
       "from": "and mobile network airtime",
       "to": "and mobile network airtime."
+    },
+    {
+      "from": "K15,000.00}",
+      "to": "K15,000.00"
+    },
+    {
+      "from": "K14,000.00 - K13,500.00",
+      "to": "(K14,000.00 − K13,500.00)"
     }
   ],
   "tables": [
