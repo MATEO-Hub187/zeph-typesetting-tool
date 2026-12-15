@@ -389,7 +389,9 @@
   let slice = if science { T.accent } else { T.primary }
   let brightcov = T.at("coverStyle", default: "") == "form2" or T.at("coverStyle", default: "") == "grade3" or T.at("coverStyle", default: "") == "grade2"
   let formfill = if science { T.primary } else if brightcov { T.accent } else { T.signature }
-  let formtext = if T.at("mono", default: false) { white } else if science { white } else if brightcov { T.primary.darken(12%) } else { deepteal }
+  // (a DARK signature colour gives the chip a dark fill, which the dark title colour cannot be read on)
+  let darkfill = not science and not brightcov and T.signature.oklab().components(alpha: false).at(0) < 45%
+  let formtext = if T.at("mono", default: false) { white } else if science { white } else if darkfill { white } else if brightcov { T.primary.darken(12%) } else { deepteal }
   if T.at("coverStyle", default: "") == "grade2" {
     // echo of the Grade 2 "Hero Wave" cover: a slim colour bar topped by an accent
     // stripe (the wave crest), plus a couple of playful dots. Width 184mm (not 176)

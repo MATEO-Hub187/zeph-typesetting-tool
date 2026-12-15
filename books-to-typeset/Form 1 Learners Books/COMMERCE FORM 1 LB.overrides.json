@@ -1,0 +1,106 @@
+{
+  "coversInBook": true,
+  "straightAuthors": true,
+  "isbn": "978-9982-01-802-7",
+  "barcode": true,
+  "coverImage": "media/commerce-cover.png",
+  "authors": [
+    "Mary Kalesu",
+    "Jason Mashekwa"
+  ],
+  "layoutCredit": "Matthews Banda",
+  "coverColor": "5fa0e3",
+  "replaceBlocks": [
+    {
+      "find": "Edited by: Muteletwa Clement Typesetting: Boykin Kabulo",
+      "with": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3.5mm"
+          }
+        },
+        {
+          "para": "Edited by: Muteletwa Clement",
+          "center": true
+        },
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3.5mm"
+          }
+        },
+        {
+          "para": "Typesetting: Matthews Banda",
+          "center": true
+        },
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3.5mm"
+          }
+        }
+      ]
+    },
+    {
+      "find": "First Published by:",
+      "with": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "5mm"
+          }
+        },
+        {
+          "para": "**First Published by:**",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "P.O. Box 32708 Lusaka, Zambia",
+      "with": [
+        {
+          "para": "P.O. Box 32708 Lusaka, Zambia",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "ISBN: 978-9982-01-802-7",
+      "with": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "5mm"
+          }
+        },
+        {
+          "para": "**ISBN:** 978-9982-01-802-7",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Printed by:",
+      "with": [
+        {
+          "para": "Printed by:",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Zambia Education Publishing House",
+      "with": [
+        {
+          "para": "Zambia Education Publishing House",
+          "center": true
+        }
+      ]
+    }
+  ],
+  "dropImage": [
+    "imp_image5"
+  ]
+}

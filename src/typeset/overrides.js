@@ -755,6 +755,22 @@ function applyOverrides(blocks, ov) {
     b.t = "head"; b.styleSection = true; b.noPromote = true;
     delete b.segs; delete b.marker;
   }
+  // dropImage: ["imp_image5"] — remove a picture the manuscript placed but the layout does
+  // not want (a logo repeated beside the "Printed by" line). A side-by-side figure keeps its
+  // text and loses only the picture; a stand-alone image block is deleted outright.
+  for (const f of ov.dropImage || []) {
+    let n = 0;
+    for (let i = blocks.length - 1; i >= 0; i--) {
+      const b = blocks[i];
+      if (b.t === "image" && String(b.file || "").includes(f)) { blocks.splice(i, 1); n++; }
+      else if (b.t === "sidefig" && (b.images || []).some((im) => String(im.file || "").includes(f))) {
+        const rest = (b.images || []).filter((im) => !String(im.file || "").includes(f));
+        if (rest.length) b.images = rest; else blocks.splice(i, 1, ...(b.body || []));
+        n++;
+      }
+    }
+    if (!n) console.warn("!  dropImage not matched:", f);
+  }
   // unsideFigure: ["imp_image12"] — turn ONE side-by-side figure (pictures beside text) back
   // into a plain picture row followed by its text, so the text can be moved on its own (a
   // reviewer wanted the sentence under a later picture). `noSideFigures` does this for
