@@ -501,6 +501,10 @@
           "head": "Incapacitated at Formation:"
         }
       ]
+    },
+    {
+      "find": "Items on store shelves and in print advertisements are classified as invitations to treat to protect businesses from commercial ruin. If advertisements were binding offers, a merchant could be sued for breach of contract if they ran out of stock, or if a typographical layout error forced them to sell expensive items at a massive loss to an unlimited number of buyers.",
+      "with": []
     }
   ],
   "layoutCredit": "Matthews Banda",
@@ -1024,7 +1028,8 @@
     "Invite a Guest Speaker to Talk about Their Experiences with Documents Used in Home Trade:",
     "Conduct a Survey on the Impact of Documents Used in Home Trade on Local Businesses:",
     "Develop a Business Plan for a Small-Scale Enterprise, Incorporating Documents Used in Home Trade Principles:",
-    "If the contract allowed Mutale to use apprentices..."
+    "If the contract allowed Mutale to use apprentices...",
+    "Displays/Advertisements"
   ],
   "subtext": [
     {
