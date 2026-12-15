@@ -346,7 +346,14 @@ function stripEditorialComments(blocks) {
   const COMMENT = /\b(DELETE(D)?\s+COMPLETELY|COMPLETELY\s+(DELETE(D)?|REMOVE(D)?)|REMOVE(D)?\s+COMPLETELY|CHANGED?\s+THIS\s+PICTURE)\b/i;
   const isComment = (b) => {
     const t = (b.text || (b.segs ? b.segs.map((s) => s.t || "").join("") : "") || "").trim();
-    return t.length > 0 && t.length < 100 && COMMENT.test(t);
+    if (!(t.length > 0 && t.length < 100 && COMMENT.test(t))) return false;
+    // A reviewer's note is shouted in capitals or typed in red. Ordinary lower-case prose that
+    // merely contains the phrase ("Mwamba should not completely remove the 30-day credit…")
+    // is book content and must not be deleted.
+    const red = (c) => { const m = /^#?([0-9a-f]{6})$/i.exec(String(c || "")); if (!m) return false; const n = parseInt(m[1], 16); return (n >> 16) >= 0xc0 && ((n >> 8) & 255) <= 0x60 && (n & 255) <= 0x60; };
+    const segs = (b.segs || []).filter((x) => (x.t || "").trim());
+    const shouting = t === t.toUpperCase();
+    return shouting || (segs.length > 0 && segs.every((x) => red(x.c)));
   };
   const filterArr = (arr) => {
     if (!Array.isArray(arr)) return;

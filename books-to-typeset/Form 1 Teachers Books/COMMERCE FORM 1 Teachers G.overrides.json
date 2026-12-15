@@ -51,6 +51,16 @@
       "text": "TOPIC 1.5: ENTREPRENEURSHIP",
       "as": "h1",
       "mergeNext": true
+    },
+    {
+      "find": "Division of Labor",
+      "text": "Division of Labour",
+      "as": "head"
+    },
+    {
+      "find": "specialisation and division of labor increase factory efficiency:",
+      "text": "specialisation and division of labour increase factory efficiency:",
+      "as": "head"
     }
   ],
   "replaceBlocks": [
@@ -134,12 +144,233 @@
           "head": "Answers for Exercise 3.1"
         }
       ]
+    },
+    {
+      "find": "Soap (K20)•  Chitenge material (K40)",
+      "with": [
+        {
+          "listitem": "Soap (K20)",
+          "marker": "•"
+        },
+        {
+          "listitem": "Chitenge material (K40)",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Bottled water (K5)•  Soft drink (K7)",
+      "with": [
+        {
+          "listitem": "Bottled water (K5)",
+          "marker": "•"
+        },
+        {
+          "listitem": "Soft drink (K7)",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Paracetamol (K5)•  Phone charger (K20)",
+      "with": [
+        {
+          "listitem": "Paracetamol (K5)",
+          "marker": "•"
+        },
+        {
+          "listitem": "Phone charger (K20)",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Exercise book (K20)•  Biscuits (K6)",
+      "with": [
+        {
+          "listitem": "Exercise book (K20)",
+          "marker": "•"
+        },
+        {
+          "listitem": "Biscuits (K6)",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Face mask (K3)•  Airtime (K10) (Context-dependent)",
+      "with": [
+        {
+          "listitem": "Face mask (K3)",
+          "marker": "•"
+        },
+        {
+          "listitem": "Airtime (K10) *(Context-dependent)*",
+          "marker": "•"
+        }
+      ]
     }
   ],
   "layoutCredit": "Matthews Banda",
   "mergePara": [
     {
       "find": "Deputy Head at Mapalo"
+    },
+    {
+      "find": "as ethical behaviour to be effective",
+      "end": true
+    },
+    {
+      "find": "al part of any economy, facilitating",
+      "end": true
+    },
+    {
+      "find": "t demand, competition, and financial",
+      "end": true
+    },
+    {
+      "find": "ce: “Fellow citizens, to protect our",
+      "end": true
+    },
+    {
+      "find": "tages of production, specialisation,",
+      "end": true
+    },
+    {
+      "find": "raw materials to delivering finished",
+      "end": true
+    },
+    {
+      "find": "nk about the impact of technological",
+      "end": true
+    },
+    {
+      "find": "urvival. A commercial market system,",
+      "end": true
+    },
+    {
+      "find": " can cause long-term muscle or joint",
+      "end": true
+    },
+    {
+      "find": " new tasks, which hurts their future",
+      "end": true
+    },
+    {
+      "find": "lity improves as each person focuses",
+      "end": true
+    },
+    {
+      "find": "petition of a single task makes each",
+      "end": true
+    },
+    {
+      "find": "lective output of the team surpasses",
+      "end": true
+    },
+    {
+      "find": " item: If one cake makes more profit",
+      "end": true
+    },
+    {
+      "find": "ledge leads to accurate diagnoses of",
+      "end": true
+    },
+    {
+      "find": "ive experience in specific surgeries",
+      "end": true
+    },
+    {
+      "find": "l time being transferred to external",
+      "end": true
+    },
+    {
+      "find": "more disposable income after trading",
+      "end": true
+    },
+    {
+      "find": " single disease or localized drought",
+      "end": true
+    },
+    {
+      "find": "ailors focus purely on operating the",
+      "end": true
+    },
+    {
+      "find": "d cutting and focused detailing will",
+      "end": true
+    },
+    {
+      "find": "ad of watering all beds equally, the",
+      "end": true
+    },
+    {
+      "find": "one map identifies coordinates where",
+      "end": true
+    },
+    {
+      "find": "utputs commands to the variable-rate",
+      "end": true
+    },
+    {
+      "find": "ased costs, potential conflicts over",
+      "end": true
+    },
+    {
+      "find": " on the importance of their assigned",
+      "end": true
+    },
+    {
+      "find": "ems with popular ones (e.g., a snack",
+      "end": true
+    },
+    {
+      "find": " customer service that builds strong",
+      "end": true
+    },
+    {
+      "find": "from over 100 existing shops and the",
+      "end": true
+    },
+    {
+      "find": "gister every single day. For a small",
+      "end": true
+    },
+    {
+      "find": " first customers, he might initially",
+      "end": true
+    },
+    {
+      "find": "ne factory faces delays, CellHub has",
+      "end": true
+    },
+    {
+      "find": "ale to delegate the physical carving",
+      "end": true
+    },
+    {
+      "find": "ng as a terrifying threat to viewing",
+      "end": true
+    },
+    {
+      "find": "ill sell her products through social",
+      "end": true
+    },
+    {
+      "find": "help of a",
+      "end": true
+    },
+    {
+      "find": "ompetition from other craft sellers,",
+      "end": true
+    },
+    {
+      "find": " is young professionals and tourists",
+      "end": true
+    },
+    {
+      "find": "projects sales of K10,000 per month,",
+      "end": true
     }
   ],
   "mdReplaceExact": [
@@ -150,6 +381,14 @@
     {
       "find": "Jason Mashekwa holds Masters of Education (ICU), Bachelor of Arts in Education (Kwame Nkrumah University), Diploma in Education (Nkrumah College of Education), ZDA, FIA, Cert. in Clearing, Forwarding and Shipping Management and Cert. in Computer Studies. He is an accomplished author, having authored more than 20 academic books. He currently saves as Deputy Head at Mapalo",
       "with": "**Jason Mashekwa** holds Masters of Education (ICU), Bachelor of Arts in Education (Kwame Nkrumah University), Diploma in Education (Nkrumah College of Education), ZDA, FIA, Cert. in Clearing, Forwarding and Shipping Management and Cert. in Computer Studies. He is an accomplished author, having authored more than 20 academic books. He currently serves as Deputy Head at Mapalo"
+    },
+    {
+      "find": "Financial Projections: Bwalya projects sales of K10,000 per month, with a profit margin of 30%. management",
+      "with": "Financial Projections: Bwalya projects sales of K10,000 per month, with a profit margin of 30%."
+    },
+    {
+      "find": "Plan: Bwalya will manage the business herself, with the help of a",
+      "with": "Management Plan: Bwalya will manage the business herself, with the help of a"
     }
   ],
   "joinSplitTables": true,
@@ -262,6 +501,18 @@
     {
       "find": "ASSESMENT",
       "with": "ASSESSMENT"
+    },
+    {
+      "find": "judgment",
+      "with": "judgement"
+    },
+    {
+      "find": "1kg mealie meal (K10)",
+      "with": "• 1kg mealie meal (K10)"
+    },
+    {
+      "find": "•New earphones (K25)",
+      "with": "• New earphones (K25)"
     }
   ],
   "splitBefore": [
@@ -279,7 +530,7 @@
     "Stalling Design: Smartphone Sales",
     "European Market Trade-Advertising Strategy",
     "The Concept of Trade Advertising",
-    "Digitizing the Wholesale Catalog via E-Commerce",
+    "Digitizing the Wholesale Catalogue via E-Commerce",
     "As the “Mbasela Baker,” I would:",
     "Develop a Marketing Plan for a New Product or Service:",
     "Conduct a Feasibility Study on Starting a Small-Scale Enterprise in Zambia:",
@@ -297,7 +548,7 @@
     "Support for Tertiary:",
     "Four Specialised Departments",
     "Specific Raw Materials Prepared",
-    "Reasons for Division of Labor",
+    "Reasons for Division of Labour",
     "Ensuring Consistent Taste",
     "First Department to Adjust",
     "Team Comparison",
@@ -352,7 +603,7 @@
     "Two critical factors for a new retail venture’s success (other than Location or Capital):",
     "Two Locations Bertha Considered",
     "Key Factors Considered Before Setting Up a Retai",
-    "Two Licenses Needed to Operate Legally",
+    "Two Licences Needed to Operate Legally",
     "Bertha’s Target Market",
     "Why Bertha Chose Chimwemwe Over Chisokone Market",
     "Using Mobile Money to Improve Sales and Record-Keeping",
@@ -405,7 +656,7 @@
     "Legal Right to Reject Post-Performance",
     "Default Legal Rule on Partner Death",
     "Contracts Based on Personal Skills and Trust",
-    "Defense of Mwansa’s Decision",
+    "Defence of Mwansa’s Decision",
     "Permanent Loss vs. Temporary Illness",
     "Assessment of Deposit Refund",
     "Statutory Effect of a Bankruptcy Order",
@@ -425,7 +676,7 @@
     "Personal action plan for a professional weakness:",
     "Breakdown of Mulenga’s journey:",
     "Meaning of “Self-Reliance”",
-    "Defense of Lindiwe’s Decision",
+    "Defence of Lindiwe’s Decision",
     "Number of Youths Employed",
     "Improvement of lives beyond money",
     "Micro-Business Role Creation Example",
@@ -476,5 +727,115 @@
     "Cash Discount Evaluation:",
     "vi. Invoice Preparation:",
     "Definition of Wholesale Trade:"
+  ],
+  "subtext": [
+    {
+      "from": "\\(\\rightarrow \\)",
+      "to": "→"
+    },
+    {
+      "from": "\\(Net Exports = Exports - Imports\\)",
+      "to": "Net Exports = Exports − Imports)"
+    },
+    {
+      "from": "\\(15\\%\\)",
+      "to": "15%"
+    },
+    {
+      "from": " labor",
+      "to": " labour"
+    },
+    {
+      "from": "Labor",
+      "to": "Labour"
+    },
+    {
+      "from": "organization",
+      "to": "organisation"
+    },
+    {
+      "from": "center",
+      "to": "centre"
+    },
+    {
+      "from": "License",
+      "to": "Licence"
+    },
+    {
+      "from": "licenses",
+      "to": "licences"
+    },
+    {
+      "from": "Defense",
+      "to": "Defence"
+    },
+    {
+      "from": "realize",
+      "to": "realise"
+    },
+    {
+      "from": "aluminum",
+      "to": "aluminium"
+    },
+    {
+      "from": "Catalog",
+      "to": "Catalogue"
+    },
+    {
+      "from": " catalog",
+      "to": " catalogue"
+    },
+    {
+      "from": "modeling",
+      "to": "modelling"
+    },
+    {
+      "from": "judgment",
+      "to": "judgement"
+    },
+    {
+      "from": "›",
+      "to": "’"
+    },
+    {
+      "from": "Bank-ing",
+      "to": "Banking"
+    },
+    {
+      "from": "with-in",
+      "to": "within"
+    },
+    {
+      "from": "whole-sale",
+      "to": "wholesale"
+    },
+    {
+      "from": "invita-tions",
+      "to": "invitations"
+    },
+    {
+      "from": "expen-sive",
+      "to": "expensive"
+    },
+    {
+      "from": "(Offer,Acceptance,",
+      "to": "(Offer, Acceptance,"
+    },
+    {
+      "from": "business plan .",
+      "to": "business plan."
+    },
+    {
+      "from": "  ",
+      "to": " "
+    },
+    {
+      "from": "(labor)",
+      "to": "(labour)"
+    },
+    {
+      "from": "increased Export Revenue",
+      "to": "Increased Export Revenue"
+    }
   ]
 }

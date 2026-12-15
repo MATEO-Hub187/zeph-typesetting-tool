@@ -1282,6 +1282,9 @@ function applyOverrides(blocks, ov) {
   // paragraphs). With `glue: true` the two run lists are concatenated with NO separator
   // (rejoining a word broken mid-way, "helpin" + "g" -> "helping"); otherwise a single
   // space is inserted between them.
+  // `end: true` matches only a paragraph whose text still ENDS with `find`, so the same entry can be
+  // listed twice to fix two identical hard-wrapped lines (a repeated answer key): once the first copy
+  // is merged it no longer ends with `find`, and the second entry reaches the second copy.
   // (tree-aware: the paragraph may sit inside an activity/exercise box)
   const findIn = (arr, pred) => {
     for (let k = 0; k < arr.length; k++) {
@@ -1292,7 +1295,7 @@ function applyOverrides(blocks, ov) {
     return null;
   };
   for (const mp of ov.mergePara || []) {
-    const hit = findIn(blocks, (b) => (b.t === "para" || b.t === "listitem") && blockPlain(b).includes(mp.find));
+    const hit = findIn(blocks, (b) => (b.t === "para" || b.t === "listitem") && (mp.end ? blockPlain(b).trimEnd().endsWith(mp.find) : blockPlain(b).includes(mp.find)));
     if (!hit) { console.warn("!  mergePara not matched:", mp.find); continue; }
     const [arr, i] = hit;
     // count: how many FOLLOWING paragraphs to fold into this one (default 1). Used to
