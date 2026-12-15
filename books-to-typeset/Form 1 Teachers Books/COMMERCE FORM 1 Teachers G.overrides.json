@@ -375,6 +375,41 @@
           "marker": "d."
         }
       ]
+    },
+    {
+      "find": "Bond Paper Adjustment: 5 Boxes of Bond Paper X K750.00 peer box",
+      "with": [
+        {
+          "para": "**Bond Paper Adjustment:** 5 boxes of bond paper X K750.00 per box"
+        }
+      ]
+    },
+    {
+      "find": "= K3,750",
+      "with": [
+        {
+          "para": "= K3,750.00"
+        }
+      ]
+    },
+    {
+      "find": "Manila Papers Adjustment: 100 papers X K30.00 per paper = K3, 000.00",
+      "with": [
+        {
+          "para": "**Manila Paper Adjustment:** 100 papers X K30.00 per paper = K3,000.00"
+        }
+      ]
+    },
+    {
+      "find": "Grand Total = Bond Paper Total + Manila Paper Total Grand Total = K3,750.00 + K3,000.00 + K6, 750.00",
+      "with": [
+        {
+          "para": "Grand Total = Bond Paper Total + Manila Paper Total"
+        },
+        {
+          "para": "Grand Total = K3,750.00 + K3,000.00 = K6,750.00"
+        }
+      ]
     }
   ],
   "layoutCredit": "Matthews Banda",
@@ -1104,6 +1139,14 @@
     {
       "from": "K14,000.00 - K13,500.00",
       "to": "(K14,000.00 − K13,500.00)"
+    },
+    {
+      "from": "K5,000-K900=K4100",
+      "to": "K5,000.00 − K900.00 = K4,100.00"
+    },
+    {
+      "from": "K5,800.00 – K5,200.00 = K600",
+      "to": "K5,800.00 − K5,200.00 = K600.00"
     }
   ],
   "tables": [
