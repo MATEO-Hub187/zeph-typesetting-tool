@@ -97,6 +97,8 @@ off, so a change only touches the books that opt in. Keys:
 | `replace` | swap a paragraph containing a substring (flattens formatting) |
 | `replaceExact` | like `replace` but the block's **whole trimmed text** must equal `find` |
 | `remove` | delete any block containing a substring (trim a section to fit) |
+| `dropHeads` | delete every heading whose whole text equals an entry (case-sensitive) — a running page-head the manuscript pasted onto each page, without touching body lines that merely contain the same words |
+| `runningFooters` | delete paragraphs that start with a pasted page footer line; if one split a sentence (previous block unfinished, next paragraph starts lower-case) the two halves are re-joined |
 | `removeRange` | delete blocks from `from` up to (not incl.) `to` — for anchors sharing text |
 | `removeWhereNext` | delete a block matching `find` only when the block right after it matches `next` (disambiguates a repeated heading) |
 | `moveBefore` | lift the block containing `find` and re-insert it before the block containing `before` |

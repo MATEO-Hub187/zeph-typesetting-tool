@@ -1293,6 +1293,36 @@ function applyOverrides(blocks, ov) {
     if (!b) { console.warn("!  unlist not matched:", sub); continue; }
     b.t = "para"; delete b.marker; delete b.isList; delete b.numId; delete b.lvl;
   }
+  // dropHeads: ["Topic 1: Commerce", …] — delete every heading-type block (h1/h2/h3/head)
+  // whose whole trimmed text equals an entry (case-sensitive). For a running page-head the
+  // manuscript pasted onto each page: a plain `remove` would also delete body lines that
+  // merely contain the same words ("Topic 1: Commerce – This foundational topic…").
+  for (const t of ov.dropHeads || []) {
+    for (let i = blocks.length - 1; i >= 0; i--) {
+      if (/^(h[123]|head)$/.test(blocks[i].t) && blockPlain(blocks[i]).trim() === t) blocks.splice(i, 1);
+    }
+  }
+  // runningFooters: ["Commerce Form 1 - Learners Book", …] — delete every paragraph that is
+  // a page footer/header line the manuscript pasted into the flow. When such a line sits in
+  // the middle of a sentence (the page break fell mid-paragraph) the two halves are joined
+  // back into one paragraph: previous block doesn't end a sentence and the next paragraph
+  // starts in lower case.
+  for (const ft of ov.runningFooters || []) {
+    for (let i = blocks.length - 1; i >= 0; i--) {
+      if (blocks[i].t !== "para" || !blockPlain(blocks[i]).trim().startsWith(ft)) continue;
+      const p = blocks[i - 1], n = blocks[i + 1];
+      blocks.splice(i, 1);
+      const textual = (x) => x && (x.t === "para" || x.t === "listitem") && Array.isArray(x.segs);
+      if (!textual(p) || !n || n.t !== "para" || !Array.isArray(n.segs)) continue;
+      if (/[.?!:;”")]\s*$/.test(blockPlain(p)) || !/^\s*[a-z(]/.test(blockPlain(n))) continue;
+      const a = p.segs.slice(), b2 = n.segs.slice();
+      if (a.length && typeof a[a.length - 1].t === "string") a[a.length - 1] = { ...a[a.length - 1], t: a[a.length - 1].t.replace(/\s+$/, "") };
+      if (b2.length && typeof b2[0].t === "string") b2[0] = { ...b2[0], t: b2[0].t.replace(/^\s+/, "") };
+      p.segs = [...a, { t: " ", b: false, it: false, c: null }, ...b2];
+      delete p.text;
+      blocks.splice(i, 1);
+    }
+  }
   // mergePara: [{ find, glue? }] — merge the paragraph that FOLLOWS the one matching
   // `find` into it (the manuscript split one sentence — or even one word — across two
   // paragraphs). With `glue: true` the two run lists are concatenated with NO separator

@@ -98,9 +98,918 @@
           "center": true
         }
       ]
+    },
+    {
+      "find": "Beatrice Chirwa (Dr) Board Chairperson",
+      "with": [
+        {
+          "para": "Beatrice Chirwa (Dr)"
+        },
+        {
+          "para": "Board Chairperson ZAMBIA EDUCATIONAL PUBLISHING HOUSE"
+        }
+      ]
+    },
+    {
+      "find": "Reflection & Discussion – Opportunities to share ideas, critically analyse concepts, and appreciate diverse perspectives.",
+      "with": []
+    },
+    {
+      "find": "ZAMBIA EDUCATIONAL PUBLISHING HOUSE",
+      "with": []
+    },
+    {
+      "find": "Each topic is structured to maximise your learning, including: • Topic Introduction – Outlining the learning objectives and key concepts. • Core Content – Detailed explanations, examples, and relevant case studies. • Activities – Practical exercises, group discussions, research tasks, and role-plays to apply your knowledge.",
+      "with": []
+    },
+    {
+      "find": "Permanent Secretary -Administration MINISTRY OF EDUCATION",
+      "with": [
+        {
+          "para": "Permanent Secretary – Administration, Ministry of Education"
+        }
+      ]
+    },
+    {
+      "find": "Explaining production Activity 2.1",
+      "with": [
+        {
+          "head": "Explaining production"
+        },
+        {
+          "head": "Activity 2.1"
+        }
+      ]
+    },
+    {
+      "find": "Discussing the Stages of production Activity 2.8",
+      "with": [
+        {
+          "head": "Discussing the stages of production"
+        },
+        {
+          "head": "Activity 2.8"
+        }
+      ]
+    },
+    {
+      "find": "Linkages in the stages of production Activity 2.11",
+      "with": [
+        {
+          "head": "Linkages in the stages of production"
+        },
+        {
+          "head": "Activity 2.11"
+        }
+      ]
+    },
+    {
+      "find": "Identify technological factors of production Activity 2.20",
+      "with": [
+        {
+          "head": "Identifying technological factors of production"
+        },
+        {
+          "head": "Activity 2.20"
+        }
+      ]
+    },
+    {
+      "find": "Demonstrating the functions of a retailer Activity 3.2",
+      "with": [
+        {
+          "head": "Demonstrating the functions of a retailer"
+        },
+        {
+          "head": "Activity 3.2"
+        }
+      ]
+    },
+    {
+      "find": "1.3.3.1: Documents used in home trade Describing documents used in home trade Activity 3.11",
+      "with": [
+        {
+          "para": "**Specific Competence 1.3.3.1:** Documents used in home trade"
+        },
+        {
+          "head": "Describing documents used in home trade"
+        },
+        {
+          "head": "Activity 3.11"
+        }
+      ]
+    },
+    {
+      "find": "Part 2: Commerce in Action - Individual, Nation, and World Summary: Importance of Commerce to an Individual",
+      "with": [
+        {
+          "head": "Part 2: Commerce in Action – Individual, Nation and World"
+        },
+        {
+          "head": "Summary: Importance of Commerce to an Individual"
+        }
+      ]
+    },
+    {
+      "find": "Scenario 2: Indirect Production (Trade and Modern Economy) The Context",
+      "with": [
+        {
+          "head": "Scenario 2: Indirect Production (Trade and Modern Economy)"
+        },
+        {
+          "head": "The Context"
+        }
+      ]
+    },
+    {
+      "find": "Discussing various forms of Specialisation Activity 2.16: The Great Zambian Community Feast The Scenario:",
+      "with": [
+        {
+          "head": "Discussing various forms of specialisation"
+        },
+        {
+          "head": "Activity 2.16: The Great Zambian Community Feast"
+        },
+        {
+          "head": "The Scenario:"
+        }
+      ]
+    },
+    {
+      "find": "Linkage between Specialisation and Trade Scenario: Zambia’s Copper Mining",
+      "with": [
+        {
+          "head": "Linkage between specialisation and trade"
+        },
+        {
+          "head": "Scenario: Zambia’s Copper Mining"
+        }
+      ]
+    },
+    {
+      "find": "Case Study 2: The School’s Monthly Account Statement The Scenario",
+      "with": [
+        {
+          "head": "Case Study 2: The School’s Monthly Account Statement"
+        },
+        {
+          "head": "The Scenario"
+        }
+      ]
+    },
+    {
+      "find": "Case Study 1: The Catering Dispute The Scenario",
+      "with": [
+        {
+          "head": "Case Study 1: The Catering Dispute"
+        },
+        {
+          "head": "The Scenario"
+        }
+      ]
+    },
+    {
+      "find": "Case Study 2: The Errant Delivery Bike Sale The Scenario",
+      "with": [
+        {
+          "head": "Case Study 2: The Errant Delivery Bike Sale"
+        },
+        {
+          "head": "The Scenario"
+        }
+      ]
+    },
+    {
+      "find": "Case Study 3: The Flyer Fiasco The Scenario",
+      "with": [
+        {
+          "head": "Case Study 3: The Flyer Fiasco"
+        },
+        {
+          "head": "The Scenario"
+        }
+      ]
+    },
+    {
+      "find": "Case Study 2: The Eco-Friendly Packaging Switch The Scenario",
+      "with": [
+        {
+          "head": "Case Study 2: The Eco-Friendly Packaging Switch"
+        },
+        {
+          "head": "The Scenario"
+        }
+      ]
+    },
+    {
+      "find": "Discussing discharge of a business contract Group activity 4.2",
+      "with": [
+        {
+          "head": "Discussing discharge of a business contract"
+        },
+        {
+          "head": "Group Activity 4.2"
+        }
+      ]
+    },
+    {
+      "find": "Discussing reasons for entrepreneurship Identifying entrepreneurial activities in the communities Step 1: Choose Your Zone",
+      "with": [
+        {
+          "head": "Discussing reasons for entrepreneurship"
+        },
+        {
+          "head": "Identifying entrepreneurial activities in the communities"
+        },
+        {
+          "head": "Step 1: Choose Your Zone"
+        }
+      ]
+    },
+    {
+      "find": "Read the following case studies and answer questions that follow. Case Study 1",
+      "with": [
+        {
+          "para": "Read the following case studies and answer the questions that follow."
+        },
+        {
+          "head": "Case Study 1"
+        }
+      ]
+    },
+    {
+      "find": "Read the following case studies and answer questions that follow. Case Study 1",
+      "with": [
+        {
+          "para": "Read the following case studies and answer the questions that follow."
+        },
+        {
+          "head": "Case Study 1"
+        }
+      ]
+    },
+    {
+      "find": "The Product Journey Case Study Instructions:",
+      "with": [
+        {
+          "head": "The Product Journey Case Study"
+        },
+        {
+          "head": "Instructions:"
+        }
+      ]
+    },
+    {
+      "find": "Task: Observe Local Services Instructions:",
+      "with": [
+        {
+          "head": "Task: Observe Local Services"
+        },
+        {
+          "head": "Instructions:"
+        }
+      ]
+    },
+    {
+      "find": "Go through each item and explain why it fits its category and how it might link to the other stages. For instance, “growing wheat”",
+      "with": [
+        {
+          "listitem": "Go through each item and explain why it fits its category and how it might link to the other stages. For instance, “growing wheat” (primary) provides the material for “baking a cake” (secondary, as the flour is used for baking).",
+          "marker": "3."
+        }
+      ]
+    },
+    {
+      "find": "(primary) provides the material for “baking a cake” (secondary, as the flour is used for baking).",
+      "with": []
+    },
+    {
+      "find": "You will be divided into small groups groups and pick a product",
+      "with": [
+        {
+          "listitem": "You will be divided into small groups and pick a product",
+          "marker": "1."
+        }
+      ]
+    },
+    {
+      "find": "Date: 05/11/2026Katwishi  Ltd",
+      "with": [
+        {
+          "para": "**Katwishi Ltd**"
+        }
+      ]
+    },
+    {
+      "find": "P.O. Box 23456, Samfya",
+      "with": [
+        {
+          "para": "P.O. Box 23456, Samfya"
+        },
+        {
+          "para": "Date: 05/11/2026"
+        }
+      ]
+    },
+    {
+      "find": "DATE DESCRIPTIONDEBIT  (K)CREDIT (K)   BALANCE (K)",
+      "with": []
+    },
+    {
+      "find": "10/10/2026Balance  Brought Forward 5,000.00",
+      "with": []
+    },
+    {
+      "find": "30/10/2026Credit  Note (Damaged Goods) (c) 5,200.00",
+      "with": []
+    },
+    {
+      "find": "─────────────────────────────────────────────",
+      "with": []
+    },
+    {
+      "find": "Case Study 3: Undercharged Blunder",
+      "with": [
+        {
+          "head": "Case Study 3: Undercharged Blunder"
+        }
+      ]
+    },
+    {
+      "find": "Case Study: Read and answers questions that follow",
+      "with": [
+        {
+          "head": "Case Study: Read and answer the questions that follow"
+        }
+      ]
+    },
+    {
+      "find": "Scenario 1: Discharge by Performance The Case",
+      "with": [
+        {
+          "head": "Scenario 1: Discharge by Performance"
+        },
+        {
+          "head": "The Case"
+        }
+      ]
+    },
+    {
+      "find": "Scenario 2: Discharge by Death of a Partner The Case",
+      "with": [
+        {
+          "head": "Scenario 2: Discharge by Death of a Partner"
+        },
+        {
+          "head": "The Case"
+        }
+      ]
+    },
+    {
+      "find": "Scenario 5: Discharge by Terminal Illness The Case",
+      "with": [
+        {
+          "head": "Scenario 5: Discharge by Terminal Illness"
+        },
+        {
+          "head": "The Case"
+        }
+      ]
+    },
+    {
+      "find": "Scenario 3: Discharge by Insanity (Mental Incapacity)",
+      "with": [
+        {
+          "head": "Scenario 3: Discharge by Insanity (Mental Incapacity)"
+        }
+      ]
+    },
+    {
+      "find": "Wholesale Trade and Retail Trade: Competence-Based Test Read the following scenario and answer questions which follow Scenario",
+      "with": [
+        {
+          "head": "Wholesale Trade and Retail Trade: Competence-Based Test"
+        },
+        {
+          "para": "Read the following scenario and answer the questions which follow."
+        },
+        {
+          "head": "Scenario"
+        }
+      ]
+    },
+    {
+      "find": "End of Topic 3 Test: Home Trade (Retail and Wholesale) Read the following scenarios and answer questions that follow Scenario A: Starting Banda’s Retail Shop",
+      "with": [
+        {
+          "head": "End of Topic 3 Test: Home Trade (Retail and Wholesale)"
+        },
+        {
+          "para": "Read the following scenarios and answer the questions that follow."
+        },
+        {
+          "head": "Scenario A: Starting Banda’s Retail Shop"
+        }
+      ]
+    },
+    {
+      "find": "Distinguishing between an offer and an invitation to treat Read the two scenarios below and answer questions that follow: Scenario 1",
+      "with": [
+        {
+          "head": "Distinguishing between an offer and an invitation to treat"
+        },
+        {
+          "para": "Read the two scenarios below and answer the questions that follow:"
+        },
+        {
+          "head": "Scenario 1"
+        }
+      ]
+    },
+    {
+      "find": "read the following scenarios ans answer questions hat follow. Case Study 1: The Solar-Powered Irrigation Start-Up",
+      "with": [
+        {
+          "para": "Read the following scenarios and answer the questions that follow."
+        },
+        {
+          "head": "Case Study 1: The Solar-Powered Irrigation Start-Up"
+        }
+      ]
     }
   ],
   "dropImage": [
-    "imp_image5"
+    "imp_image5",
+    "imp_image6"
+  ],
+  "remove": [],
+  "removeRange": [
+    {
+      "from": "Authors iii",
+      "to": "TOPIC 1: COMMERCE 1"
+    },
+    {
+      "from": "TOPIC 1: COMMERCE 1",
+      "to": "TOPIC 1: COMMERCE"
+    }
+  ],
+  "setHeading": [
+    {
+      "find": "Sub-Topic 1.2.2: Specialisation Explaining specialisation Activity 2.12",
+      "text": "Sub-Topic 1.2.2: Specialisation",
+      "as": "h2"
+    },
+    {
+      "find": "Sub-Topic 1.2.3: Factors of Production Explaining Factors of production",
+      "text": "Sub-Topic 1.2.3: Factors of Production",
+      "as": "h2"
+    },
+    {
+      "find": "Sub-Topic 15.1: Entrepreneur",
+      "text": "Sub-Topic 1.5.1: Entrepreneur",
+      "as": "h2"
+    },
+    {
+      "find": "Sub-Topic 1.3.2: Wholesale Trade Practice running a wholesale business. Describing wholesale trade",
+      "text": "Sub-Topic 1.3.2: Wholesale Trade",
+      "as": "h2"
+    },
+    {
+      "find": "Sub-Topic 1.1.1: Introduction to Commerce",
+      "text": "Sub-Topic 1.1.1: Introduction to Commerce",
+      "as": "h2",
+      "near": "Specific competence 1.1.1.1"
+    },
+    {
+      "find": "Stating the effects of production on the environment.",
+      "text": "Stating the effects of production on the environment",
+      "as": "head"
+    },
+    {
+      "find": "Practicing possible solutions to the effects of production on the environment",
+      "text": "Practicing possible solutions to the effects of production on the environment",
+      "as": "head"
+    },
+    {
+      "find": "Researching on the factors to consider before putting up a retail business",
+      "text": "Researching on the factors to consider before putting up a retail business",
+      "as": "head"
+    },
+    {
+      "find": "Investigating opportunities and challenges of running a retail business",
+      "text": "Investigating opportunities and challenges of running a retail business",
+      "as": "head"
+    },
+    {
+      "find": "Investigating opportunities and challenges of running a wholesale business",
+      "text": "Investigating opportunities and challenges of running a wholesale business",
+      "as": "head"
+    },
+    {
+      "find": "Applying the terms and conditions of sale and payments (Trade and Cash Discounts)",
+      "text": "Applying the terms and conditions of sale and payments (Trade and Cash Discounts)",
+      "as": "head"
+    },
+    {
+      "find": "Engaging in entrepreneurial activities identified in the communities.",
+      "text": "Engaging in entrepreneurial activities identified in the communities",
+      "as": "head"
+    }
+  ],
+  "insertHead": [
+    {
+      "before": "Sub-Topic 1.1.1: Introduction to Commerce",
+      "near": "Specific competence 1.1.1.1",
+      "head": "TOPIC 1: COMMERCE",
+      "as": "h1"
+    },
+    {
+      "before": "Sub-Topic 1.2.1: Stages of Production",
+      "near": "Exhibit understanding of importance of Specialisation",
+      "head": "TOPIC 2: PRODUCTION",
+      "as": "h1"
+    },
+    {
+      "before": "Sub-Topic 1.3.1: Retail Trade",
+      "near": "Practice running a Retail Business",
+      "head": "TOPIC 3: HOME TRADE",
+      "as": "h1"
+    },
+    {
+      "before": "Sub-Topic 1.4.1: Business Contracts",
+      "near": "Exhibit knowledge of a Business Contract",
+      "head": "TOPIC 4: CONTRACTS",
+      "as": "h1"
+    },
+    {
+      "before": "Sub-Topic 1.5.1: Entrepreneur",
+      "near": "Exhibit Personal Entrepreneurial",
+      "head": "TOPIC 5: ENTREPRENEURSHIP",
+      "as": "h1"
+    },
+    {
+      "before": "Part 1: Brainstorming",
+      "near": "Your teacher tells you to create greeting cards",
+      "head": "Activity 2.12",
+      "as": "head"
+    },
+    {
+      "before": "Remember in our previous lesson",
+      "near": "Name the type of trade shown in the picture above",
+      "head": "Describing wholesale trade",
+      "as": "head"
+    },
+    {
+      "before": "Book has been thoughtfully prepared",
+      "head": "FOREWORD",
+      "as": "h1"
+    },
+    {
+      "before": "Learner’s Book! This comprehensive guide",
+      "head": "PREFACE",
+      "as": "h1"
+    },
+    {
+      "before": "The creation of this",
+      "head": "ACKNOWLEDGEMENTS",
+      "as": "h1"
+    },
+    {
+      "before": "Learner’s Book! This exciting resource",
+      "head": "INTRODUCTION",
+      "as": "h1"
+    }
+  ],
+  "dropHeads": [
+    "Topic 1: Commerce",
+    "Topic 2: Production",
+    "Topic 3: Home Trade",
+    "Topic 4: Contracts",
+    "Topic 5: Entrepreneurship",
+    "TOPIC 4 Business Contracts"
+  ],
+  "mergePara": [
+    {
+      "find": "Deputy Head at Mapalo"
+    },
+    {
+      "find": "paramount to your"
+    },
+    {
+      "find": "as well as broader"
+    },
+    {
+      "find": "Think about both"
+    },
+    {
+      "find": "being sold in the market?"
+    },
+    {
+      "find": "List the trade activity"
+    },
+    {
+      "find": "facilitating their access to a"
+    },
+    {
+      "find": "directly stimulates the expansion of"
+    },
+    {
+      "find": "specific type of tax"
+    },
+    {
+      "find": "who observes the signing of a contract"
+    },
+    {
+      "find": "raise cash for his"
+    },
+    {
+      "find": "Finished products (furniture) from"
+    },
+    {
+      "find": "Tertiary services such as transport,"
+    },
+    {
+      "find": "the potential for"
+    },
+    {
+      "find": "Entrepreneurship allows individuals to turn"
+    },
+    {
+      "find": "Starting and running a business"
+    },
+    {
+      "find": "Although entrepreneurs often"
+    },
+    {
+      "find": "Where do you see"
+    },
+    {
+      "find": "both raw and processed"
+    },
+    {
+      "find": "divided into small groups and pick a product"
+    },
+    {
+      "find": "depending on"
+    },
+    {
+      "find": "a great way to find"
+    }
+  ],
+  "removeWhereNext": [],
+  "subtext": [
+    {
+      "from": "Each unit is structured",
+      "to": "Each topic is structured"
+    },
+    {
+      "from": "Unit Introduction",
+      "to": "Topic Introduction"
+    },
+    {
+      "from": "›",
+      "to": "’"
+    },
+    {
+      "from": "sustainableand  facilitating",
+      "to": "sustainable ………… and facilitating"
+    },
+    {
+      "from": "expansion of ,",
+      "to": "expansion of …………,"
+    },
+    {
+      "from": "collect duty, a specific",
+      "to": "collect ………… duty, a specific"
+    },
+    {
+      "from": "work. .",
+      "to": "work."
+    },
+    {
+      "from": "apologiz",
+      "to": "apologis"
+    },
+    {
+      "from": "capitaliz",
+      "to": "capitalis"
+    },
+    {
+      "from": "centraliz",
+      "to": "centralis"
+    },
+    {
+      "from": "collateraliz",
+      "to": "collateralis"
+    },
+    {
+      "from": "computeriz",
+      "to": "computeris"
+    },
+    {
+      "from": "digitiz",
+      "to": "digitis"
+    },
+    {
+      "from": "fertiliz",
+      "to": "fertilis"
+    },
+    {
+      "from": "optimiz",
+      "to": "optimis"
+    },
+    {
+      "from": "organiz",
+      "to": "organis"
+    },
+    {
+      "from": "pasteuriz",
+      "to": "pasteuris"
+    },
+    {
+      "from": "personaliz",
+      "to": "personalis"
+    },
+    {
+      "from": "prioritiz",
+      "to": "prioritis"
+    },
+    {
+      "from": "realiz",
+      "to": "realis"
+    },
+    {
+      "from": "revitaliz",
+      "to": "revitalis"
+    },
+    {
+      "from": "specializ",
+      "to": "specialis"
+    },
+    {
+      "from": "authoriz",
+      "to": "authoris"
+    },
+    {
+      "from": "urbaniz",
+      "to": "urbanis"
+    },
+    {
+      "from": "Computeriz",
+      "to": "Computeris"
+    },
+    {
+      "from": " labor ",
+      "to": " labour "
+    },
+    {
+      "from": " labor,",
+      "to": " labour,"
+    },
+    {
+      "from": " labor.",
+      "to": " labour."
+    },
+    {
+      "from": "Labor cost",
+      "to": "Labour cost"
+    },
+    {
+      "from": "endeavor",
+      "to": "endeavour"
+    },
+    {
+      "from": "catalogs",
+      "to": "catalogues"
+    },
+    {
+      "from": "catalog ",
+      "to": "catalogue "
+    },
+    {
+      "from": "neighbor",
+      "to": "neighbour"
+    },
+    {
+      "from": "traveling",
+      "to": "travelling"
+    },
+    {
+      "from": "fulfills",
+      "to": "fulfils"
+    },
+    {
+      "from": "jewelry",
+      "to": "jewellery"
+    },
+    {
+      "from": "centered on",
+      "to": "centred on"
+    },
+    {
+      "from": "trading license",
+      "to": "trading licence"
+    },
+    {
+      "from": "License +",
+      "to": "Licence +"
+    },
+    {
+      "from": "«",
+      "to": "“"
+    },
+    {
+      "from": "»",
+      "to": "”"
+    },
+    {
+      "from": "of labor",
+      "to": "of labour"
+    },
+    {
+      "from": "given above..",
+      "to": "given above."
+    },
+    {
+      "from": "for Apex to find",
+      "to": "for CellHub to find"
+    },
+    {
+      "from": "this is a document prepared by the seller",
+      "to": "This is a document prepared by the seller"
+    },
+    {
+      "from": "dishonored checks",
+      "to": "dishonoured cheques"
+    },
+    {
+      "from": "viewing centers",
+      "to": "viewing centres"
+    }
+  ],
+  "boldLines": [],
+  "uniformMarkers": true,
+  "tightSection": [
+    {
+      "title": "PREFACE",
+      "spacing": "0.9em",
+      "sig": "5mm"
+    },
+    {
+      "title": "INTRODUCTION",
+      "spacing": "1.1em"
+    }
+  ],
+  "uniformImages": 60,
+  "runningFooters": [
+    "Commerce Form 1 - Learners Book"
+  ],
+  "recolor": [
+    {
+      "from": "A87A2D",
+      "to": "111112"
+    }
+  ],
+  "tables": [
+    {
+      "match": "12/10/2026",
+      "columns": [
+        "Date",
+        "Description",
+        "Debit (K)",
+        "Credit (K)",
+        "Balance (K)"
+      ],
+      "rows": [
+        [
+          "10/10/2026",
+          "Balance Brought Forward",
+          "",
+          "",
+          "5,000.00"
+        ],
+        [
+          "12/10/2026",
+          "EFT",
+          "",
+          "900.00",
+          "(a)"
+        ],
+        [
+          "18/10/2026",
+          "Invoice No. 007",
+          "1,700.00",
+          "",
+          "(b)"
+        ],
+        [
+          "30/10/2026",
+          "Credit Note (Damaged Goods)",
+          "",
+          "(c)",
+          "5,200.00"
+        ]
+      ]
+    }
   ]
 }
