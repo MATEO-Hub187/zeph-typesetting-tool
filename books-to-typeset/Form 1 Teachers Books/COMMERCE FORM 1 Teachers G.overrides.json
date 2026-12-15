@@ -61,6 +61,12 @@
       "find": "specialisation and division of labor increase factory efficiency:",
       "text": "specialisation and division of labour increase factory efficiency:",
       "as": "head"
+    },
+    {
+      "find": "Describing Needs and Wants",
+      "near": "Activity 2.5 (Sorting Game)",
+      "text": "Describing Needs and Wants",
+      "as": "head"
     }
   ],
   "replaceBlocks": [
@@ -207,6 +213,27 @@
         {
           "listitem": "Airtime (K10) *(Context-dependent)*",
           "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Activity 2.5",
+      "with": [
+        {
+          "head": "Activity 2.5 (Sorting Game)"
+        }
+      ]
+    },
+    {
+      "find": "Sorting Game",
+      "with": []
+    },
+    {
+      "find": "Present: Have each group briefly present their categorisation and reasoning to the class",
+      "with": [
+        {
+          "listitem": "**Present:** Have each group briefly present their categorisation and reasoning to the class.",
+          "marker": "5."
         }
       ]
     }
@@ -836,6 +863,10 @@
     {
       "from": "increased Export Revenue",
       "to": "Increased Export Revenue"
+    },
+    {
+      "from": "necessary for survival or basic functioning",
+      "to": "necessary for survival or basic functioning."
     }
   ]
 }
