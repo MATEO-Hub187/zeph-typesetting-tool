@@ -1023,7 +1023,8 @@
     "Step 3: Calculate Credit Note Value (c)",
     "Invite a Guest Speaker to Talk about Their Experiences with Documents Used in Home Trade:",
     "Conduct a Survey on the Impact of Documents Used in Home Trade on Local Businesses:",
-    "Develop a Business Plan for a Small-Scale Enterprise, Incorporating Documents Used in Home Trade Principles:"
+    "Develop a Business Plan for a Small-Scale Enterprise, Incorporating Documents Used in Home Trade Principles:",
+    "If the contract allowed Mutale to use apprentices..."
   ],
   "subtext": [
     {
@@ -1261,6 +1262,14 @@
     {
       "from": "immediate frustration and automatic discharge",
       "to": "immediate frustration and automatic discharge."
+    },
+    {
+      "from": "discharge by frustration due to personal incapacity",
+      "to": "discharge by frustration due to personal incapacity."
+    },
+    {
+      "from": "legally frustrates and discharges the contract",
+      "to": "legally frustrates and discharges the contract."
     }
   ],
   "tables": [
