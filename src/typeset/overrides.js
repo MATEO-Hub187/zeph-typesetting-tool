@@ -1734,6 +1734,7 @@ function applyOverrides(blocks, ov) {
   // first block containing `from` up to (but NOT including) the next block containing
   // `to`. Use when the two anchors share text a plain `remove` can't tell apart (e.g. a
   // duplicated/mislabelled sub-topic heading that must go while its twin stays).
+  // `toEnd: true` (instead of `to`) deletes through the last block of the manuscript.
   // Optional `after`: only start searching for `from` AFTER the block containing this
   // text — needed when `from` itself repeats book-wide (e.g. a duplicated lesson whose
   // heading "LISTENING AND SPEAKING: LESSON 1" is not unique) so the removal targets
@@ -1747,7 +1748,7 @@ function applyOverrides(blocks, ov) {
     }
     const start = blocks.findIndex((b, i) => i >= base && blockPlain(b).includes(rr.from));
     if (start < 0) { console.warn("!  removeRange start not matched:", rr.from); continue; }
-    let end = blocks.findIndex((b, i) => i > start && blockPlain(b).includes(rr.to));
+    let end = rr.toEnd ? blocks.length : blocks.findIndex((b, i) => i > start && blockPlain(b).includes(rr.to));
     if (end < 0) { console.warn("!  removeRange end not matched:", rr.to); continue; }
     blocks.splice(start, end - start);
   }

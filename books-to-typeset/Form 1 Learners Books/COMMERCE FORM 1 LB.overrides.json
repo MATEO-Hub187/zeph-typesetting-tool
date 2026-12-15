@@ -551,6 +551,14 @@
     {
       "from": "TOPIC 1: COMMERCE 1",
       "to": "TOPIC 1: COMMERCE"
+    },
+    {
+      "from": "Exercise 2.6",
+      "to": "Discussing various forms of specialisation"
+    },
+    {
+      "from": "End of Topic Test: TOPIC 5 - ENTREPRENEURSHIP",
+      "toEnd": true
     }
   ],
   "setHeading": [
@@ -613,6 +621,21 @@
     {
       "find": "Engaging in entrepreneurial activities identified in the communities.",
       "text": "Engaging in entrepreneurial activities identified in the communities",
+      "as": "head"
+    },
+    {
+      "find": "Exercise 2.7",
+      "text": "Exercise 2.6",
+      "as": "head"
+    },
+    {
+      "find": "Exercise 2.8",
+      "text": "Exercise 2.7",
+      "as": "head"
+    },
+    {
+      "find": "Exercise 2.9",
+      "text": "Exercise 2.8",
       "as": "head"
     }
   ],
