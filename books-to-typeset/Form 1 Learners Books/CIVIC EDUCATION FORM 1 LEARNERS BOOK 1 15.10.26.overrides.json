@@ -784,5 +784,6 @@
     }
   ],
   "removeRange": [],
-  "remove": []
+  "remove": [],
+  "plainAuthors": true
 }

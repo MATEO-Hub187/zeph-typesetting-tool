@@ -1196,9 +1196,27 @@
         // little — one long line ran off the band and under the ZEPH logo)
         #let many = byline.len() > 3
         #let half = calc.ceil(byline.len() / 2)
-        #place(top + center, dy: if many { 199mm } else { 201mm }, rotate(if T.at("authorsTilt", default: true) { -2deg } else { 0deg }, reflow: false, box(fill: T.primary, inset: (x: 15pt, y: if many { 5pt } else { 8pt }), radius: 4pt)[
+        #if T.at("authorsPlain", default: false) {
+          // plain names (no coloured tag): up to three level, centred rows of balanced length
+          let n = byline.len()
+          let rows = calc.min(3, calc.ceil(n / 4))
+          let per = calc.div-euclid(n, rows)
+          let extra = calc.rem-euclid(n, rows)
+          let lines = ()
+          let at = 0
+          for r in range(rows) {
+            let take = per + if r < extra { 1 } else { 0 }
+            lines.push(byline.slice(at, at + take).join("   •   "))
+            at += take
+          }
+          place(top + center, dy: 199mm, block(width: 170mm)[
+            #set par(leading: 0.6em)
+            #align(center)[#text(fill: deepteal, weight: "bold", size: 10pt)[#lines.join(linebreak())]]])
+        } else {
+        place(top + center, dy: if many { 199mm } else { 201mm }, rotate(if T.at("authorsTilt", default: true) { -2deg } else { 0deg }, reflow: false, box(fill: T.primary, inset: (x: 15pt, y: if many { 5pt } else { 8pt }), radius: 4pt)[
           #set par(leading: 0.45em)
           #align(center)[#text(fill: white, weight: "bold", size: if many { 10pt } else { 12pt }, tracking: 0.3pt)[#if many [#byline.slice(0, half).join("   •   ") \ #byline.slice(half).join("   •   ")] else [#byline.join("   •   ")]]]]))
+        }
       ]
       // --- publisher + logo, bottom centre ---
       #place(bottom + center, dy: -13mm, align(center)[
