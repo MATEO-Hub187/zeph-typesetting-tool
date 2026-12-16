@@ -405,6 +405,10 @@ function applyAutoFrontRefs(list) {
       push(withMarks, "fig", m[1], m[2]);
       continue;
     }
+    if ((b.t === "imagerow" || b.t === "sidefig") && Array.isArray(b.images)) {          // a row of pictures, each with its own caption
+      for (const im of b.images) if (im.caption && (m = String(im.caption).match(FIG))) push(withMarks, "fig", m[1], m[2]);
+      continue;
+    }
     const isText = b.t === "para" || b.t === "figcaption";
     const isHeadish = b.t === "head" || b.t === "label" || b.t === "h2" || b.t === "h3";
     if (!isText && !isHeadish) continue;
@@ -412,10 +416,11 @@ function applyAutoFrontRefs(list) {
     // a caption paragraph must LOOK like a caption (centred or wholly italic) so a body
     // sentence that merely starts "Table 3 shows…" is not mistaken for one; a heading
     // ("Table 3: …") is already a distinct block and is accepted on the text match alone.
-    const capish = isHeadish || b.align === "center" || (b.segs && b.segs.length && b.segs.every((s) => s.it));
+    const capish = isHeadish || b.t === "figcaption" || b.align === "center" || (b.segs && b.segs.length && b.segs.every((s) => s.it))
+      || (b.segs && b.segs.length > 1 && b.segs[0].b && b.segs.slice(1).every((s) => s.it));   // bold "Table 3: " + italic title
     if (!capish) continue;
     if ((m = txt.match(TAB))) push(withMarks, "tab", m[1], m[2]);
-    else if (isHeadish && (m = txt.match(FIG))) push(withMarks, "fig", m[1], m[2]);
+    else if ((isHeadish || b.t === "figcaption") && (m = txt.match(FIG))) push(withMarks, "fig", m[1], m[2]);
   }
   list = withMarks;
   // 2) locate the List of Figures + Acronyms sections and the body boundary.
@@ -427,11 +432,17 @@ function applyAutoFrontRefs(list) {
   const acrI = findH1(/^ACRONYMS\b/i);
   const lofEnd = sectionEnd(lofI);                    // covers the stale loentry lines
   const lofSection = [list[lofI], { t: "listof", kind: "fig" }];
-  const lotSection = [{ t: "h1", text: "LIST OF TABLES" }, { t: "listof", kind: "tab" }];
+  // the manuscript's own List of Tables (stale page numbers) is replaced by the built one,
+  // and left out altogether when the body carries no captioned table
+  const lotI = findH1(/^LIST OF TABLES$/i);
+  const lotEnd = lotI >= 0 ? sectionEnd(lotI) : -1;
+  const lotSection = list.some((x) => x.t === "lofmark" && x.kind === "tab")
+    ? [{ t: "h1", text: "LIST OF TABLES" }, { t: "listof", kind: "tab" }] : [];
   let acrSection = null, acrEnd = -1;
   if (acrI >= 0) { acrEnd = sectionEnd(acrI); acrSection = list.slice(acrI, acrEnd); }
   const moved = new Set();
   for (let i = lofI; i < lofEnd; i++) moved.add(i);
+  if (lotI >= 0) for (let i = lotI; i < lotEnd; i++) moved.add(i);
   if (acrI >= 0) for (let i = acrI; i < acrEnd; i++) moved.add(i);
   const bundle = [...lofSection, ...lotSection, ...(acrSection || [])];
   const res = [];

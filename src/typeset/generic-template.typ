@@ -2531,6 +2531,16 @@
     [#page])
 ]
 
+// ---- auto List of Figures / Tables (opt-in "autoFrontRefs"): an invisible marker sits at each
+// captioned figure/table; the list queries them and reads the page counter at each one, so the
+// page numbers are the real typeset pages. ----
+#let lofmark(kind, num, title) = [#metadata((kind: kind, num: num, title: title)) <zeph-lo>]
+#let listof(kind) = context {
+  for it in query(<zeph-lo>).filter(m => m.value.kind == kind) {
+    loentry(it.value.num, it.value.title, str(counter(page).at(it.location()).first()))
+  }
+}
+
 // ---- data table (rich cells: each cell is (text, img)) -------------------
 #let dtable(rows, noHeader: false, widths: none) = if rows.len() > 0 and rows.at(0).len() > 0 {
   v(2pt)

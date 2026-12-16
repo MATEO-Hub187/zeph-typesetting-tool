@@ -290,6 +290,9 @@ const THEMES = {
   // Commerce (Form 1-4): a business blue with a gold accent and a teal third colour, clear of
   // geography's green and travel's teal.
   commerce:  zeph({ subject: "Commerce", signature: "1f4e8c", primary: "1f4e8c", primary2: "3b7bc4", accent: "e0a32e", cyan: "2fa39a" }),
+  // Civic Education (Form 1-4): a deep civic red (the Zambian flag's red) with a gold accent and
+  // a teal third colour, clear of commerce's blue and geography's green.
+  civic:     zeph({ subject: "Civic Education", signature: "9c1f2e", primary: "9c1f2e", primary2: "c0414f", accent: "e0a32e", cyan: "2f8f8a" }),
   geography: zeph({ subject: "Geography",          signature: "18704a", primary: "18704a", primary2: "2a9668", accent: "d98a2b", cyan: "2b7fb8", coverStyle: "form2" }),
   // Agricultural Science (Form 1) — a "harvest" palette: olive-leaf green primary with
   // a wheat-gold accent and a rain-blue third colour, kept clear of geography's deep map
@@ -395,6 +398,7 @@ function autoTheme(name) {
   if (/art\s*(and|&|,)?\s*(design|crafts?)|art\s+and\s+design/i.test(name)) return "art";
   if (/geograph/i.test(name)) return "geography";
   if (/commerce/i.test(name)) return "commerce";
+  if (/civic/i.test(name)) return "civic";
   if (/musical\s*arts?/i.test(name)) return "musicalarts";
   if (/agricultur/i.test(name)) return "agriculture";
   if (/food\s*(and|&)?\s*nutrition|nutrition/i.test(name)) return "foodnutrition";

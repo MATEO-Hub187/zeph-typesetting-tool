@@ -838,6 +838,9 @@ async function typesetOne(docxPath, themeName) {
     fmSpacing: ov.fmSpacing || ((THEMES[theme] || {}).boxActivities ? "1.3em" : "1.9em"),   // (fmSpacing: a book whose front sections spill their signature onto a page of its own)
   }, detectName);
 
+  // autoFrontRefs: true — rebuild the List of Figures / List of Tables with the REAL typeset
+  // page numbers (the manuscript's own lists carry the Word page numbers, which never match).
+  if (seriesLike && ov.autoFrontRefs) blocks = applyAutoFrontRefs(blocks);
   // An ISBN supplied in the overrides is shown on the covers (no barcode).
   if (ov.isbn) for (const b of blocks) if (b.t === "cover" || b.t === "backcover") b.isbn = ov.isbn;
   // "barcode": true — draw the ISBN's EAN-13 barcode (the ISBN above it) in the back cover's white box

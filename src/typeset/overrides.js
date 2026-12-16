@@ -134,9 +134,9 @@ function applyOverrides(blocks, ov) {
   // has NO caption, e.g. a figure whose number was baked into the picture and has been
   // cropped out). `index` picks which image in a row (default 0); `text` is written.
   for (const sc of ov.setCaption || []) {
-    let b = flat.find((x) => sc.file
-      ? ((x.t === "image" && (x.file || "").includes(sc.file)) || (x.t === "imagerow" && (x.images || []).some((im) => (im.file || "").includes(sc.file))))
-      : ((x.t === "imagerow" && (x.images || []).some((im) => (im.caption || "").includes(sc.near))) || (typeof x.caption === "string" && x.caption.includes(sc.near))));
+    let b = [...flat, ...blocks.filter((x) => x && x.t === "sidefig")].find((x) => sc.file
+      ? ((x.t === "image" && (x.file || "").includes(sc.file)) || ((x.t === "imagerow" || x.t === "sidefig") && (x.images || []).some((im) => (im.file || "").includes(sc.file))))
+      : (((x.t === "imagerow" || x.t === "sidefig") && (x.images || []).some((im) => (im.caption || "").includes(sc.near))) || (typeof x.caption === "string" && x.caption.includes(sc.near))));
     if (!b && sc.near) {
       const idx = flat.findIndex(x => blockPlain(x).includes(sc.near));
       if (idx >= 0) {
@@ -147,7 +147,7 @@ function applyOverrides(blocks, ov) {
       }
     }
     if (!b) { console.warn("!  setCaption not matched:", sc.near || sc.file); continue; }
-    if (b.t === "imagerow") {
+    if (b.t === "imagerow" || b.t === "sidefig") {
       let idx = sc.index || 0;
       if (sc.file) { const j = b.images.findIndex((im) => (im.file || "").includes(sc.file)); if (j >= 0) idx = j; }
       const im = b.images[idx]; if (im) im.caption = sc.text;

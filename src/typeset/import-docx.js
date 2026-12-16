@@ -198,8 +198,18 @@ function extractTextboxBoxes(rawDoc, out, numMap) {
   for (let si = 0; si < drawingSpans.length; si++) {
     const [spanStart, spanEnd] = drawingSpans[si];
     const d = rawDoc.slice(spanStart, spanEnd);
-    const tbm = d.match(/<w:txbxContent>([\s\S]*?)<\/w:txbxContent>/);
-    if (!tbm) continue;
+    // A grouped drawing (wpg:wgp) can hold SEVERAL text boxes — typically the box's title
+    // in one and its body in the next. Read them all, in order, as one box's content.
+    const tbAll = [...d.matchAll(/<w:txbxContent>([\s\S]*?)<\/w:txbxContent>/g)];
+    if (!tbAll.length) continue;
+    // Word keeps a group's boxes in drawing (z-) order, which is not always reading order: a
+    // title box ("EXERCISE 2") drawn LAST would land at the end of its own box. A one-paragraph
+    // box that is a box title is read first.
+    const boxText = (s) => [...s.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>/g)].map((t) => t[1]).join("").trim();
+    const isTitleBox = (m) => (m[1].match(/<\/w:p>/g) || []).length === 1 && ["activity", "exercise", "assessment"].includes(boxKindFromTitle(boxText(m[1])));
+    const titleAt = tbAll.findIndex(isTitleBox);
+    if (titleAt > 0) tbAll.unshift(...tbAll.splice(titleAt, 1));
+    const tbm = [null, tbAll.map((m) => m[1]).join("")];
     // A drawing that's fundamentally a PHOTO (not a text box) carries its <a:blip>
     // outside the text box's own content — e.g. a picture-filled shape. A blip
     // belonging to a picture the box's OWN prose embeds (an illustrative diagram
@@ -208,7 +218,7 @@ function extractTextboxBoxes(rawDoc, out, numMap) {
     // old behaviour) wrongly treated any such box as "just a photo" and skipped it,
     // so its title+body+list fell through to a generic paragraph-merge fallback
     // that flattened them into one garbled, unstyled block.
-    const outsideTextbox = d.slice(0, tbm.index) + d.slice(tbm.index + tbm[0].length);
+    const outsideTextbox = d.replace(/<w:txbxContent>[\s\S]*?<\/w:txbxContent>/g, "");
     if (/<a:blip\b/.test(outsideTextbox)) continue;            // a real picture — leave it alone
     // A box's floating shape can carry a NESTED TABLE (a reference table inside a
     // Learning Activity/Exercise/Assessment) — mask it out first (maskTables), like the
@@ -328,6 +338,44 @@ function extractTextboxBoxes(rawDoc, out, numMap) {
   }
   result += rawDoc.slice(last);
   return { rawDoc: result };
+}
+// An Exercise/Assessment whose title was recovered from a text box but whose questions sit in
+// a one-cell shaded table right after it (the importer reads that table as a generic `box`)
+// comes out as an empty box followed by loose framed text. Fold the table's paragraphs into
+// the exercise as its numbered questions: a numbered line (list marker or a typed "4.") opens a
+// question, a "(a.)" line is a sub-part, and a line that carries on from an unfinished sentence
+// above it ("…campaign messages" / "with the public.") joins that line.
+function foldBoxesIntoEmptyExercises(blocks) {
+  let n = 0;
+  for (let i = 0; i < blocks.length; i++) {
+    const ex = blocks[i];
+    if (!ex || (ex.t !== "exercise" && ex.t !== "assessment")) continue;
+    const had = (ex.parts || []).length;
+    let j = i + 1;
+    const parts = [];
+    for (; j < blocks.length && blocks[j] && blocks[j].t === "box"; j++) {
+      for (const p of blocks[j].body || []) {
+        if (!p || (p.t !== "para" && p.t !== "listitem")) continue;
+        const segs = (p.segs || []).map((x) => ({ ...x }));
+        const text = segs.map((x) => x.t).join("").trim();
+        if (!text) continue;
+        const typed = text.match(/^(\d{1,2})[.)]\s+/);
+        const prev = parts[parts.length - 1];
+        if ((p.isList || p.marker) && p.marker && /^\d/.test(p.marker)) parts.push({ kind: "q", q: text, qseg: segs, a: "", aseg: [], marker: p.marker, depth: 0 });
+        else if (typed) {
+          segs[0] = { ...segs[0], t: segs[0].t.replace(/^\s*\d{1,2}[.)]\s+/, "") };
+          parts.push({ kind: "q", q: text.replace(/^\d{1,2}[.)]\s+/, ""), qseg: segs, a: "", aseg: [], marker: typed[1] + ".", depth: 0 });
+        } else if (/^\(?[a-z]\.?\)/i.test(text)) parts.push({ kind: "lead", q: text, qseg: segs, indent: true });
+        else if (prev && !/[.?!:]$/.test(prev.q.trim())) { prev.qseg = [...prev.qseg, { t: " ", b: false, it: false, c: null }, ...segs]; prev.q = prev.q + " " + text; }
+        else parts.push({ kind: "lead", q: text, qseg: segs, indent: parts.some((x) => x.kind === "q") });
+      }
+    }
+    if (!parts.length || (had && parts[0].kind !== "q")) continue;   // (a box that already has questions only takes a box that carries on its numbering)
+    ex.parts = had ? [...ex.parts, ...parts] : parts;
+    blocks.splice(i + 1, j - i - 1);
+    n++;
+  }
+  if (n) console.log(`   exercise questions: ${n} exercise(s) completed from the table box that follows`);
 }
 // Swap each `@@BOXn@@` sentinel (planted by extractTextboxBoxes) for the real
 // activity/exercise/assessment block it stands for. Runs once the flat top-level `blocks`
@@ -2855,6 +2903,10 @@ async function importDocx(docxPath, opts = {}) {
     if (isTbl(x)) {
       const cells = cellsOf(tables[parseInt(x.match(/\d+/)[0], 10)]);
       if (!cells.length) continue;
+      // a one-column box table can open with a blank spacer row above its title row — skip
+      // it, or the title ("EXERCISE 1") is never seen and the whole box prints as a plain table
+      while (cells.length > 2 && cells.every((r) => r.length === 1)
+        && !cellBlocks(cells[0][0].xml).some((b) => (b.plain || "").trim() || /<w:drawing\b/.test(b.xml || "")) && !/<w:drawing\b/.test(cells[0][0].xml)) cells.shift();
       const firstFill = cells[0][0].fill;
       // The box label ("EXERCISE 1", "LEARNING ACTIVITY 2"…) is usually the first
       // paragraph, but a disorganised manuscript may glue it onto an image
@@ -3235,6 +3287,7 @@ async function importDocx(docxPath, opts = {}) {
   foldInlineCalc(blocks);
   foldDisplayCalc(blocks);
   const withBoxes = resolveTextboxBoxes(blocks, tbBoxes);
+  foldBoxesIntoEmptyExercises(withBoxes);
   // groupAssessments turns a run of numbered paragraphs into an exercise and RENUMBERS
   // its questions 1..N -- right for a learner book, destructive for a syllabus, where the
   // numbers are the document's own clause references. In this syllabus the weightings

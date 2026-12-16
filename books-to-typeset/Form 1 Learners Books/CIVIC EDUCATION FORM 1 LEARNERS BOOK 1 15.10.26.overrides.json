@@ -1,0 +1,788 @@
+{
+  "unwrapTextboxes": true,
+  "textboxHeadings": true,
+  "coversInBook": true,
+  "straightAuthors": true,
+  "subject": "Civic Education",
+  "isbn": "978-9982-01-631-5",
+  "barcode": true,
+  "coverImage": "media/civic-cover.png",
+  "authors": [
+    "Annie Musonda",
+    "Venansio Miti",
+    "Annie Zulu-Banda",
+    "Davy Mainde",
+    "Maurice Nyambe",
+    "Edward Kapili",
+    "Ferdinand Mwaka Chipindi",
+    "Njira Mtonga",
+    "Simon Kalolo Kabanda",
+    "Agness Mumba Wilkins"
+  ],
+  "layoutCredit": "Matthews Banda",
+  "replaceBlocks": [
+    {
+      "find": "ISBN: 9982-01-631-8",
+      "with": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "5mm"
+          }
+        },
+        {
+          "para": "**ISBN:** 978-9982-01-631-5",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Edited by:",
+      "with": []
+    },
+    {
+      "find": "Simon Kalolo Kabanda and Agness Mumba Wilkins",
+      "with": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3.5mm"
+          }
+        },
+        {
+          "para": "Edited by: Simon Kalolo Kabanda and Agness Mumba Wilkins",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Illustrated by:",
+      "with": []
+    },
+    {
+      "find": "Adrian Mudenda and Eustace Panga Museka",
+      "with": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3.5mm"
+          }
+        },
+        {
+          "para": "Illustrated by: Adrian Mudenda and Eustace Panga Museka",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Cover and Book layout by:",
+      "with": []
+    },
+    {
+      "find": "Kahinga K. Lufunda",
+      "with": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3.5mm"
+          }
+        },
+        {
+          "para": "Cover and Book layout by: Kahinga K. Lufunda",
+          "center": true
+        },
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3.5mm"
+          }
+        }
+      ]
+    },
+    {
+      "find": "First Published by:",
+      "with": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "5mm"
+          }
+        },
+        {
+          "para": "**First Published by:**",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Zambia Educational Publishing House Light Industrial Area",
+      "with": [
+        {
+          "para": "Zambia Educational Publishing House Light Industrial Area",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Chishango Road",
+      "with": [
+        {
+          "para": "Chishango Road",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "P.O. Box 32708",
+      "with": [
+        {
+          "para": "P.O. Box 32708",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Lusaka, Zambia",
+      "with": [
+        {
+          "para": "Lusaka, Zambia",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Printed by:",
+      "with": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "5mm"
+          }
+        },
+        {
+          "para": "**Printed by:**",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Zambia Educational Publishing House",
+      "with": [
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Dr. Beatrice Chirwa Board Chairperson",
+      "with": [
+        {
+          "para": "Dr. Beatrice Chirwa"
+        },
+        {
+          "para": "Board Chairperson ZAMBIA EDUCATIONAL PUBLISHING HOUSE"
+        }
+      ]
+    },
+    {
+      "find": "ZAMBIA EDUCATIONAL PUBLISHING HOUSE",
+      "with": []
+    },
+    {
+      "find": "Managing Director/Chief Executive Officer",
+      "with": [
+        {
+          "para": "Managing Director/Chief Executive Officer ZAMBIA EDUCATIONAL PUBLISHING HOUSE"
+        }
+      ]
+    },
+    {
+      "find": "ZAMBIA EDUCATIONAL PUBLISHING HOUSE",
+      "with": []
+    },
+    {
+      "find": "Figure 27: Local council officials caring for the environment through tree planting",
+      "with": []
+    },
+    {
+      "find": "Table 8: Key characteristics of an entrepreneur",
+      "with": [
+        {
+          "para": "**Table 9:** *Key characteristics of an entrepreneur*",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Table 9: Types of business organisations",
+      "with": [
+        {
+          "para": "**Table 10:** *Types of business organisations*",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Dr. Kenneth Kaunda",
+      "with": []
+    },
+    {
+      "find": "Chitupa",
+      "with": []
+    },
+    {
+      "find": "(c.) To stay in urban areas, local people needed a pass, known as a",
+      "with": [
+        {
+          "para": "(c.) To stay in urban areas, local people needed a pass, known as a **Chitupa**."
+        }
+      ]
+    },
+    {
+      "find": "1.4.2.1Practise  the principles of patriotism and national identity",
+      "with": [
+        {
+          "para": "1.4.2.1. Practise the principles of patriotism and national identity"
+        }
+      ]
+    },
+    {
+      "find": "CITY COUNCILS / MUNICIPAL COUNCILS",
+      "with": [
+        {
+          "raw": {
+            "t": "table",
+            "rows": [
+              [
+                {
+                  "text": "CITY COUNCILS / MUNICIPAL COUNCILS",
+                  "imgs": []
+                },
+                {
+                  "text": "TOWN COUNCILS",
+                  "imgs": []
+                }
+              ],
+              [
+                {
+                  "text": "Mayor working with Ward Councillors",
+                  "imgs": []
+                },
+                {
+                  "text": "Council Secretary working with Directors of Departments",
+                  "imgs": []
+                }
+              ],
+              [
+                {
+                  "text": "Council Chairpersons working with Ward Councillors",
+                  "imgs": []
+                },
+                {
+                  "text": "Town Clerk working with the Directors of Departments",
+                  "imgs": []
+                }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "find": "Mayor working with Ward Councillors",
+      "with": []
+    },
+    {
+      "find": "Council Chairpersons working with Ward Councillors",
+      "with": []
+    },
+    {
+      "find": "TOWN COUNCILS",
+      "with": []
+    },
+    {
+      "find": "Council Secretary working with Directors of Departments",
+      "with": []
+    },
+    {
+      "find": "Town Clerk working with the Directors of Departments",
+      "with": []
+    },
+    {
+      "find": "",
+      "with": []
+    },
+    {
+      "find": "",
+      "with": []
+    },
+    {
+      "find": "",
+      "with": []
+    },
+    {
+      "find": "",
+      "with": []
+    },
+    {
+      "find": "National Identity: A sense of belonging to a nation, often",
+      "with": [
+        {
+          "para": "**National Identity:** A sense of belonging to a nation, often"
+        }
+      ]
+    }
+  ],
+  "setHeading": [
+    {
+      "find": "AUTHORS",
+      "text": "AUTHORS",
+      "as": "h1"
+    },
+    {
+      "find": "PREFACE",
+      "text": "PREFACE",
+      "as": "h1"
+    },
+    {
+      "find": "ACKNOWLEDGEMENT",
+      "text": "ACKNOWLEDGEMENTS",
+      "as": "h1"
+    },
+    {
+      "find": "INTRODUCTION",
+      "text": "INTRODUCTION",
+      "as": "h1"
+    },
+    {
+      "find": "TOPIC 1.1.",
+      "text": "TOPIC 1.1: INTRODUCTION TO CIVIC EDUCATION",
+      "as": "h1",
+      "mergeNext": true
+    },
+    {
+      "find": "TOPIC 1.2.:",
+      "text": "TOPIC 1.2: POLITICAL DEVELOPMENT OF ZAMBIA",
+      "as": "h1",
+      "mergeNext": true
+    },
+    {
+      "find": "TOPIC 1.6:",
+      "text": "TOPIC 1.6: LOCAL AND CENTRAL GOVERNMENT",
+      "as": "h1",
+      "mergeNext": true
+    },
+    {
+      "find": "TOPIC 1.7:",
+      "text": "TOPIC 1.7: PERSONAL FINANCE MANAGEMENT",
+      "as": "h1",
+      "mergeNext": true
+    },
+    {
+      "find": "TOPIC 1.8:",
+      "text": "TOPIC 1.8: RISK MANAGEMENT",
+      "as": "h1",
+      "mergeNext": true
+    },
+    {
+      "find": "TOPIC 1.9:",
+      "text": "TOPIC 1.9: INTRODUCTION TO ENTREPRENEURSHIP",
+      "as": "h1",
+      "mergeNext": true
+    },
+    {
+      "find": "Introduction",
+      "text": "Introduction",
+      "as": "head",
+      "all": true
+    },
+    {
+      "find": "Specific Competence",
+      "text": "Specific Competence",
+      "as": "head",
+      "all": true
+    },
+    {
+      "find": "Specific Competences",
+      "text": "Specific Competences",
+      "as": "head",
+      "all": true
+    },
+    {
+      "find": "Civic Education",
+      "text": "Sub-Topic 1.1.1: Civic Education",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Zambia’s Political Development",
+      "text": "Sub-Topic 1.2.1: Zambia’s Political Development",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Zambia’s Symbols of National Identity",
+      "text": "Sub-Topic 1.2.2: Zambia’s Symbols of National Identity",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "The Concept of Governance",
+      "text": "Sub-Topic 1.3.1: The Concept of Governance",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Characteristics of Good Governance and Bad Governance",
+      "text": "Sub-Topic 1.3.2: Characteristics of Good Governance and Bad Governance",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Citizenship",
+      "text": "Sub-Topic 1.4.1: Citizenship",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Rights, Duties and Responsibilities of a Zambian Citizen",
+      "text": "Sub-Topic 1.4.3: Rights, Duties and Responsibilities of a Zambian Citizen",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Factors that Hinder Good Citizenship",
+      "text": "Sub-Topic 1.4.4: Factors that Hinder Good Citizenship",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Political Party",
+      "text": "Sub-Topic 1.5.1: Political Party",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Political Party Systems",
+      "text": "Sub-Topic 1.5.2: Political Party Systems",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Local Government in Zambia",
+      "text": "Sub-Topic 1.6.1: Local Government in Zambia",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "House of Chiefs",
+      "text": "Sub-Topic 1.6.2: House of Chiefs",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Central Government in Zambia",
+      "text": "Sub-Topic 1.6.3: Central Government in Zambia",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Money",
+      "text": "Sub-Topic 1.7.1: Money",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Saving",
+      "text": "Sub-Topic 1.7.2: Saving",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Spending",
+      "text": "Sub-Topic 1.7.3: Spending",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "The Concept of Risk Management",
+      "text": "Sub-Topic 1.8.1: The Concept of Risk Management",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Entrepreneurship",
+      "text": "Sub-Topic 1.9.1: Entrepreneurship",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Types of Business Units",
+      "text": "Sub-Topic 1.10.1: Types of Business Units",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "Specific competence",
+      "text": "Specific Competence",
+      "as": "head",
+      "all": true
+    },
+    {
+      "find": "Qualifications for Zambian Citizenship",
+      "text": "Sub-Topic 1.4.2: Qualifications for Zambian Citizenship",
+      "as": "h2",
+      "subtopic": true
+    },
+    {
+      "find": "1.4.5. Special Groups",
+      "text": "Sub-Topic 1.4.5: Special Groups",
+      "as": "h2",
+      "subtopic": true
+    }
+  ],
+  "autoFrontRefs": true,
+  "theme": "civic",
+  "noLessonNumbers": true,
+  "setCaption": [
+    {
+      "file": "imp_image153",
+      "text": "Figure 19: Local council officials doing road maintenance"
+    },
+    {
+      "file": "imp_image155",
+      "text": "Figure 21: Local council officials caring for the environment through tree planting"
+    },
+    {
+      "near": "Figure 7:",
+      "text": "Figure 7: Zambia’s Second Republican President, Frederick Titus Jacob Chiluba (30th April 1943 to 18th June 2011)"
+    },
+    {
+      "near": "Figure 8:",
+      "text": "Figure 8: Zambia’s Third Republican President, Levy Patrick Mwanawasa (3rd September 1948 to 19th August 2008)"
+    },
+    {
+      "near": "Figure 9:",
+      "text": "Figure 9: Zambia’s Fourth Republican President Rupiah Bwezani Banda (19th February 1937 to 11th March 2022)"
+    },
+    {
+      "near": "Figure 10:",
+      "text": "Figure 10: Zambia’s Fifth Republican President, Michael Chilufya Sata (6th July 1937 to 28th October 2014)"
+    },
+    {
+      "near": "Figure 11:",
+      "text": "Figure 11: Zambia’s Sixth Republican President Edgar Chagwa Lungu (11th November 1956 to 5th June 2025)"
+    },
+    {
+      "near": "Figure 12:",
+      "text": "Figure 12: Zambia’s Seventh Republican President, Hakainde Hichilema (born 4th June 1962)"
+    },
+    {
+      "near": "Figure 3:",
+      "text": "Figure 3: Zambia’s first Republican President, Dr. Kenneth Kaunda"
+    }
+  ],
+  "coverColor": "f2a9ae",
+  "insertHead": [],
+  "subtopicsOnly": true,
+  "boxActivities": true,
+  "dropHeads": [
+    "(30th April 1943 to 18th June 2011)",
+    "(3rd September 1948 to 19th August 2008)",
+    "(19th February 1937 to 11th March 2022)",
+    "(6th July 1937 to 28th October 2014)",
+    "(11th November 1956 to 5th June 2025)",
+    "(4th June 1962)"
+  ],
+  "mergePara": [
+    {
+      "find": "aimed at resisting colonial rule and"
+    },
+    {
+      "find": "Leadership Code was introduced. It was meant"
+    },
+    {
+      "find": "identify those who are not"
+    },
+    {
+      "find": "on their school work as they are not"
+    },
+    {
+      "find": "Like our noble eagle in its"
+    },
+    {
+      "find": "we stand under the flag of our land. Zambia, praise to thee! All"
+    },
+    {
+      "find": "They also participate in choosing their prefects"
+    },
+    {
+      "find": "Examples of countries"
+    },
+    {
+      "find": "accessible during rain season but after being elected,"
+    },
+    {
+      "find": "Transparency and accountability are principles of good"
+    },
+    {
+      "find": "persons with disabilities, the elderly, and other vulnerable groups are"
+    },
+    {
+      "find": "Chipo says, “Citizenship means only having a national registration"
+    },
+    {
+      "find": "communities.  Through  the"
+    },
+    {
+      "find": "Mention two characteristics of money and explain why they are"
+    },
+    {
+      "find": "Accountability: Being able to explain, justify, and take"
+    },
+    {
+      "find": "Business Plan: A document outlining the goals, resources,"
+    },
+    {
+      "find": "Citizenship: The  status  of  being  a  legal  member"
+    },
+    {
+      "find": "Civic Education: A subject that helps learners understand their"
+    },
+    {
+      "find": "Cooperative: A business owned and operated by a group of"
+    },
+    {
+      "find": "Democracy: A system of governance in which citizens"
+    },
+    {
+      "find": "Dictatorship: A system of governance in which citizens have"
+    },
+    {
+      "find": "Dual Citizenship: Holding citizenship in two countries"
+    },
+    {
+      "find": "Ecosystem: A community  of  living  organisms  (plants,"
+    },
+    {
+      "find": "Entrepreneurship: The activity of setting up a business and"
+    },
+    {
+      "find": "Equilibrium: A state of balance or stability, where opposing"
+    },
+    {
+      "find": "Federation: A group of regions or States joined together"
+    },
+    {
+      "find": "Governance: How leaders manage and make decisions for"
+    },
+    {
+      "find": "Government: A group of people elected or appointed to"
+    },
+    {
+      "find": "Humanism: A philosophy that emphasises that people are"
+    },
+    {
+      "find": "Inclusiveness: The practice of including people who might"
+    },
+    {
+      "find": "Insurance: A system of risk management that provides"
+    },
+    {
+      "find": "Leadership: Guiding and helping others to do the right"
+    },
+    {
+      "find": "National Identity: A sense of belonging to a nation, often"
+    },
+    {
+      "find": "Nationalisation: When the government takes over private"
+    },
+    {
+      "find": "Natural Citizenship:    Citizenship acquired by birth, either by place"
+    },
+    {
+      "find": "Participation: Taking part in activities or decisions that affect"
+    },
+    {
+      "find": "Partnership: A business owned by two or more individuals"
+    },
+    {
+      "find": "Political Party: A group of people who work together to win"
+    },
+    {
+      "find": "Private Company: A company  owned  by  shareholders  who"
+    },
+    {
+      "find": "Public Company: A government-owned business that provides"
+    },
+    {
+      "find": "Responsibilities: Actions expected of a citizen to contribute to"
+    },
+    {
+      "find": "Rule of Law: Everyone  must  follow  the  law,  including"
+    },
+    {
+      "find": "Social Justice: Making sure everyone is treated fairly and has"
+    },
+    {
+      "find": "Sole Trader: A business owned and operated by one"
+    },
+    {
+      "find": "Special Groups: Categories of people who require additional"
+    },
+    {
+      "find": "Sustainability: Using natural resources in a way that they last"
+    },
+    {
+      "find": "Transparency: Being open and honest about decisions and"
+    }
+  ],
+  "moveBefore": [
+    {
+      "find": "imp_image126",
+      "before": "How Learners Participate in Civic Activities"
+    }
+  ],
+  "uniformImages": 55,
+  "insertText": [
+    {
+      "after": "Distinguishing government from governance",
+      "text": "Using the template below, work in groups to outline the differences between government and governance. Present your work to the class."
+    }
+  ],
+  "tables": [
+    {
+      "match": "Using the template below",
+      "columns": [
+        "",
+        "Government",
+        "Governance"
+      ],
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "removeRange": [],
+  "remove": []
+}

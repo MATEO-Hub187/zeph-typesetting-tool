@@ -276,6 +276,8 @@ function emit(blocks) {
         break;
       }
       case "figcaption": out += `#figcaption(${S(b.text)})\n`; break;
+      case "lofmark": out += `#lofmark(${S(b.kind)}, ${S(b.num)}, ${S(b.title)})\n`; break;
+      case "listof": out += `#listof(${S(b.kind)})\n`; break;
       case "loentry": out += `#loentry(${S(b.num)}, ${S(b.title)}, ${S(b.page)})\n`; break;
       case "image": {
         // Keep a picture with the heading that titles it. Only a SUB-heading (h3/head)
