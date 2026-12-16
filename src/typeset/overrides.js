@@ -1819,6 +1819,19 @@ function applyOverrides(blocks, ov) {
     if (to < 0) { console.warn("!  moveSectionBefore target not matched:", mv.before); blocks.splice(start, 0, ...span); continue; }
     blocks.splice(to, 0, ...span);
   }
+  // intoSidefig: [{ find, count? }] — pull the paragraph containing `find` (and the `count`-1
+  // paragraphs after it) into the body of the side-by-side picture block right before it,
+  // so a list that belongs beside the picture (the flag's colours) isn't half beside it,
+  // half below it.
+  for (const m of ov.intoSidefig || []) {
+    const at = blocks.findIndex((b) => b && b.t === "para" && blockPlain(b).includes(m.find));
+    const prev = blocks[at - 1];
+    if (at < 1 || !prev || prev.t !== "sidefig") { console.warn("!  intoSidefig: no paragraph right after a side picture matched:", m.find); continue; }
+    const n = Math.min(m.count || 1, blocks.length - at);
+    const moved = blocks.slice(at, at + n).filter((b) => b.t === "para");
+    prev.body = [...(prev.body || []), ...moved];
+    blocks.splice(at, moved.length);
+  }
   // mergeTables: [{ find }] — a table the manuscript split in two (a new table started
   // part-way down, usually without its header row) is joined to the table right before it.
   // `find` is text from the SECOND table's cells; the two tables must be adjacent blocks.
