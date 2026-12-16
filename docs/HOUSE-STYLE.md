@@ -149,7 +149,6 @@ off, so a change only touches the books that opt in. Keys:
 | `setMarker` | force the list marker of a question/answer part (when a diagram throws numbering off) |
 | `stickyLeadIns` | `true` keeps a short lead-in paragraph ("Study the picture below.") on the same page as the picture right after it, instead of stranding it at a page foot |
 | `autoFrontRefs` | `true` (series-style books) rebuilds the List of Figures / List of Tables from the captions actually in the book, with their real page numbers (replaces the manuscript's hand-typed lists, which go stale) |
-| `coverExtraImages` | `["tall.png", "wide.png"]` — two more cover photos shown with `coverImage` as a three-picture collage in the tilted cover panel (series cover) |
 | `setCaption` | also reaches captions of side-by-side (`sidefig`) pictures |
 | `unlist` | convert a paragraph the importer mis-parsed as a list item back to a plain paragraph |
 | `dropMath` | delete a stray math segment by exact Typst source |

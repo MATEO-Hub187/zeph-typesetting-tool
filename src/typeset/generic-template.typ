@@ -1176,14 +1176,7 @@
       #if hero != none [
         #place(top + center, dy: 113mm, rotate(5deg, reflow: false, box(width: 122mm, height: 78mm, radius: 3pt, fill: T.primary)))
         #place(top + center, dy: 113mm, rotate(-4deg, reflow: false, box(width: 122mm, height: 78mm, clip: true, radius: 3pt, stroke: 5pt + white)[
-          #if hero.at("extra", default: ()).len() == 2 [
-            // collage: a tall photo on the left, the main photo over a wide one on the right
-            #place(top + left, box(width: 38mm, height: 78mm, clip: true, image("_media/" + hero.extra.at(0), width: 100%, height: 78mm, fit: "cover")))
-            #place(top + left, dx: 39.5mm, box(width: 82.5mm, height: 44mm, clip: true, image("_media/" + hero.file, width: 100%, height: 44mm, fit: "cover")))
-            #place(top + left, dx: 39.5mm, dy: 45.5mm, box(width: 82.5mm, height: 32.5mm, clip: true, image("_media/" + hero.extra.at(1), width: 100%, height: 32.5mm, fit: "cover")))
-          ] else [
-            #image("_media/" + hero.file, width: 100%, height: 78mm, fit: "cover")
-          ]]))
+          #image("_media/" + hero.file, width: 100%, height: 78mm, fit: "cover")]))
         #if T.motif == "food" [
           #berrycluster(18mm, 96mm, T.accent, T.primary2, T.cyan)
           #berrycluster(148mm, 96mm, T.primary2, T.accent, T.cyan)

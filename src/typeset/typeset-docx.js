@@ -674,20 +674,6 @@ async function typesetOne(docxPath, themeName) {
       if (cov) cov.hero = { file: nm, w: 0, tall: false };
     } else console.warn("!  coverImage not found:", p);
   }
-  // coverExtraImages: [tall, wide] — two more photos shown with the cover hero as a collage
-  // (the manuscript's cover carries three pictures); the hero stays the main picture.
-  if (Array.isArray(ov.coverExtraImages) && ov.coverExtraImages.length === 2) {
-    const cov = blocks.find((b) => b.t === "cover");
-    const names = [];
-    for (const [i, rel] of ov.coverExtraImages.entries()) {
-      const p = resolveBookPath(docxPath, rel);
-      if (!fs.existsSync(p)) { console.warn("!  coverExtraImages not found:", p); break; }
-      const nm = "cover_extra" + i + path.extname(p);
-      media.push({ src: p, name: nm });
-      names.push(nm);
-    }
-    if (cov && cov.hero && names.length === 2) cov.hero.extra = names;
-  }
 
   // A manuscript can ship its OWN fully-designed cover graphic — title, book
   // type, authors, and publisher/logo already baked into the image, rather
