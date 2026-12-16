@@ -202,7 +202,7 @@ function emit(blocks) {
     switch (b.t) {
       case "cover": {
         const logo = b.logo ? `(file: ${S(b.logo.file)})` : "none";
-        const hero = b.hero ? `(file: ${S(b.hero.file)}, w: ${b.hero.w || 0}, h: ${b.hero.h || 0})` : "none";
+        const hero = b.hero ? `(file: ${S(b.hero.file)}, w: ${b.hero.w || 0}, h: ${b.hero.h || 0}${b.hero.extra ? `, extra: (${b.hero.extra.map(S).join(", ")},)` : ""})` : "none";
         out += `#cover(${strArr(b.lines)}, ${strArr(b.byline || [])}, ${hero}, ${logo}, ${b.isbn ? S(b.isbn) : "none"}, finished: ${b.finished ? "true" : "false"})\n`; break;
       }
       case "toc": out += `#tableofcontents()\n`; break;

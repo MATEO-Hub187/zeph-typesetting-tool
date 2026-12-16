@@ -784,5 +784,9 @@
     }
   ],
   "removeRange": [],
-  "remove": []
+  "remove": [],
+  "coverExtraImages": [
+    "media/civic-cover-lady.png",
+    "media/civic-cover-note.png"
+  ]
 }
