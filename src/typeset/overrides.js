@@ -1819,6 +1819,16 @@ function applyOverrides(blocks, ov) {
     if (to < 0) { console.warn("!  moveSectionBefore target not matched:", mv.before); blocks.splice(start, 0, ...span); continue; }
     blocks.splice(to, 0, ...span);
   }
+  // mergeTables: [{ find }] — a table the manuscript split in two (a new table started
+  // part-way down, usually without its header row) is joined to the table right before it.
+  // `find` is text from the SECOND table's cells; the two tables must be adjacent blocks.
+  for (const m of ov.mergeTables || []) {
+    const cellText = (c) => (c && (c.text || (c.segs || []).map((x) => x.t).join(""))) || "";
+    const at = blocks.findIndex((b) => b && b.t === "table" && (b.rows || []).some((r) => r.some((c) => cellText(c).includes(m.find))));
+    if (at < 1 || !blocks[at - 1] || blocks[at - 1].t !== "table") { console.warn("!  mergeTables: no table (after a table) matched:", m.find); continue; }
+    blocks[at - 1].rows = [...blocks[at - 1].rows, ...blocks[at].rows];
+    blocks.splice(at, 1);
+  }
   // tables: [{ match, columns?, rows: [[c, c], …] }] — replace a table the writer
   // built badly (e.g. a matching table with every term lumped in one cell) with a
   // clean grid. Searches top-level blocks AND box/activity bodies and exercise/

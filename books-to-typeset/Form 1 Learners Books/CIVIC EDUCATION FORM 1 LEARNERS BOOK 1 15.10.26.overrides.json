@@ -785,5 +785,10 @@
   ],
   "removeRange": [],
   "remove": [],
-  "plainAuthors": true
+  "plainAuthors": true,
+  "mergeTables": [
+    {
+      "find": "Formation of the United National Independence Party"
+    }
+  ]
 }
