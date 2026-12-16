@@ -631,6 +631,22 @@ function applyOverrides(blocks, ov) {
     }
     if (!n) console.warn("!  asPara not matched:", ap);
   }
+  // setParts: [{ find, parts: ["1. Question", "(a.) sub-question", …] }] — rewrite the question
+  // list of the exercise/assessment that has a part containing `find`, when the manuscript
+  // ran its questions together or split them mid-sentence. A string that starts with a number
+  // and a full stop ("2. …") is a numbered question; any other string is an indented line
+  // under it. Plain text only (the exercise keeps its own heading).
+  for (const sp of ov.setParts || []) {
+    const ex = blocks.find((b) => b && (b.t === "exercise" || b.t === "assessment") && (b.parts || []).some((p) => (p.q || p.a || "").includes(sp.find)));
+    if (!ex) continue;   // (a framed box is handled by applyBoxSetParts, after the boxes exist)
+    sp._done = true;
+    ex.parts = sp.parts.map((line) => {
+      const m = line.match(/^(\d+\.)\s+([\s\S]*)$/);
+      const text = m ? m[2] : line;
+      const qseg = [{ t: text, b: false, it: false, c: "231F20" }];
+      return m ? { kind: "q", q: text, qseg, a: "", marker: m[1], depth: 0 } : { kind: "lead", q: text, qseg, indent: true };
+    });
+  }
   // edit: [{ find, with }] — replace/delete a substring INSIDE a block while
   // keeping the formatting of the surrounding runs (e.g. trim one sentence from a
   // paragraph without flattening the bold names elsewhere in it).
@@ -1946,4 +1962,43 @@ function replaceTableRows(blocks, match, rows, extra) {
   return false;
 }
 
-module.exports = { applyOverrides, replaceTableRows };
+// setParts for a FRAMED BOX (e.g. "End of Topic Assessment" boxed from flowing list items): those
+// boxes only exist after boxifyActivities, which runs after applyOverrides — so typeset-docx calls this
+// once the boxes are built. Also reports any setParts entry that matched nothing in either place.
+function applyBoxSetParts(blocks, ov) {
+  for (const sp of ov.setParts || []) {
+    if (sp._done) continue;
+    const bx = blocks.find((b) => b && Array.isArray(b.body) && b.body.some((x) => blockPlain(x).includes(sp.find)));
+    if (!bx) { console.warn("!  setParts not matched:", sp.find); continue; }
+    const keep = bx.body.filter((x) => x && x.t !== "listitem" && x.t !== "para");
+    bx.body = [...keep, ...sp.parts.map((line) => {
+      const n = line.match(/^(\d+\.)\s+([\s\S]*)$/);
+      const l = !n && line.match(/^(\(?[a-z]{1,3}[.)]{1,2})\s+([\s\S]*)$/);
+      const m = n || l;
+      const text = m ? m[2] : line;
+      const segs = [{ t: text, b: false, it: false, c: "231F20" }];
+      if (!m) return { t: "para", segs };   // (an unnumbered line is plain text)
+      return { t: "listitem", marker: m[1], segs, isList: true, ...(n ? {} : { _sub: 1 }) };
+    })];
+    sp._done = true;
+  }
+}
+// indentBoxSubItems: true — in a boxed assessment, a line that starts "(a.)", "(b.)", "(i.)" … sits
+// under its numbered question as an indented list item (the manuscript typed them as flush lines).
+function applyIndentSubItems(blocks, ov) {
+  if (!ov.indentBoxSubItems) return;
+  const sub = /^\(([a-z]{1,3})[.)]{1,2}\s*([\s\S]*)$/;
+  for (const b of blocks) {
+    if (!b || b.t !== "framedsection" || b.kind !== "asmt" || !Array.isArray(b.body)) continue;
+    b.body = b.body.map((x) => {
+      if (!x || x.t !== "para") return x;
+      const m = blockPlain(x).trim().match(sub);
+      if (!m) return x;
+      const marker = "(" + m[1] + ".)";
+      const segs = JSON.parse(JSON.stringify(x.segs || []));
+      if (segs.length) segs[0].t = segs[0].t.replace(/^\s*\(([a-z]{1,3})[.)]{1,2}\s*/, "");
+      return { t: "listitem", marker, segs, isList: true, _sub: 1 };
+    });
+  }
+}
+module.exports = { applyOverrides, replaceTableRows, applyBoxSetParts, applyIndentSubItems };

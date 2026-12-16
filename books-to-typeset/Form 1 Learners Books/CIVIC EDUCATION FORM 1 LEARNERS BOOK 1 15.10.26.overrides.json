@@ -384,6 +384,122 @@
     {
       "find": "one, strong and free.",
       "with": []
+    },
+    {
+      "find": "family life and the equality of men and women",
+      "with": []
+    },
+    {
+      "find": "Waterfalls represents part of Zambia’s natural beauty and cultural heritage",
+      "with": [
+        {
+          "para": "**Waterfalls** represents part of Zambia’s natural beauty and cultural heritage"
+        }
+      ]
+    },
+    {
+      "find": "(b.) Preserves long-standing tradition in some schools (c.)Makes learners look clean",
+      "with": [
+        {
+          "para": "(b.) Preserves long-standing tradition in some schools"
+        },
+        {
+          "para": "(c.) Makes learners look clean"
+        }
+      ]
+    },
+    {
+      "find": "(b.) Paying all taxes and other fees required by law (c.)Protecting and conserving the environment  (d.) Maintaining a clean and healthy environment",
+      "with": [
+        {
+          "para": "(b.) Paying all taxes and other fees required by law"
+        },
+        {
+          "para": "(c.) Protecting and conserving the environment"
+        },
+        {
+          "para": "(d.) Maintaining a clean and healthy environment"
+        }
+      ]
+    },
+    {
+      "find": "(f.)Cooperating  with law enforcement agencies",
+      "with": [
+        {
+          "para": "(f.) Cooperating with law enforcement agencies"
+        }
+      ]
+    },
+    {
+      "find": "(i.)Promoting  national unity and living in harmony with others",
+      "with": [
+        {
+          "para": "(i.) Promoting national unity and living in harmony with others"
+        }
+      ]
+    },
+    {
+      "find": "From the mighty Victoria Falls to the peaceful plains of Luangwa From the rhythm of our drums to the wisdom of our elders Zambia is not just where I live - Zambia is who I am",
+      "with": [
+        {
+          "para": "From the mighty Victoria Falls to the peaceful plains of Luangwa\nFrom the rhythm of our drums to the wisdom of our elders\nZambia is not just where I live - Zambia is who I am"
+        }
+      ]
+    },
+    {
+      "find": "I cherish our Constitution, our rights and our responsibilities I stand for Zambia in word and deed",
+      "with": [
+        {
+          "para": "I cherish our Constitution, our rights and our responsibilities\nI stand for Zambia in word and deed"
+        }
+      ]
+    },
+    {
+      "find": "I will protect her beauty, uphold her values and serve her people Whether in the classroom, the market, the field or the office",
+      "with": [
+        {
+          "para": "I will protect her beauty, uphold her values and serve her people\nWhether in the classroom, the market, the field or the office"
+        }
+      ]
+    },
+    {
+      "find": "Her future is my mission. Her dignity is my pride Forever and always",
+      "with": [
+        {
+          "para": "Her future is my mission.\nHer dignity is my pride\nForever and always"
+        }
+      ]
+    },
+    {
+      "find": "for and support persons who need special attention and present your work to the class",
+      "with": []
+    },
+    {
+      "find": "c)What happened to the quantity of bread demanded by consumers in both situations? Why? ",
+      "with": []
+    },
+    {
+      "find": "Present your work to the class",
+      "with": []
+    },
+    {
+      "find": "of land, thereby depriving them of food security. Other consequences are: poverty, malnutrition amongst the under-five children, school dropouts by both boys and girls, unwanted pregnancies, and early marriages.",
+      "with": []
+    },
+    {
+      "find": "relationships in your school. The plan should include rules, rights and duties that encourage respect, cooperation, communication and responsibility.",
+      "with": []
+    },
+    {
+      "find": "(g.) Providing alternative leadership (h.)  Providing checks and balances",
+      "with": [
+        {
+          "para": "(g.) Providing alternative leadership"
+        },
+        {
+          "para": "(h.) Providing checks and balances"
+        }
+      ]
     }
   ],
   "setHeading": [
@@ -439,7 +555,7 @@
     },
     {
       "find": "TOPIC 1.9:",
-      "text": "TOPIC 1.9: INTRODUCTION TO ENTREPRENEURSHIP",
+      "text": "TOPIC 1.9: INTRODUCTION TO ENTREPRENEUR⁠SHIP",
       "as": "h1",
       "mergeNext": true
     },
@@ -788,6 +904,14 @@
     {
       "find": "imp_image126",
       "before": "How Learners Participate in Civic Activities"
+    },
+    {
+      "find": "imp_image159",
+      "before": "Why Saving is Important"
+    },
+    {
+      "find": "Figure 25: People at a village banking group meeting",
+      "before": "Why Saving is Important"
     }
   ],
   "uniformImages": 55,
@@ -835,6 +959,12 @@
   "mergeTables": [
     {
       "find": "Formation of the United National Independence Party"
+    },
+    {
+      "find": "Socialist Party (SP)"
+    },
+    {
+      "find": "Citizenship by adoption"
     }
   ],
   "intoSidefig": [
@@ -842,5 +972,377 @@
       "find": "Red Represents the blood",
       "count": 4
     }
+  ],
+  "editAll": [
+    {
+      "find": "called  .",
+      "with": "called ________."
+    },
+    {
+      "find": "Zambia is  .",
+      "with": "Zambia is ________."
+    },
+    {
+      "find": "at the   level.",
+      "with": "at the ________ level."
+    },
+    {
+      "find": "on time shows  ",
+      "with": "on time shows ________."
+    },
+    {
+      "find": "citizen in Zambia by ”",
+      "with": "citizen in Zambia by ________.”"
+    },
+    {
+      "find": "new ideas is called",
+      "with": "new ideas is called ________."
+    },
+    {
+      "find": "country is called  ",
+      "with": "country is called ________."
+    },
+    {
+      "find": "is called Functions of the Local Government",
+      "with": "is called ________."
+    },
+    {
+      "find": "ofone’s",
+      "with": "of one’s"
+    }
+  ],
+  "setMarker": [
+    {
+      "find": "Give two services provided by local government",
+      "marker": "1.",
+      "depth": 0
+    },
+    {
+      "find": "Your community has a problem of blocked drainages",
+      "marker": "2.",
+      "depth": 0
+    },
+    {
+      "find": "Why is caring for the environment important for sustainable",
+      "marker": "3.",
+      "depth": 0
+    },
+    {
+      "find": "Why were Native Authorities abolished",
+      "marker": "4.",
+      "depth": 0
+    },
+    {
+      "find": "The transfer of power from central government",
+      "marker": "5.",
+      "depth": 0
+    }
+  ],
+  "edit": [
+    {
+      "find": "representing the significance of",
+      "with": "representing the significance of family life and the equality of men and women"
+    },
+    {
+      "find": "(c.) Change to Why is the aspect",
+      "with": "(c.) Why is the aspect"
+    },
+    {
+      "find": "a)At home",
+      "with": "a) At home"
+    },
+    {
+      "find": "how families and schools should care",
+      "with": "how families and schools should care for and support persons who need special attention and present your work to the class."
+    },
+    {
+      "find": "(f.)Prepares",
+      "with": "(f.) Prepares"
+    },
+    {
+      "find": "unable to cultivate larger portions",
+      "with": "unable to cultivate larger portions of land, thereby depriving them of food security. Other consequences are: poverty, malnutrition amongst the under-five children, school dropouts by both boys and girls, unwanted pregnancies, and early marriages."
+    },
+    {
+      "find": "outlining practical actions that can strengthen",
+      "with": "outlining practical actions that can strengthen relationships in your school. The plan should include rules, rights and duties that encourage respect, cooperation, communication and responsibility."
+    },
+    {
+      "find": "(a.) (Which function",
+      "with": "(a.) Which function"
+    },
+    {
+      "find": "(c.)Selecting  candidates",
+      "with": "(c.) Selecting candidates"
+    },
+    {
+      "find": "(f.)Encouraging",
+      "with": "(f.) Encouraging"
+    },
+    {
+      "find": "(i.)Making",
+      "with": "(i.) Making"
+    }
+  ],
+  "setParts": [
+    {
+      "find": "Read the following situations:",
+      "parts": [
+        "1. Read the following situations:",
+        "(a.) A learner refuses to take part in class cleaning duties, saying it is not their job",
+        "(b.) A community member reports vandalism to the local authorities",
+        "Based on the above situations, answer the following questions:",
+        "(i.) Identify one right and one responsibility shown or ignored",
+        "(ii.) State whether the behaviour is responsible or irresponsible and give a reason.",
+        "2. Match each situation to the correct area of Civic Education (political, economic, social, environmental, culture)",
+        "(a.) Voting for a class prefect",
+        "(b.) Planting trees around the school",
+        "(c.) Sharing family resources fairly",
+        "(d.) Respecting traditional ceremonies",
+        "(e.) Government planning how to use national resources"
+      ]
+    },
+    {
+      "find": "Your community is experiencing environmental pollution",
+      "parts": [
+        "1. Your community is experiencing environmental pollution due to illegal dumping.",
+        "(a.) Identify two possible causes of this problem.",
+        "(b.) Suggest practical steps you would take to help solve the problem.",
+        "(c.) Explain how your actions show responsible citizenship.",
+        "2. Civic Education is taught in schools across Zambia.",
+        "(a.) Explain two main goals of Civic Education.",
+        "(b.) Describe how Civic Education helps you in your daily life as a learner.",
+        "3. Do you agree or disagree with the statement: “Only government officials are responsible for solving community problems.” Support your answer with two reasons.",
+        "4. Your school wants to introduce a new rule about mobile phone use. Learners are invited to give their views.",
+        "(a.) Why is it important for learners to participate in such decisions?",
+        "(b.) What positive outcomes can result from young people’s participation in decision-making processes?",
+        "5. Read each statement carefully. Write True or False, if statement is false, briefly correct it",
+        "(a.) Being tolerant means you must always change your opinion to please others.",
+        "(b.) Tolerance helps communities solve problems through discussion instead of conflict.",
+        "(c.) Citizens who insult others because of political differences are practising good civic engagement.",
+        "(d.) A tolerant learner can participate peacefully in school debates even when others disagree."
+      ]
+    },
+    {
+      "find": "Individually, think of the rights and duties you have",
+      "parts": [
+        "Individually, think of the rights and duties you have:",
+        "a) At home",
+        "b) In school",
+        "c) In the community"
+      ]
+    },
+    {
+      "find": "The willingness and ability of consumers to buy goods",
+      "parts": [
+        "1. The willingness and ability of consumers to buy goods at a given price is called ________.",
+        "2. When the price of mealie meal increases, demand usually:",
+        "A. Increases   B. Decreases   C. Remains the same   D. Doubles",
+        "3. Give one example from your community where demand affects price.",
+        "4. Explain how understanding demand and supply can help you as a young entrepreneur.",
+        "5. Match A with B",
+        "A: a) high price   b) low price   c) low supply",
+        "B: 1. Demand increases   2. Supply increases   3. Prices increase"
+      ]
+    },
+    {
+      "find": "Spending only what you can afford",
+      "parts": [
+        "1. Spending only what you can afford is called living within your ________.",
+        "2. You receive K200 at the beginning of the month.",
+        "(a.) Outline a simple plan showing how you would spend and save it.",
+        "(b.) Why is planning your spending important?",
+        "3. A learner spends all their pocket money in the first week and borrows money for the rest of the month.",
+        "(a.) What mistake did the learner make?",
+        "(b.) Suggest one solution."
+      ]
+    },
+    {
+      "find": "Explain how saving can help you achieve your future goals",
+      "parts": [
+        "1. Explain how saving can help you achieve your future goals.",
+        "2. A learner receives K50 every week and spends all of it on snacks.",
+        "(a.) What advice would you give the learner?",
+        "(b.) What benefit would the learner gain from saving part of the money?",
+        "3. Compare saving money at home and saving in a bank. Which one is safer? Why?",
+        "4. Savings help you avoid: A. Investment B. Discipline C. Debt D. Income"
+      ]
+    },
+    {
+      "find": "Why should young people understand how insurance works",
+      "parts": [
+        "1. Why should young people understand how insurance works?",
+        "2. A farmer’s crops are destroyed by floods.",
+        "(a.) Identify the type of risk involved.",
+        "(b.) Suggest one way the farmer can manage this risk.",
+        "3. Mention two types of risks found in your community.",
+        "4. A business owner refuses to insure his shop. Later, thieves steal his goods.",
+        "(a.) What financial consequence might he face?",
+        "(b.) What lesson can be learned from this situation?"
+      ]
+    },
+    {
+      "find": "Read the statements below and indicate whether they represent",
+      "parts": [
+        "1. Read the statements below and indicate whether they represent Ruling Party or Opposition Party",
+        "a) A party that forms the government after winning elections.",
+        "b) A party that monitors government actions and offers alternative ideas.",
+        "c) A party whose leader is the current President.",
+        "d) A party that questions government decisions and suggests reforms.",
+        "2. A political party has no clear goals, no leadership structure and does not participate in elections.",
+        "a) Identify two weaknesses in this party.",
+        "b) State two characteristics of a well-organised political party.",
+        "3. Which institution oversees elections and monitors political parties? Give one reason why this institution is important.",
+        "4. Below are some functions of political parties. Which one does not belong?",
+        "• Nominating candidates for elections",
+        "• Influencing government policies",
+        "• Educating citizens about political issues",
+        "• Enforcing laws and punishing criminals",
+        "Identify the incorrect function and explain why it is not the role of a political party.",
+        "5. Explain how political parties help citizens participate in governance"
+      ]
+    },
+    {
+      "find": "Explain one difference between a municipal council and a city council",
+      "parts": [
+        "1. Explain one difference between a municipal council and a city council in Zambia.",
+        "2. What is the House of Chiefs?",
+        "a) State one role it plays in national governance.",
+        "b) Suggest one way it can remain relevant in modern Zambia",
+        "3. As a young civic advisor:",
+        "a) Give one example of how central and local governments work together.",
+        "b) Mention one problem that may occur between them.",
+        "c) Suggest one solution to improve cooperation.",
+        "4. After Zambia gained independence in 1964, changes were made to the local government system.",
+        "a) Explain one major change that happened to local government after independence.",
+        "b) Why was this change important for national development?",
+        "5. During the rainy season, your community experiences heavy flooding. Water blocks the roads, damages houses, and spreads dirt and waste. Many people are worried and want the newly elected councillor to help improve the situation.",
+        "What practical actions can the councillor and community members take together to reduce flooding and improve environmental conditions in the area?"
+      ]
+    },
+    {
+      "find": "For each situation below, decide whether you would save or spend",
+      "parts": [
+        "1. For each situation below, decide whether you would save or spend the money. Give a short reason for your choice.",
+        "a) Your bicycle is broken and you need it to travel to school safely.",
+        "b) You plan to attend college in two years.",
+        "c) You want to buy snacks every day, but your pocket money is limited.",
+        "d) You have saved enough money to pay for a school trip deposit.",
+        "2. You decide to keep part of your money in a savings account for future use.",
+        "a) Which function of money allows you to do this?",
+        "b) How does this help you in the future?",
+        "3. Imagine you want to buy shoes, but the owner only accepts maize in exchange. You do not have maize.",
+        "a) What problem are you facing?",
+        "b) Why is money more convenient than barter in this situation?",
+        "4. You notice a classmate always hides large amounts of money and refuses to say where it comes from.",
+        "a) Why is it important for money to be earned honestly?",
+        "b) What advice would you give your classmate?",
+        "5. Write True or False. If False, correct the statement",
+        "a) Money makes it easier to buy and sell goods and services",
+        "b) Saving money at home under a pillow is safer than keeping it in a bank",
+        "c) Money removes the need to work hard.",
+        "d) Inflation can reduce the value of money over time"
+      ]
+    },
+    {
+      "find": "How can entrepreneurship help reduce poverty",
+      "parts": [
+        "1. How can entrepreneurship help reduce poverty and unemployment in Zambia? Give two practical ways.",
+        "2. Chibesa wants to open a barbershop in her community.",
+        "a) List four resources she will need.",
+        "b) Show how each resource will help the business succeed.",
+        "3. You have noticed that many people in your area want cleaning products which are safe for the environment. You decide to start a small business from home. Prepare a simple business plan outline by answering the following:",
+        "a) What product will you sell and what makes it different?",
+        "b) Who are your customers?",
+        "c) How will you advertise your product?",
+        "d) How will you produce and sell it from home?",
+        "e) How will you make a profit?",
+        "4. Describe three qualities of a successful entrepreneur.",
+        "5. Read the following statements carefully and write True or False. If the statement is False, correct the statement.",
+        "a) Entrepreneurship can create jobs in the economy.",
+        "b) Entrepreneurship stops innovation by following only old business ideas.",
+        "c) Entrepreneurship can help a person become financially independent.",
+        "d) Small businesses have no impact on community development.",
+        "e) Entrepreneurship allows people to turn their talents and interests into work.",
+        "f) Entrepreneurship has no impact on local community development.",
+        "g) Entrepreneurship allows individuals to pursue their passions and create meaningful work."
+      ]
+    },
+    {
+      "find": "You and your friend want to start a small bakery",
+      "parts": [
+        "1. You and your friend want to start a small bakery. You plan to share the work and profits equally. You also want the business to be simple to start.",
+        "a) Which type of business would be suitable for you and your friend?",
+        "b) Give one reason for your choice",
+        "2. Mwansa wants to start a business but does not want her personal property (like her house or car) to be taken if the business fails.",
+        "a) Which type of business would protect her personal property?",
+        "b) Why is this type of business safer?",
+        "3. A new factory opens in a rural area. It employs local people and buys raw materials from local farmers.",
+        "a) How does this business help the community",
+        "b) Give two positive effects",
+        "4. A company creates a Mobile App that helps farmers monitor their crops.",
+        "a) What does this show about the role of business in society?",
+        "b) How can innovation improve people’s lives?",
+        "5. Write True or False. If the statement is False, correct the statement.",
+        "a) Businesses that fail to adapt to new technology may lose customers.",
+        "b) Businesses do not need to follow environmental laws.",
+        "c) Customer needs influence business decisions.",
+        "d) Flexible businesses respond better to change."
+      ]
+    },
+    {
+      "find": "pick a risk situation",
+      "parts": [
+        "In groups or individually, pick a risk situation and do a role-play showing:",
+        "(a.) The risk happening",
+        "(b.) The problem it causes",
+        "(c.) How they are able to reduce the risk.",
+        "After the role-plays, discuss the following as a class:",
+        "(a.) What types of risks were identified?",
+        "(b.) How did each character contribute to managing risk?",
+        "(c.) What strategies were used to reduce or transfer risk?",
+        "(d.) How does insurance fit into risk management?"
+      ]
+    },
+    {
+      "find": "discuss the following scenarios",
+      "parts": [
+        "In groups or individually, discuss the following scenarios:",
+        "a) During harvest time, tomatoes are plenty in the market. Later in the dry season, they become rare. What happens to the price in both situations? Why?",
+        "b) The price of bread in your community suddenly increases from K15 to K25 per loaf. Previously, the price had reduced from K15 to K10 per loaf during a promotion.",
+        "c) What happened to the quantity of bread demanded by consumers in both situations? Why?",
+        "Present your work to the class"
+      ]
+    },
+    {
+      "find": "Individually, think of the rights and duties",
+      "parts": [
+        "Individually, think of the rights and duties you have:",
+        "a) At home",
+        "b) In school",
+        "c) In the community"
+      ]
+    }
+  ],
+  "extendBox": [
+    {
+      "title": "Identifying rights, duties and responsibilities of the child",
+      "count": 2
+    },
+    {
+      "title": "Exploring the role of the traditional rulers",
+      "count": 1
+    }
+  ],
+  "indentBoxSubItems": true,
+  "subtext": [],
+  "fixExercise": [
+    {
+      "match": "EXERCISE3",
+      "heading": "EXERCISE 3"
+    }
+  ],
+  "pageBreakBefore": [
+    "The table below shows the different types of business organisations"
   ]
 }

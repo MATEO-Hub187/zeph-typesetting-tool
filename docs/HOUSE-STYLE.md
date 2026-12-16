@@ -149,6 +149,8 @@ off, so a change only touches the books that opt in. Keys:
 | `setMarker` | force the list marker of a question/answer part (when a diagram throws numbering off) |
 | `stickyLeadIns` | `true` keeps a short lead-in paragraph ("Study the picture below.") on the same page as the picture right after it, instead of stranding it at a page foot |
 | `autoFrontRefs` | `true` (series-style books) rebuilds the List of Figures / List of Tables from the captions actually in the book, with their real page numbers (replaces the manuscript's hand-typed lists, which go stale) |
+| `indentBoxSubItems` | `true` — in boxed assessments, lines starting "(a.)", "(b.)" … become indented list items under their numbered question |
+| `setParts` | `[{ "find": "text in a part", "parts": ["1. Question", "(a.) sub-question", …] }]` — rewrite an exercise/assessment's question list when the manuscript ran questions together or split them mid-sentence |
 | `intoSidefig` | `[{ "find": "first para", "count": 4 }]` — move that paragraph and the ones after it into the side-by-side picture block just before it |
 | `mergeTables` | `[{ "find": "text in the 2nd table" }]` — join a table the manuscript split in two (second part usually has no header row) onto the table right before it |
 | `plainAuthors` | `true` — cover authors as plain centred names in balanced rows (up to three), without the coloured name tag (series cover) |

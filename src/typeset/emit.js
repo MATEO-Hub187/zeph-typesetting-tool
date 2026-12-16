@@ -136,6 +136,7 @@ function markSubLists(blks) {
     && b.numId !== topId && (b.lvl == null || topLvl == null || b.lvl <= topLvl);
   let top = 0;   // last TOP-level number seen (0 = none / reset)
   let sub = 0;   // last sub-level index (numeric value or letter position); 0 = not in a sub-list
+  let subAlpha = false;   // that sub-list is lettered — a numbered item after "b)" is the NEXT question ("3."), never a continuation of it
   let topId = null, topLvl = null;   // Word numId/ilvl of the open top-level list
   for (const b of blks) {
     if (!b || typeof b !== "object") continue;
@@ -143,12 +144,12 @@ function markSubLists(blks) {
     const p = parse(b);
     if (!p) { if (top > 0) b._sub = 1; continue; }                 // a bullet under a numbered parent is a sub-item
     if (p.kind === "alpha") {                                       // letters are always the sub level
-      if (top > 0 || sub > 0) { b._sub = 1; sub = p.n; }
+      if (top > 0 || sub > 0) { b._sub = 1; sub = p.n; subAlpha = true; }
       continue;
     }
-    if (sub > 0 && p.n === sub + 1) { b._sub = 1; sub = p.n; continue; }   // continues a numeric sub-list
-    if (top > 0 && p.n === 1 && !newList(b, topId, topLvl)) { b._sub = 1; sub = 1; continue; }   // numeric sub-list restarting at 1
-    top = p.n; sub = 0;                                                    // a top-level item
+    if (sub > 0 && !subAlpha && p.n === sub + 1) { b._sub = 1; sub = p.n; continue; }   // continues a numeric sub-list
+    if (top > 0 && p.n === 1 && !newList(b, topId, topLvl)) { b._sub = 1; sub = 1; subAlpha = false; continue; }   // numeric sub-list restarting at 1
+    top = p.n; sub = 0; subAlpha = false;                                                    // a top-level item
     if (b.numId != null) { topId = b.numId; topLvl = b.lvl != null ? b.lvl : null; }
   }
   return blks;
