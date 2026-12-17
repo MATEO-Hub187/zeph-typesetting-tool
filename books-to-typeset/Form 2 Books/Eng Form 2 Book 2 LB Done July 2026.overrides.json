@@ -216,6 +216,17 @@
     {
       "find": "ZAMBIA EDUCATIONAL PUBLISHING HOUSE",
       "with": []
+    },
+    {
+      "find": "Managing Director /Chief Executive Officer ZAMBIA EDUCATIONAL PUBLISHING HOUSE",
+      "with": [
+        {
+          "para": "**MANAGING DIRECTOR / CHIEF EXECUTIVE OFFICER**"
+        },
+        {
+          "para": "**ZAMBIA EDUCATIONAL PUBLISHING HOUSE**"
+        }
+      ]
     }
   ],
   "theme": "english",
@@ -558,7 +569,8 @@
   ],
   "joinBrokenLines": true,
   "pageBreakBefore": [
-    "AUTHORS (1992)"
+    "AUTHORS (1992)",
+    "BOOK DEVELOPMENT NOTE (1993)"
   ],
   "promoteHeads": [
     {
