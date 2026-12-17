@@ -127,6 +127,24 @@
     {
       "find": "people gain skills and find employment. These programs include vocational training, entrepreneurship workshops, and mentorship opportunities. The aim is to reduce unemployment and promote self-reliance among the youth. Successful participants may receive start-up capital or job placements through government and private sector collaboration.",
       "with": []
+    },
+    {
+      "find": "Edited by: Bridget Moya and Agness Mumba Wilkins (2025)",
+      "with": [
+        {
+          "para": "**Edited by:** Bridget Moya and Agness Mumba Wilkins (2025)",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Zambia Educational Publishing House",
+      "with": [
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        }
+      ]
     }
   ],
   "theme": "english",
@@ -452,7 +470,9 @@
     }
   ],
   "joinBrokenLines": true,
-  "pageBreakBefore": [],
+  "pageBreakBefore": [
+    "AUTHORS (1992)"
+  ],
   "promoteHeads": [
     {
       "as": "h2",
@@ -508,5 +528,7 @@
       "from": "The Passive in Newspaper Headlines",
       "to": "The passive is often used in newspaper headlines. as the following examples show:"
     }
-  ]
+  ],
+  "imprintSpacing": "0.5em",
+  "imprintGap": "4mm"
 }
