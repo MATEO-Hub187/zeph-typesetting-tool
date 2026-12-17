@@ -565,12 +565,21 @@
     {
       "find": "Revised 2025 by",
       "with": "Revised 2025 by:"
+    },
+    {
+      "find": "succeed in school and beyond",
+      "with": "succeed in school and beyond."
+    },
+    {
+      "find": "Use the right tone and format for each type of writing. Functional writing",
+      "with": "Use the right tone and format for each type of writing. Functional writing"
     }
   ],
   "joinBrokenLines": true,
   "pageBreakBefore": [
     "AUTHORS (1992)",
-    "BOOK DEVELOPMENT NOTE (1993)"
+    "BOOK DEVELOPMENT NOTE (1993)",
+    "COMPOSITION"
   ],
   "promoteHeads": [
     {
