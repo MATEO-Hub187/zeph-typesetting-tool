@@ -159,5 +159,6 @@
       "find": "It prompted Google to rethink its strategy with Android",
       "glue": true
     }
-  ]
+  ],
+  "coversInBook": true
 }
