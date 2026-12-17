@@ -1350,18 +1350,23 @@ function applyOverrides(blocks, ov) {
   if (ov.speakerSpace) {
     let made = 0;
     const SPK = /(^|[\s(])([A-Z][A-Z.'’-]+(?: [A-Z][A-Z.'’-]+)?):(?=[A-Za-z(“"])/g;
+    const SPK2 = /(^|[\s.!?)])([A-Z][a-z]{2,12}):(?=[A-Z(])/g;
     const visit = (node) => {
       if (!node || typeof node !== "object") return;
       if (Array.isArray(node)) { node.forEach(visit); return; }
       if (typeof node.t === "string" && "b" in node) {
-        const r = node.t.replace(SPK, (m, pre, who) => { made++; return pre + who + ": "; });
+        const r = node.t.replace(SPK, (m, pre, who) => { made++; return pre + who + ": "; }).replace(SPK2, (m, pre, who) => { made++; return pre + who + ": "; });
         if (r !== node.t) node.t = r;
         return;
       }
       for (const key of Object.keys(node)) visit(node[key]);
     };
     visit(blocks);
-    console.log("   speakerSpace: " + made + " speaker label(s) spaced");
+    // a script line the author centred or right-aligned (stray indents) goes back to the margin
+    let flush = 0;
+    const flushLines = (arr) => { for (const b of arr) { if (!b || typeof b !== "object") continue; if (b.t === "para" && (b.align === "center" || b.align === "right") && Array.isArray(b.segs) && /^[A-Z][A-Za-z.'’ -]{1,24}: ?[A-Za-z(“"]/.test(b.segs.map((x) => x.t || "").join("").trim())) { delete b.align; flush++; } for (const k of Object.keys(b)) if (Array.isArray(b[k]) && k !== "segs") flushLines(b[k]); } };
+    flushLines(blocks);
+    console.log("   speakerSpace: " + made + " speaker label(s) spaced, " + flush + " centred/indented line(s) set flush left");
   }
 
   // joinBrokenLines: true — re-flow hard line breaks a PDF-to-Word conversion left in the

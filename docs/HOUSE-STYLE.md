@@ -106,7 +106,7 @@ off, so a change only touches the books that opt in. Keys:
 | `mergePara` | glue a paragraph to the one before/after it (`glue: true`) — a sentence Word split across two paragraphs |
 | `joinBrokenLines` | `true` re-flows hard line breaks left mid-sentence by a PDF-to-Word conversion: a paragraph/list item with no closing punctuation followed by a paragraph starting in lower case is one sentence and is joined. Lines ending in a hyphen are left alone (use `mergePara` + `glue`). Opt-in; check poems/play scripts afterwards |
 | `blankRuns` | `true` writes out every fill-in blank the author typed as underlined spaces (rendered as a single tiny `_`) as a proper `________` rule; spaces inside an underlined phrase are left alone. Opt-in |
-| `speakerSpace` | `true` adds the missing space after an UPPER-CASE speaker label in a play script (`FUSANE:Thank you` -> `FUSANE: Thank you`); times and mixed-case words are untouched. Opt-in |
+| `speakerSpace` | `true` adds the missing space after an UPPER-CASE speaker label in a play script (`FUSANE:Thank you` -> `FUSANE: Thank you`); also spaces mixed-case labels (`Mutale:Are you`) and sets centred/right-aligned speaker lines flush left; times are untouched. Opt-in |
 | `splitBefore` | force a paragraph break right before a matched substring (the inverse of `mergePara`) |
 | `boldFind` | bold every run whose exact text matches `find` (e.g. math symbols like `∈`, `≠` that the importer left plain) |
 

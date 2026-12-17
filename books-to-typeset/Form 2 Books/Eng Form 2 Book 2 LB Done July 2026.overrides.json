@@ -95,6 +95,38 @@
           "h1": "UNIT 7: ASSESSMENT"
         }
       ]
+    },
+    {
+      "find": "UNIT TWO - SURVIVAL",
+      "with": []
+    },
+    {
+      "find": "Arctic, is worth the personal risks involved?",
+      "with": []
+    },
+    {
+      "find": "Exercise 2 Group discussion - The teacher will facilitate this activity.",
+      "with": [
+        {
+          "label": "Exercise 2"
+        },
+        {
+          "para": "Group discussion - The teacher will facilitate this activity."
+        }
+      ]
+    },
+    {
+      "find": "Youth empowerment programs are being introduced to help young",
+      "with": [
+        {
+          "listitem": "Youth empowerment programs are being introduced to help young people gain skills and find employment. These programs include vocational training, entrepreneurship workshops, and mentorship opportunities. The aim is to reduce unemployment and promote self-reliance among the youth. Successful participants may receive start-up capital or job placements through government and private sector collaboration.",
+          "marker": "5."
+        }
+      ]
+    },
+    {
+      "find": "people gain skills and find employment. These programs include vocational training, entrepreneurship workshops, and mentorship opportunities. The aim is to reduce unemployment and promote self-reliance among the youth. Successful participants may receive start-up capital or job placements through government and private sector collaboration.",
+      "with": []
     }
   ],
   "theme": "english",
@@ -123,18 +155,304 @@
     {
       "find": "The Wide World of Radio",
       "before": "the existence of electromagnetic radio waves"
+    },
+    {
+      "find": "PART 2",
+      "before": "At last, the weather was improving"
+    },
+    {
+      "find": "Make some of the newspaper headlines vertical",
+      "before": "Complete the following passage by supplying either the active or passive form"
     }
   ],
   "edit": [
     {
       "find": "Course Book 2 for Form 1.",
       "with": "Course Book 2 for Form 2."
+    },
+    {
+      "find": "new   m a t e r i a l s",
+      "with": "new materials"
+    },
+    {
+      "find": "In I900, the existence",
+      "with": "In 1900, the existence"
+    },
+    {
+      "find": "(l 000-2,000metres)",
+      "with": "(1 000–2,000 metres)"
+    },
+    {
+      "find": "Expressingdisagreement",
+      "with": "Expressing disagreement"
+    },
+    {
+      "find": "Spelling mistakes. Pursuasive Writing Argumentative Composition",
+      "with": "Spelling mistakes."
+    },
+    {
+      "find": "a lot of men-",
+      "with": "a lot of mental"
+    },
+    {
+      "find": "tal strain from loneliness",
+      "with": "strain from loneliness"
+    },
+    {
+      "find": "Myname,oncepowerful,isnowmarkedinshame.Iwonderwhathistorywillsay. Willtheyremembermeasavisionarywhofailed?Orasatyrantwhodestroyed?",
+      "with": "My name, once powerful, is now marked in shame. I wonder what history will say. Will they remember me as a visionary who failed? Or as a tyrant who destroyed?"
+    },
+    {
+      "find": "Aciticy 5 - Role Play",
+      "with": "Activity 5 - Role Play"
+    },
+    {
+      "find": "Acitivity 9",
+      "with": "Activity 9"
+    },
+    {
+      "find": "Activity 1 - Gruop Work",
+      "with": "Activity 1 - Group Work"
+    },
+    {
+      "find": "DUSCUSSION QUESTIONS",
+      "with": "DISCUSSION QUESTIONS"
+    },
+    {
+      "find": "extreme environments, like the",
+      "with": "extreme environments, like the Arctic, is worth the personal risks involved?"
+    },
+    {
+      "find": "becauseateammateisnotcontributingfairly.Insteadofshoutingorblaming,",
+      "with": "because a teammate is not contributing fairly. Instead of shouting or blaming,"
+    },
+    {
+      "find": "Self-regulation1. ",
+      "with": "Self-regulation – 1. "
+    },
+    {
+      "find": "Motivation2. ",
+      "with": "Motivation – 2. "
+    },
+    {
+      "find": "Empathy3. ",
+      "with": "Empathy – 3. "
+    },
+    {
+      "find": "Self-awareness4. ",
+      "with": "Self-awareness – 4. "
+    },
+    {
+      "find": "Marywokeupearlyinthemorning.Shebrushedherteeth,combedherhair,and",
+      "with": "Mary woke up early in the morning. She brushed her teeth, combed her hair, and"
+    },
+    {
+      "find": "woreherredshoes.Shethenwalkedtoschool,whichwasjustacrosstheroad.",
+      "with": "wore her red shoes. She then walked to school, which was just across the road."
+    },
+    {
+      "find": "APENDIX",
+      "with": "APPENDIX"
+    },
+    {
+      "find": "Abstract Nouns:These  are",
+      "with": "Abstract Nouns: These  are"
+    },
+    {
+      "find": "AdjectivesAn   adjec",
+      "with": "Adjectives: An   adjec"
+    },
+    {
+      "find": "AdverbAn adverb ",
+      "with": "Adverb: An adverb "
+    },
+    {
+      "find": "Auxiliary VerbThis  is a",
+      "with": "Auxiliary Verb: This  is a"
+    },
+    {
+      "find": "ClauseThis  is a",
+      "with": "Clause: This  is a"
+    },
+    {
+      "find": "Collective NounsThese  are",
+      "with": "Collective Nouns: These  are"
+    },
+    {
+      "find": "Common NounsA  common ",
+      "with": "Common Nouns: A  common "
+    },
+    {
+      "find": "Compound Nouns A noun for",
+      "with": "Compound Nouns: A noun for"
+    },
+    {
+      "find": "Countable NounsA  noun th",
+      "with": "Countable Nouns: A  noun th"
+    },
+    {
+      "find": "DeterminerA  word be",
+      "with": "Determiner: A  word be"
+    },
+    {
+      "find": "NounA  word na",
+      "with": "Noun: A  word na"
+    },
+    {
+      "find": "PronounA  word us",
+      "with": "Pronoun: A  word us"
+    },
+    {
+      "find": "Proper NounThe  name ",
+      "with": "Proper Noun: The  name "
+    },
+    {
+      "find": "VerbA  word wh",
+      "with": "Verb: A  word wh"
+    },
+    {
+      "find": "ComparativeThe  form of",
+      "with": "Comparative: The  form of"
+    },
+    {
+      "find": "ConsonantAny  letter ",
+      "with": "Consonant: Any  letter "
+    },
+    {
+      "find": "Co-ordinators Words like ",
+      "with": "Co-ordinators: Words like "
+    },
+    {
+      "find": "Definite ArticleThe word ‘th",
+      "with": "Definite Article: The word ‘th"
+    },
+    {
+      "find": "Direct SpeechA  quotation",
+      "with": "Direct Speech: A  quotation"
+    },
+    {
+      "find": "Indefinite ArticlesThe  words ‘",
+      "with": "Indefinite Articles: The  words ‘"
+    },
+    {
+      "find": "InfinitiveThe  ‘to’ fo",
+      "with": "Infinitive: The  ‘to’ fo"
+    },
+    {
+      "find": "IntensifiersThese are ad",
+      "with": "Intensifiers: These are ad"
+    },
+    {
+      "find": "Irregular verbsdo not obey ",
+      "with": "Irregular verbs: do not obey "
+    },
+    {
+      "find": "NegativeMeaning  or ",
+      "with": "Negative: Meaning  or "
+    },
+    {
+      "find": "ObjectThe person o",
+      "with": "Object: The person o"
+    },
+    {
+      "find": "ParticipleA  form of a",
+      "with": "Participle: A  form of a"
+    },
+    {
+      "find": "PersonUsually  sho",
+      "with": "Person: Usually  sho"
+    },
+    {
+      "find": "Phrasal VerbA  group of ",
+      "with": "Phrasal Verb: A  group of "
+    },
+    {
+      "find": "PhraseA  group of ",
+      "with": "Phrase: A  group of "
+    },
+    {
+      "find": "PluralMore  than o",
+      "with": "Plural: More  than o"
+    },
+    {
+      "find": "PositiveDefinite  or",
+      "with": "Positive: Definite  or"
+    },
+    {
+      "find": "Possessive Adjectives  These are ",
+      "with": "Possessive Adjectives: These are "
+    },
+    {
+      "find": "Possessive Pronouns The forms o",
+      "with": "Possessive Pronouns: The forms o"
+    },
+    {
+      "find": "Subject Pronouns, O",
+      "with": "Subject: Pronouns, O"
+    },
+    {
+      "find": "RegularObeying  the",
+      "with": "Regular: Obeying  the"
+    },
+    {
+      "find": "Relative ClauseA subordinat",
+      "with": "Relative Clause: A subordinat"
+    },
+    {
+      "find": "Relative PronounA  type of p",
+      "with": "Relative Pronoun: A  type of p"
+    },
+    {
+      "find": "Reported Speech(or Indirect",
+      "with": "Reported Speech: (or Indirect"
+    },
+    {
+      "find": "SingularNot  more th",
+      "with": "Singular: Not  more th"
+    },
+    {
+      "find": "SentenceA  group of ",
+      "with": "Sentence: A  group of "
+    },
+    {
+      "find": "State VerbsVerbs  which",
+      "with": "State Verbs: Verbs  which"
+    },
+    {
+      "find": "SubjectThe  ‘doer’ ",
+      "with": "Subject: The  ‘doer’ "
+    },
+    {
+      "find": "SuperlativeThe  form of",
+      "with": "Superlative: The  form of"
+    },
+    {
+      "find": "SyllableA  unit of s",
+      "with": "Syllable: A  unit of s"
+    },
+    {
+      "find": "TenseA  form of a",
+      "with": "Tense: A  form of a"
+    },
+    {
+      "find": "Uncountable Noun A noun whic",
+      "with": "Uncountable Noun: A noun whic"
+    },
+    {
+      "find": "VowelThe  letters",
+      "with": "Vowel: The  letters"
+    },
+    {
+      "find": "Ministry of Agric ulture",
+      "with": "Ministry of Agriculture"
+    },
+    {
+      "find": "reading a hook.",
+      "with": "reading a book."
     }
   ],
   "joinBrokenLines": true,
-  "pageBreakBefore": [
-    "AUTHORS (1992)"
-  ],
+  "pageBreakBefore": [],
   "promoteHeads": [
     {
       "as": "h2",
@@ -158,7 +476,37 @@
     {
       "find": "It prompted Google to rethink its strategy with Android",
       "glue": true
+    },
+    {
+      "find": "a lot of mental"
+    },
+    {
+      "find": "survive the Arctic",
+      "glue": true
     }
   ],
-  "coversInBook": true
+  "coversInBook": true,
+  "splitBefore": [
+    {
+      "find": "Competition in the cell phone market"
+    }
+  ],
+  "recolor": [
+    {
+      "from": "FFFFFF",
+      "to": "231F20",
+      "text": "To introduce a topic"
+    },
+    {
+      "from": "FFFFFF",
+      "to": "231F20",
+      "text": "Nowadays, many people believe that … The issue of … has been widely discussed"
+    }
+  ],
+  "deleteRun": [
+    {
+      "from": "The Passive in Newspaper Headlines",
+      "to": "The passive is often used in newspaper headlines. as the following examples show:"
+    }
+  ]
 }
