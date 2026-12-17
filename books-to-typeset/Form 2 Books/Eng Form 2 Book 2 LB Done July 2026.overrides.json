@@ -227,6 +227,18 @@
           "para": "**ZAMBIA EDUCATIONAL PUBLISHING HOUSE**"
         }
       ]
+    },
+    {
+      "find": "Use the right tone and format for each type of writing. Functional writing helps you communicate well in school and in everyday life.",
+      "with": [
+        {
+          "listitem": "Use the right tone and format for each type of writing.",
+          "marker": "•"
+        },
+        {
+          "para": "Functional writing helps you communicate well in school and in everyday life."
+        }
+      ]
     }
   ],
   "theme": "english",
@@ -571,8 +583,8 @@
       "with": "succeed in school and beyond."
     },
     {
-      "find": "Use the right tone and format for each type of writing. Functional writing",
-      "with": "Use the right tone and format for each type of writing. Functional writing"
+      "find": "informa-tion quickly",
+      "with": "information quickly"
     }
   ],
   "joinBrokenLines": true,
