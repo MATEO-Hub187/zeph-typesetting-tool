@@ -129,19 +129,75 @@
       "with": []
     },
     {
-      "find": "Edited by: Bridget Moya and Agness Mumba Wilkins (2025)",
+      "find": "Zambia Educational Publishing House",
       "with": [
         {
-          "para": "**Edited by:** Bridget Moya and Agness Mumba Wilkins (2025)",
+          "para": "Zambia Educational Publishing House",
           "center": true
         }
       ]
     },
     {
-      "find": "Zambia Educational Publishing House",
+      "find": "Edited by: Bridget Moya and Agness Mumba Wilkins (2025)",
       "with": [
         {
-          "para": "Zambia Educational Publishing House",
+          "para": "**Edited by:**",
+          "center": true
+        },
+        {
+          "para": "Bridget Moya and Agness Mumba Wilkins (2025)",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Illustrated by Les Eliphas, Hughes Mwansa (1993), Steve Sitali Chababe (2025)",
+      "with": [
+        {
+          "para": "**Illustrated by:**",
+          "center": true
+        },
+        {
+          "para": "Les Eliphas, Hughes Mwansa (1993)",
+          "center": true
+        },
+        {
+          "para": "Steve Sitali Chababe (2025)",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "First published 1993",
+      "with": [
+        {
+          "para": "**First published:** 1993",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Printed by Zambia Educational Publishing House, Lusaka, Zambia (1993, 2025)",
+      "with": [
+        {
+          "para": "**Printed by:**",
+          "center": true
+        },
+        {
+          "para": "Zambia Educational Publishing House, Lusaka, Zambia",
+          "center": true
+        },
+        {
+          "para": "(1993, 2025)",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "ISBN 978-9982-00-089-6",
+      "with": [
+        {
+          "para": "**ISBN:** 978-9982-00-089-6",
           "center": true
         }
       ]
@@ -467,6 +523,14 @@
     {
       "find": "reading a hook.",
       "with": "reading a book."
+    },
+    {
+      "find": "Text and cover design by",
+      "with": "Text and cover design by:"
+    },
+    {
+      "find": "Revised 2025 by",
+      "with": "Revised 2025 by:"
     }
   ],
   "joinBrokenLines": true,
@@ -530,5 +594,11 @@
     }
   ],
   "imprintSpacing": "0.5em",
-  "imprintGap": "4mm"
+  "imprintGap": "4mm",
+  "unsideFigure": [
+    {
+      "file": "imp_grp_rId6",
+      "hmm": 16
+    }
+  ]
 }
