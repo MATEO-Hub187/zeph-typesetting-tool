@@ -788,8 +788,8 @@ function applyOverrides(blocks, ov) {
   // reviewer wanted the sentence under a later picture). `noSideFigures` does this for
   // every figure in the book; this targets just the named one.
   for (const uf of ov.unsideFigure || []) {
-    // (an entry is a media name, or { file, hmm } to also set the picture's height in mm)
-    const f = typeof uf === "string" ? uf : uf.file, hmmSet = typeof uf === "object" ? uf.hmm : null;
+    // (an entry is a media name, or { file, hmm, left } to also set the picture's height in mm / left-align it)
+    const f = typeof uf === "string" ? uf : uf.file, hmmSet = typeof uf === "object" ? uf.hmm : null, leftSet = typeof uf === "object" && uf.left;
     // (every side-figure holding that picture — the manuscript may anchor it in two places)
     const find = () => blocks.findIndex((b) => b.t === "sidefig" && (b.images || []).some((im) => (im.file || "").includes(f)));
     if (find() < 0) { console.warn("!  unsideFigure not matched:", f); continue; }
@@ -797,7 +797,7 @@ function applyOverrides(blocks, ov) {
     const sf = blocks[i];
     // (the same picture twice in a side-figure — the manuscript anchors it twice — is shown once)
     const one = [...new Map((sf.images || []).map((im) => [String(im.file || "").replace(/.[a-z]+$/i, ""), im])).values()];
-    blocks.splice(i, 1, one.length === 1 ? { t: "image", ...one[0], tall: false, ...(hmmSet ? { hmm: hmmSet } : {}) } : { t: "imagerow", images: one }, ...(sf.body || []));
+    blocks.splice(i, 1, one.length === 1 ? { t: "image", ...one[0], tall: false, ...(hmmSet ? { hmm: hmmSet } : {}), ...(leftSet ? { left: true } : {}) } : { t: "imagerow", images: one }, ...(sf.body || []));
     }
   }
   // (after unsideFigure, so the pictures it lays out are de-duplicated too)

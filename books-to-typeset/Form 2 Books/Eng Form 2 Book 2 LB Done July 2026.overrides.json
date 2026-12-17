@@ -201,6 +201,21 @@
           "center": true
         }
       ]
+    },
+    {
+      "find": "Beatrice Chirwa (Dr.) Board Chairperson",
+      "with": [
+        {
+          "para": "**Beatrice Chirwa (Dr.)**"
+        },
+        {
+          "para": "**BOARD CHAIRPERSON, ZAMBIA EDUCATIONAL PUBLISHING HOUSE**"
+        }
+      ]
+    },
+    {
+      "find": "ZAMBIA EDUCATIONAL PUBLISHING HOUSE",
+      "with": []
     }
   ],
   "theme": "english",
@@ -237,6 +252,14 @@
     {
       "find": "Make some of the newspaper headlines vertical",
       "before": "Complete the following passage by supplying either the active or passive form"
+    },
+    {
+      "find": "imp_image3.png",
+      "before": "Beatrice Chirwa (Dr.)"
+    },
+    {
+      "find": "This book was made with you in mind",
+      "before": "imp_image4.png"
     }
   ],
   "edit": [
@@ -599,6 +622,16 @@
     {
       "file": "imp_grp_rId6",
       "hmm": 16
+    },
+    {
+      "file": "imp_image3.png",
+      "hmm": 14,
+      "left": true
+    },
+    {
+      "file": "imp_image4.png",
+      "hmm": 14,
+      "left": true
     }
   ]
 }

@@ -2415,7 +2415,7 @@
 // Single image. Landscape: width scaled from natural px (small stay small).
 // Tall/portrait (detected from the real image aspect): capped by HEIGHT so one
 // picture can't fill the whole page.
-#let figimg(pathstr, wpx, tall, cap, sticky: false, hmm: 0) = {
+#let figimg(pathstr, wpx, tall, cap, sticky: false, hmm: 0, left: false) = {
   v(2pt)
   let img = if hmm > 0 {
     // author asked to enlarge/fit: an explicit on-page height (mm), never wider than
@@ -2437,7 +2437,7 @@
   // over its picture — has a block to hold on to; a bare align() let it strand)
   // (a merge once left a second copy of this body inside the last branch above, which
   // printed every ordinary picture's caption twice)
-  block(width: 100%, breakable: false, sticky: sticky)[#align(center)[
+  block(width: 100%, breakable: false, sticky: sticky)[#align(if left { start } else { center })[
     #img
     #if cap != none [ #v(2pt) #text(size: capsz(8.5pt), style: "italic", fill: rgb("#444"))[#cap] ]
   ]]
