@@ -104,6 +104,9 @@ off, so a change only touches the books that opt in. Keys:
 | `replaceBlocks` | replace a run of blocks between two anchors with freshly built ones — blockspecs: `para`/`head`/`h1`/`listitem`/`label`/`vspace`/`raw`/`numbond`; `raw` inserts a pre-built block object verbatim (e.g. grafting a table or list from elsewhere in the same book) |
 | `insertText` | insert a new paragraph/heading before an anchor (lighter-weight than `replaceBlocks` when you're only adding, not replacing) |
 | `mergePara` | glue a paragraph to the one before/after it (`glue: true`) — a sentence Word split across two paragraphs |
+| `joinBrokenLines` | `true` re-flows hard line breaks left mid-sentence by a PDF-to-Word conversion: a paragraph/list item with no closing punctuation followed by a paragraph starting in lower case is one sentence and is joined. Lines ending in a hyphen are left alone (use `mergePara` + `glue`). Opt-in; check poems/play scripts afterwards |
+| `blankRuns` | `true` writes out every fill-in blank the author typed as underlined spaces (rendered as a single tiny `_`) as a proper `________` rule; spaces inside an underlined phrase are left alone. Opt-in |
+| `speakerSpace` | `true` adds the missing space after an UPPER-CASE speaker label in a play script (`FUSANE:Thank you` -> `FUSANE: Thank you`); times and mixed-case words are untouched. Opt-in |
 | `splitBefore` | force a paragraph break right before a matched substring (the inverse of `mergePara`) |
 | `boldFind` | bold every run whose exact text matches `find` (e.g. math symbols like `∈`, `≠` that the importer left plain) |
 
@@ -133,6 +136,7 @@ off, so a change only touches the books that opt in. Keys:
 | `pageBreakBefore` | insert a page break before the first block containing the text |
 | `replaceSection` | swap a whole section body (heading → next section) for supplied `items` (markdown-ish: `**bold**`, `*italic*`, `$math$`, `## sub-head`); optional `rename`/`until` |
 | `recase` | change a block's case (`{ startsWith, to: "sentence" \| "title" \| "upper" }`, default `"title"`) — e.g. an ALL-CAPS label the house style wants in sentence case, or a Learning Activity/Exercise/Assessment box title a manuscript left inconsistently cased (`to: "upper"`) next to sibling boxes that are ALL-CAPS |
+| `promoteHeads` | `[{ texts: [...], as?: "h2" }]` make every block whose whole text is one of `texts` a heading, inside the numbered units only — for strand headings a manuscript typed inconsistently (white-on-colour list items, "5. COMPOSITION", a bold line). Leading numbers, a trailing `!` and doubled spaces are ignored when matching |
 | `setHeading` | force a block to render as a specific heading kind (`as: "label"`, etc.) — for a heading the importer classified wrong |
 | `centrePara` | centre a paragraph (and, inside an exercise, its "lead" part) rather than justify/left-align it — matches a manuscript's own centred diagram or ASCII layout |
 | `monoLines` | render a block as monospace, preserving every literal space — for an ASCII-art diagram or aligned columns the author built with spaces in Word |

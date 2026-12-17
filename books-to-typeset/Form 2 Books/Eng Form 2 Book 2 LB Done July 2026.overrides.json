@@ -1,0 +1,163 @@
+{
+  "unwrapTextboxes": true,
+  "textboxHeadings": true,
+  "subject": "English Language",
+  "grade": "Form 2",
+  "replaceBlocks": [
+    {
+      "find": "English Form Two Learner’s Book 2",
+      "with": []
+    },
+    {
+      "find": "English Form Two Learner’s Book 2",
+      "with": []
+    },
+    {
+      "find": "UNITS",
+      "with": []
+    },
+    {
+      "find": "UNIT ONE",
+      "with": [
+        {
+          "h1": "UNIT 1: DIGITAL LITERACY"
+        }
+      ]
+    },
+    {
+      "find": "DIGITAL LITERACY",
+      "with": []
+    },
+    {
+      "find": "UNIT TWO",
+      "with": [
+        {
+          "h1": "UNIT 2: SURVIVAL"
+        }
+      ]
+    },
+    {
+      "find": "SURVIVAL",
+      "with": []
+    },
+    {
+      "find": "UNIT THREE",
+      "with": [
+        {
+          "h1": "UNIT 3: GOVERNANCE, DEMOCRACY AND ACCOUNTABILITY"
+        }
+      ]
+    },
+    {
+      "find": "GOVERNANCE, DEMOCRACY AND ACCOUNTABILITY",
+      "with": []
+    },
+    {
+      "find": "UNIT FOUR",
+      "with": [
+        {
+          "h1": "UNIT 4: OUR GROWING WORLD"
+        }
+      ]
+    },
+    {
+      "find": "OUR GROWING WORLD",
+      "with": []
+    },
+    {
+      "find": "UNIT FIVE",
+      "with": [
+        {
+          "h1": "UNIT 5: COURAGE"
+        }
+      ]
+    },
+    {
+      "find": "COURAGE",
+      "with": []
+    },
+    {
+      "find": "UNIT SIX",
+      "with": [
+        {
+          "h1": "UNIT 6: EMOTIONAL INTELLIGENCE"
+        }
+      ]
+    },
+    {
+      "find": "EMOTIONAL INTELLIGENCE",
+      "with": []
+    },
+    {
+      "find": "UNIT SEVEN",
+      "with": [
+        {
+          "h1": "UNIT 7: ASSESSMENT"
+        }
+      ]
+    }
+  ],
+  "theme": "english",
+  "isbn": "978-9982-00-089-6",
+  "synthesiseCover": true,
+  "booktype": "Learner's Book 2",
+  "authors": [
+    "Haangala B.",
+    "Milimo J.B.",
+    "Mumbi G.",
+    "Musunsa H.H.",
+    "Mwape F.L.",
+    "Singini E.K.M.",
+    "Taylor R.C.",
+    "Zulu A.M."
+  ],
+  "moveBefore": [
+    {
+      "find": "Haangala Brian:",
+      "before": "Milimo Jorisy B"
+    },
+    {
+      "find": "Welcome to English Language Course Book 2",
+      "before": "Inside, you will find activities"
+    },
+    {
+      "find": "The Wide World of Radio",
+      "before": "the existence of electromagnetic radio waves"
+    }
+  ],
+  "edit": [
+    {
+      "find": "Course Book 2 for Form 1.",
+      "with": "Course Book 2 for Form 2."
+    }
+  ],
+  "joinBrokenLines": true,
+  "pageBreakBefore": [
+    "AUTHORS (1992)"
+  ],
+  "promoteHeads": [
+    {
+      "as": "h2",
+      "texts": [
+        "LISTENING AND SPEAKING",
+        "COMPREHENSION (EXTENSIVE READING)",
+        "LISTENING COMPREHENSION",
+        "COMPREHENSION (INTENSIVE READING)",
+        "COMPOSITION",
+        "PUNCTUATION",
+        "DICTATION",
+        "LET’S GET IT RIGHT",
+        "DIARY WRITING"
+      ]
+    }
+  ],
+  "subtopicsRunOn": true,
+  "blankRuns": true,
+  "speakerSpace": true,
+  "mergePara": [
+    {
+      "find": "It prompted Google to rethink its strategy with Android",
+      "glue": true
+    }
+  ]
+}

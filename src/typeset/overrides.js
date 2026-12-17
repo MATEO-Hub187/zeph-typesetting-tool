@@ -428,6 +428,34 @@ function applyOverrides(blocks, ov) {
     }
     if (!n) console.warn("!  setHeading not matched:", sh.find);
   }
+  // promoteHeads: [{ texts: [...], as?: "h2" }] — turn every block whose WHOLE text is one of
+  // `texts` into a heading, inside the numbered units only (from the first "UNIT …" banner to
+  // the first top-level heading that is not a unit). For a manuscript whose strand headings
+  // ("LISTENING AND SPEAKING", "COMPOSITION", …) are inconsistent: some typed as a numbered list
+  // item in WHITE text (they sat on a coloured text box, so they vanish on a white page), some
+  // as "5. COMPOSITION", some as a bold line. A leading "1." / "5 " number, trailing "!" and
+  // doubled spaces are ignored when matching, and the heading is written without them.
+  for (const ph of ov.promoteHeads || []) {
+    const norm = (x) => x.replace(/[’‘]/g, "'").replace(/^\s*\d+\s*[.)]?\s*/, "").replace(/[!.\s]+$/, "").replace(/\s+/g, " ").trim().toUpperCase();
+    const want = new Map((ph.texts || []).map((x) => [norm(x), x]));
+    let inUnits = false, n = 0;
+    for (const b of blocks) {
+      const plain = blockPlain(b).trim();
+      if (b.t === "h1") {
+        if (/^UNIT/i.test(plain)) { inUnits = true; continue; }
+        if (inUnits) break;
+      }
+
+      if (!inUnits || !/^(para|listitem|head|h3)$/.test(b.t)) continue;
+      const hit = want.get(norm(plain));
+      if (!hit || plain.length > 60) continue;
+      b.text = hit; b.t = ph.as || "h2";
+      delete b.segs; delete b.marker; delete b.isList; delete b.numId; delete b.lvl;
+      n++;
+    }
+    if (!n) console.warn("!  promoteHeads matched nothing");
+    else console.log("   promoteHeads: " + n + " heading(s) promoted to " + (ph.as || "h2"));
+  }
   // renumberLessons: true — repair scrambled lesson numbering. Grade-2 units repeat the
   // same strand headings ("LISTENING AND SPEAKING: LESSON N", "READING AND WRITING:
   // LESSON N"); some manuscripts mis-number them (a strand restarting at 2, or two
@@ -1291,6 +1319,81 @@ function applyOverrides(blocks, ov) {
     }
     return null;
   };
+  // blankRuns: true — a fill-in blank the author typed as UNDERLINED SPACES (Word draws a
+  // line; the engine used to print one tiny "_"). Every whitespace-only underlined run that is
+  // not sandwiched inside an underlined phrase becomes a proper blank, "________" (longer for a
+  // longer run, capped at 24). Reaches box bodies, exercise parts and table cells.
+  if (ov.blankRuns) {
+    let made = 0;
+    const visit = (node) => {
+      if (!node || typeof node !== "object") return;
+      if (Array.isArray(node)) {
+        const isSeg = (x) => x && typeof x === "object" && typeof x.t === "string" && "b" in x;
+        node.forEach((x, k) => {
+          if (isSeg(x) && x.u && x.t.length && !x.t.trim()) {
+            const prev = node[k - 1], next = node[k + 1];
+            const inPhrase = isSeg(prev) && prev.u && prev.t.trim() && isSeg(next) && next.u && next.t.trim();
+            if (!inPhrase) { x.t = "_".repeat(Math.min(24, Math.max(8, x.t.length))); x.u = false; made++; }
+          } else visit(x);
+        });
+        return;
+      }
+      for (const key of Object.keys(node)) visit(node[key]);
+    };
+    visit(blocks);
+    console.log("   blankRuns: " + made + " blank(s) written out");
+  }
+
+  // speakerSpace: true — a play script typed "FUSANE:Thank you" (no space after the speaker's
+  // colon, which runs the name into the line). An UPPER-CASE speaker name followed directly by a
+  // colon and a letter gets the missing space; times (14:00) and mixed-case words are untouched.
+  if (ov.speakerSpace) {
+    let made = 0;
+    const SPK = /(^|[\s(])([A-Z][A-Z.'’-]+(?: [A-Z][A-Z.'’-]+)?):(?=[A-Za-z(“"])/g;
+    const visit = (node) => {
+      if (!node || typeof node !== "object") return;
+      if (Array.isArray(node)) { node.forEach(visit); return; }
+      if (typeof node.t === "string" && "b" in node) {
+        const r = node.t.replace(SPK, (m, pre, who) => { made++; return pre + who + ": "; });
+        if (r !== node.t) node.t = r;
+        return;
+      }
+      for (const key of Object.keys(node)) visit(node[key]);
+    };
+    visit(blocks);
+    console.log("   speakerSpace: " + made + " speaker label(s) spaced");
+  }
+
+  // joinBrokenLines: true — re-flow hard line breaks a PDF-to-Word conversion left in the
+  // middle of a sentence. A paragraph/list item that stops with no closing punctuation, and is
+  // followed by a plain paragraph starting in lower case, is the same sentence: the two are
+  // joined with one space. A line ending in a hyphen is NOT touched (it may be a real compound
+  // or a split word — mergePara with glue decides). Tree-aware (reaches box bodies).
+  if (ov.joinBrokenLines) {
+    const txt = (b) => (b.segs || []).map((x) => x.t || "").join("").trim();
+    let joined = 0;
+    const walkJoin = (arr) => {
+      for (let i = 0; i < arr.length; i++) {
+        const a = arr[i]; if (!a || typeof a !== "object") continue;
+        for (const key of Object.keys(a)) if (Array.isArray(a[key]) && key !== "segs") walkJoin(a[key]);
+        while ((a.t === "para" || a.t === "listitem") && Array.isArray(a.segs) && i + 1 < arr.length) {
+          const nx = arr[i + 1];
+          if (!nx || nx.t !== "para" || !Array.isArray(nx.segs)) break;
+          const ta = txt(a), tn = txt(nx);
+          if (a.align === "center" || ta.length < 25 || /[.!?:;"”’)\]\-–—…]$/.test(ta) || !/^[a-z]/.test(tn)) break;
+          const x = a.segs.slice(), y = nx.segs.slice();
+          if (x.length && typeof x[x.length - 1].t === "string") x[x.length - 1] = { ...x[x.length - 1], t: x[x.length - 1].t.replace(/\s+$/, "") };
+          if (y.length && typeof y[0].t === "string") y[0] = { ...y[0], t: y[0].t.replace(/^\s+/, "") };
+          a.segs = [...x, { t: " ", b: false, it: false, c: null }, ...y];
+          delete a.text;
+          arr.splice(i + 1, 1);
+          joined++;
+        }
+      }
+    };
+    walkJoin(blocks);
+    console.log("   joinBrokenLines: " + joined + " broken line(s) re-joined");
+  }
   for (const mp of ov.mergePara || []) {
     const hit = findIn(blocks, (b) => (b.t === "para" || b.t === "listitem") && blockPlain(b).includes(mp.find));
     if (!hit) { console.warn("!  mergePara not matched:", mp.find); continue; }
