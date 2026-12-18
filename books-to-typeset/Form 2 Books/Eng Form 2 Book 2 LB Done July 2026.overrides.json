@@ -239,6 +239,53 @@
           "para": "Functional writing helps you communicate well in school and in everyday life."
         }
       ]
+    },
+    {
+      "find": "“From the store, umfundisi. The white man asked me to bring it to you.” “That was good of you. Go well. small one.” But she did not go at once. She rubbed one bare foot against the other; she rubbed one finger along the edge of the umfundisi’s table.",
+      "with": [
+        {
+          "para": "“From the store, umfundisi. The white man asked me to bring it to you.”"
+        },
+        {
+          "para": "“That was good of you. Go well, small one.”"
+        },
+        {
+          "para": "But she did not go at once. She rubbed one bare foot against the other; she rubbed one finger along the edge of the umfundisi’s table."
+        }
+      ]
+    },
+    {
+      "find": "“Perhaps you might be hungry, small One.” “Not very hungry, umfundisi.”",
+      "with": [
+        {
+          "para": "“Perhaps you might be hungry, small one.”"
+        },
+        {
+          "para": "“Not very hungry, umfundisi.”"
+        }
+      ]
+    },
+    {
+      "find": "“Go to the mother then, perhaps she has some food.” “I thank you, umfundisi.”",
+      "with": [
+        {
+          "para": "“Go to the mother then, perhaps she has some food.”"
+        },
+        {
+          "para": "“I thank you, umfundisi.”"
+        }
+      ]
+    },
+    {
+      "find": "“Let her eat then. She brought a letter. Do you know anything about a letter?” “How should I know, Stephen?”",
+      "with": [
+        {
+          "para": "“Let her eat then. She brought a letter. Do you know anything about a letter?”"
+        },
+        {
+          "para": "“How should I know, Stephen?”"
+        }
+      ]
     }
   ],
   "theme": "english",
@@ -585,6 +632,14 @@
     {
       "find": "informa-tion quickly",
       "with": "information quickly"
+    },
+    {
+      "find": "“Yes, a little hungry, umfundisi,”",
+      "with": "“Yes, a little hungry, umfundisi.”"
+    },
+    {
+      "find": "“has the child gone?”",
+      "with": "“Has the child gone?”"
     }
   ],
   "joinBrokenLines": true,
