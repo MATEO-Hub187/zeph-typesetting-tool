@@ -1833,5 +1833,41 @@
       "left": true
     }
   ],
-  "joinSplitTables": true
+  "joinSplitTables": true,
+  "tables": [
+    {
+      "match": "Figure",
+      "columns": [
+        "Figure",
+        "Action Taken",
+        "Outcome",
+        "Country"
+      ],
+      "rows": [
+        [
+          "Lt. Mwamba Luchembe",
+          " ",
+          "",
+          ""
+        ],
+        [
+          "Charles Taylor",
+          " ",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "tableWidths": [
+    {
+      "find": "Charles Taylor",
+      "widths": [
+        1.6,
+        1.5,
+        1.2,
+        1
+      ]
+    }
+  ]
 }
