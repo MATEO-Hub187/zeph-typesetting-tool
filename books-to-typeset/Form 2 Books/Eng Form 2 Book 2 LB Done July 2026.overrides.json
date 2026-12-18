@@ -286,6 +286,150 @@
           "para": "“How should I know, Stephen?”"
         }
       ]
+    },
+    {
+      "find": "“Perhaps it concerns him,” she said. “Yes,” he said. “That may be so.” “It is not from Gertrude,” she said. “Perhaps it is my brother John.”",
+      "with": [
+        {
+          "para": "“Perhaps it concerns him,” she said."
+        },
+        {
+          "para": "“Yes,” he said. “That may be so.”"
+        },
+        {
+          "para": "“It is not from Gertrude,” she said. “Perhaps it is my brother John.”"
+        }
+      ]
+    },
+    {
+      "find": "“Who is afraid?” he said. “Open it.” She opened it slowly and carefully, for she did not open many letters. She spread it out open and read it slowly and carefully, so that he did not hear all that she said. “Read it aloud,” he said. She read it aloud, reading as a Zulu who reads English.",
+      "with": [
+        {
+          "para": "“Who is afraid?” he said. “Open it.”"
+        },
+        {
+          "para": "She opened it slowly and carefully, for she did not open many letters. She spread it out open and read it slowly and carefully, so that he did not hear all that she said."
+        },
+        {
+          "para": "“Read it aloud,” he said."
+        },
+        {
+          "para": "She read it aloud, reading as a Zulu who reads English."
+        }
+      ]
+    },
+    {
+      "find": "They were both silent till at long last she spoke, “Well, my husband?” “Yes, what is it?”",
+      "with": [
+        {
+          "para": "They were both silent till at long last she spoke, “Well, my husband?”"
+        },
+        {
+          "para": "“Yes, what is it?”"
+        }
+      ]
+    },
+    {
+      "find": "“Then go well, my child. And thank you for bringing the letter.” “Stay well, umfundisi. Stay well, mother.”",
+      "with": [
+        {
+          "para": "“Then go well, my child. And thank you for bringing the letter.”"
+        },
+        {
+          "para": "“Stay well, umfundisi. Stay well, mother.”"
+        }
+      ]
+    },
+    {
+      "find": "She said patiently to him. “About this letter, Stephen.” He sighed. “Bring me the St. Chad’s money,” he said.",
+      "with": [
+        {
+          "para": "She said patiently to him. “About this letter, Stephen.”"
+        },
+        {
+          "para": "He sighed. “Bring me the St. Chad’s money,” he said."
+        }
+      ]
+    },
+    {
+      "find": "“Hurting myself? Hurting myself? I do not hurt myself; it is they who are hurting me. My own son, my own sister, my own brother. They go away and they do not write anymore. Perhaps it does not seem to them that we suffer. Perhaps they do not care for it.” His voice rose into loud and angry words, till she cried out at him. “You are hurting me also.”",
+      "with": [
+        {
+          "para": "“Hurting myself? Hurting myself? I do not hurt myself; it is they who are hurting me. My own son, my own sister, my own brother. They go away and they do not write anymore. Perhaps it does not seem to them that we suffer. Perhaps they do not care for it.”"
+        },
+        {
+          "para": "His voice rose into loud and angry words, till she cried out at him. “You are hurting me also.”"
+        }
+      ]
+    },
+    {
+      "find": "He came to himself and said to her humbly, “That I may not do.” He held out the tin to her. “Open it,” he said.",
+      "with": [
+        {
+          "para": "He came to himself and said to her humbly, “That I may not do.”"
+        },
+        {
+          "para": "He held out the tin to her. “Open it,” he said."
+        }
+      ]
+    },
+    {
+      "find": "“I shall take,” he said, “eight pounds. and the shillings and pence.” “Take it all, Stephen. There may be doctors, hospitals, and other troubles. Take it all. And take the Post Office Book- there is ten pounds in it- you must take that also.”",
+      "with": [
+        {
+          "para": "“I shall take,” he said, “eight pounds, and the shillings and pence.”"
+        },
+        {
+          "para": "“Take it all, Stephen. There may be doctors, hospitals, and other troubles. Take it all. And take the Post Office Book — there is ten pounds in it — you must take that also.”"
+        }
+      ]
+    },
+    {
+      "find": "“That cannot be helped either. Let me see, I shall go.” “Tomorrow,” she said. “From Carisbrooke.”",
+      "with": [
+        {
+          "para": "“That cannot be helped either. Let me see, I shall go.”"
+        },
+        {
+          "para": "“Tomorrow,” she said. “From Carisbrooke.”"
+        }
+      ]
+    },
+    {
+      "find": "“He is in Johannesburg,” she said wearily. “When people go to Johannesburg, they do not come back.” “You have said it,” he said. “It is said now. This money, which was saved for that purpose, will never be used for it. You have opened a door, and because you have opened it, we must go through. And God alone knows where we shall go.”",
+      "with": [
+        {
+          "para": "“He is in Johannesburg,” she said wearily. “When people go to Johannesburg, they do not come back.”"
+        },
+        {
+          "para": "“You have said it,” he said. “It is said now. This money, which was saved for that purpose, will never be used for it. You have opened a door, and because you have opened it, we must go through. And God alone knows where we shall go.”"
+        }
+      ]
+    },
+    {
+      "find": "“Zulus have many children, but we had only one son. He went to Johannesburg, and as you said, when people go to Johannesburg, they do not come back. They do not go to St. Chad’s to learn that knowledge without which no black man can live. They go to Johannesburg, and there they are lost, and no one hears of them at all. And this money...” “You are hurting yourself,” she said.",
+      "with": [
+        {
+          "para": "“Zulus have many children, but we had only one son. He went to Johannesburg, and as you said, when people go to Johannesburg, they do not come back. They do not go to St. Chad’s to learn that knowledge without which no black man can live. They go to Johannesburg, and there they are lost, and no one hears of them at all. And this money...”"
+        },
+        {
+          "para": "“You are hurting yourself,” she said."
+        }
+      ]
+    },
+    {
+      "find": "“This letter. Stephen. You have heard it now.” “Yes, I have heard it. It is not an easy letter.” “lt is not an easy letter. What will you do?”",
+      "with": [
+        {
+          "para": "“This letter. Stephen. You have heard it now.”"
+        },
+        {
+          "para": "“Yes, I have heard it. It is not an easy letter.”"
+        },
+        {
+          "para": "“It is not an easy letter. What will you do?”"
+        }
+      ]
     }
   ],
   "theme": "english",
@@ -640,6 +784,22 @@
     {
       "find": "“has the child gone?”",
       "with": "“Has the child gone?”"
+    },
+    {
+      "find": "What will you do, Ste-phen?”",
+      "with": "What will you do, Stephen?”"
+    },
+    {
+      "find": "to St.Chad’s.”",
+      "with": "to St. Chad’s.”"
+    },
+    {
+      "find": "September 25th ,1946",
+      "with": "September 25th, 1946"
+    },
+    {
+      "find": "“l have been saving that",
+      "with": "“I have been saving that"
     }
   ],
   "joinBrokenLines": true,
