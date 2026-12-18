@@ -1365,6 +1365,40 @@
           "para": "MFUNDISI: Didn’t I tell you, Fusane, didn’t I tell you I’d marry you and Nduna? I did. Yes, I did."
         }
       ]
+    },
+    {
+      "find": "a. There are some learners in the hall.",
+      "with": [
+        {
+          "listitem": "a. *There* are some learners in the hall.",
+          "marker": "i)"
+        }
+      ]
+    },
+    {
+      "find": "b. Their teacher is talking to them.",
+      "with": [
+        {
+          "para": "b. *Their* teacher is talking to them."
+        }
+      ]
+    },
+    {
+      "find": "a. “Do you know whether Bupe has done his homework?” Mother asked me.",
+      "with": [
+        {
+          "listitem": "a. “Do you know *whether* Bupe has done his homework?” Mother asked me.",
+          "marker": "ii)"
+        }
+      ]
+    },
+    {
+      "find": "b. I don’t like the cold weather.",
+      "with": [
+        {
+          "para": "b. I don’t like the cold *weather*."
+        }
+      ]
     }
   ],
   "theme": "english",
@@ -1751,6 +1785,14 @@
     {
       "find": "listen to in-structions from",
       "with": "listen to instructions from"
+    },
+    {
+      "find": "He (passed/past)the  test.",
+      "with": "He (passed/past) the test."
+    },
+    {
+      "find": "(weather/whether)she  is coming?",
+      "with": "(weather/whether) she is coming?"
     }
   ],
   "joinBrokenLines": true,
