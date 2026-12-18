@@ -430,6 +430,508 @@
           "para": "“It is not an easy letter. What will you do?”"
         }
       ]
+    },
+    {
+      "find": "FUSANE:Mfundisi, I’ll kill myself!",
+      "with": [
+        {
+          "para": "FUSANE: Mfundisi, I’ll kill myself!"
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI: Now, now, now. There’s no need to talk like that,",
+      "with": [
+        {
+          "para": "MFUNDISI: Now, now, now. There’s no need to talk like that, Fusane."
+        }
+      ]
+    },
+    {
+      "find": "Fusane.",
+      "with": []
+    },
+    {
+      "find": "FUSANI:I mean it, Mfundisi.",
+      "with": [
+        {
+          "para": "FUSANE: I mean it, Mfundisi."
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA:I don’t blame the girl. I’d kill myself too. MFUNDISl: Patience, you’re not helping things, talking like that.",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: I don’t blame the girl. I’d kill myself too."
+        },
+        {
+          "para": "MFUNDISI: Patience, you’re not helping things, talking like that."
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA:That’s how I feel. It’s a shame. MFUNDlSl:I agree. But...",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: That’s how I feel. It’s a shame."
+        },
+        {
+          "para": "MFUNDISI: I agree. But..."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:I’ll kill myself before I become Shabangu’s wife.",
+      "with": [
+        {
+          "para": "FUSANE: I’ll kill myself before I become Shabangu’s wife."
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:It won’t come to that. It will be all right.",
+      "with": [
+        {
+          "para": "MFUNDISI: It won’t come to that. It will be all right."
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA: All right! Would it be all right if our Nozipho were being forced to marry a man she did not want?",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: All right! Would it be all right if our Nozipho were being forced to marry a man she did not want?"
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:Be reasonable, Patience.",
+      "with": [
+        {
+          "para": "MFUNDISI: Be reasonable, Patience."
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA: Reasonable! That wicked old man! Why",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: Reasonable! That wicked old man! Why Shabangu’s old enough to be her grandfather? Reasonable, indeed! And he has five wives already!"
+        }
+      ]
+    },
+    {
+      "find": "Shabangu’s old enough to be her grandfather? Reasonable, indeed! And he has five wives already!",
+      "with": []
+    },
+    {
+      "find": "MFUNDISI:You won’t have to marry him, Fusane. Nobody can force you.",
+      "with": [
+        {
+          "para": "MFUNDISI: You won’t have to marry him, Fusane. Nobody can force you."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:My father’s forcing me. He says I am",
+      "with": [
+        {
+          "para": "FUSANE: My father’s forcing me. He says I am Shabangu’s wife because Shabangu paid him lobola of five cattle when I was a child..."
+        }
+      ]
+    },
+    {
+      "find": "Shabangu’s wife because Shabangu paid him lobola of five cattle when I was a child...",
+      "with": []
+    },
+    {
+      "find": "MFUNDISI:Still, he can’t force you.",
+      "with": [
+        {
+          "para": "MFUNDISI: Still, he can’t force you."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:I won’t go, Mfundisi. I’d rather die.",
+      "with": [
+        {
+          "para": "FUSANE: I won’t go, Mfundisi. I’d rather die."
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:No need for that kind of talk. This thing must be stopped.",
+      "with": [
+        {
+          "para": "MFUNDISI: No need for that kind of talk. This thing must be stopped."
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA:FUSANE (crying): MA·MAGWAZA:",
+      "with": []
+    },
+    {
+      "find": "I don’t know why the District Commissioner hasn’t answered my letter. When did I write, Patience?",
+      "with": [
+        {
+          "para": "MFUNDISI: I don’t know why the District Commissioner hasn’t answered my letter. When did I write, Patience?"
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA:Last week, Thursday. FUSANE (crying):I won’t. I won’t. I won’t.",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: Last week, Thursday."
+        },
+        {
+          "para": "FUSANE (crying): I won’t. I won’t. I won’t."
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA:Poor child. There, there. No need to cry.",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: Poor child. There, there. No need to cry. No old goat will get you."
+        }
+      ]
+    },
+    {
+      "find": "No old goat will get you.",
+      "with": []
+    },
+    {
+      "find": "MFUNDISI:There’s still time. The wedding’s not till next month.",
+      "with": [
+        {
+          "para": "MFUNDISI: There’s still time. The wedding’s not till next month."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:Shabangu says he wants me next week.",
+      "with": [
+        {
+          "para": "FUSANE: Shabangu says he wants me next week."
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:Next week! Where’s your father, Fusane? At the lands?",
+      "with": [
+        {
+          "para": "MFUNDISI: Next week! Where’s your father, Fusane? At the lands?"
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:No. I left him at home, Mfundisi. He will be going to a beer drinking party at Shabangu’s in his honour.",
+      "with": [
+        {
+          "para": "FUSANE: No. I left him at home, Mfundisi. He will be going to a beer drinking party at Shabangu’s in his honour."
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:I’ll see him today. Before this evening’s service. I’ll talk to him.",
+      "with": [
+        {
+          "para": "MFUNDISI: I’ll see him today. Before this evening’s service. I’ll talk to him."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:Try, Mfundisi. But he won’t listen. MA·MAGWAZA:What does your mother say?",
+      "with": [
+        {
+          "para": "FUSANE: Try, Mfundisi. But he won’t listen."
+        },
+        {
+          "para": "MA-MAGWAZA: What does your mother say?"
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:What can she say, Ma-Magwaza?",
+      "with": [
+        {
+          "para": "FUSANE: What can she say, Ma-Magwaza?"
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:I’ll talk to him. And to Shabangu. And first thing tomorrow morning, I’ll send a telegram to the District Commissioner.",
+      "with": [
+        {
+          "para": "MFUNDISI: I’ll talk to him. And to Shabangu. And first thing tomorrow morning, I’ll send a telegram to the District Commissioner."
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA:Fancy selling one’s own child! It’s barbarous..",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: Fancy selling one’s own child! It’s barbarous… criminal!"
+        }
+      ]
+    },
+    {
+      "find": ".criminal!",
+      "with": []
+    },
+    {
+      "find": "MFUNDISI:He doesn’t see it that way. He thinks he’s within his rights.",
+      "with": [
+        {
+          "para": "MFUNDISI: He doesn’t see it that way. He thinks he’s within his rights."
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA: Rights!",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: Rights!"
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISl:Yes, rights. It’s the tribal custom. MA-MAGWAZA:But this is the twentieth century.",
+      "with": [
+        {
+          "para": "MFUNDISI: Yes, rights. It’s the tribal custom."
+        },
+        {
+          "para": "MA-MAGWAZA: But this is the twentieth century."
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:And so, it is. Times have changed but some old customs survive -misfits in these times.",
+      "with": [
+        {
+          "para": "MFUNDISI: And so, it is. Times have changed but some old customs survive -misfits in these times."
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA:Huh! How’s Nduna, Fusane?",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: Huh! How’s Nduna, Fusane?"
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:He’s all right. Ma-Magwaza. He wants us to run away.",
+      "with": [
+        {
+          "para": "FUSANE: He’s all right, Ma-Magwaza. He wants us to run away."
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:Run away together? No. No. That won’t do.",
+      "with": [
+        {
+          "para": "MFUNDISI: Run away together? No. No. That won’t do. We’ll fight this matter. It can’t be allowed to happen. Tell Nduna to come and see me."
+        }
+      ]
+    },
+    {
+      "find": "We’ll fight this matter. It can’t be allowed to happen. Tell Nduna to come and see me.",
+      "with": []
+    },
+    {
+      "find": "FUSANE: Yes, Mfundisi.",
+      "with": [
+        {
+          "para": "FUSANE: Yes, Mfundisi."
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:Don’t worry, my girl. I’ll marry you to Nduna yet! You’ll see.",
+      "with": [
+        {
+          "para": "MFUNDISI: Don’t worry, my girl. I’ll marry you to Nduna yet! You’ll see."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:Mfundisi and Ma-Magwaza. I can’t tell you how grateful I am to you. I feel so much better after seeing you!",
+      "with": [
+        {
+          "para": "FUSANE: Mfundisi and Ma-Magwaza, I can’t tell you how grateful I am to you. I feel so much better after seeing you!"
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA:Come whenever you want. Come anytime.",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: Come whenever you want. Come anytime. This is your home, my girl."
+        }
+      ]
+    },
+    {
+      "find": "This is your home, my girl.",
+      "with": []
+    },
+    {
+      "find": "FUSANE:Thank you, Ma- Magwaza.",
+      "with": [
+        {
+          "para": "FUSANE: Thank you, Ma-Magwaza."
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGW AZA:How’s the dressmaking, Fusane? FUSANE:All right, Ma-Magwaza.",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: How’s the dressmaking, Fusane?"
+        },
+        {
+          "para": "FUSANE: All right, Ma-Magwaza."
+        }
+      ]
+    },
+    {
+      "find": "MA-MAGWAZA:I’ve always said that you were the best dressmaking pupil I ever had.",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: I’ve always said that you were the best dressmaking pupil I ever had."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:You are too kind. Well, goodbye, Mfundisi.",
+      "with": [
+        {
+          "para": "FUSANE: You are too kind. Well, goodbye, Mfundisi. Goodbye, Ma-Magwaza."
+        }
+      ]
+    },
+    {
+      "find": "Goodbye Ma-Magwaza MA-MAGWAZA:Goodbye, my child.",
+      "with": [
+        {
+          "para": "MA-MAGWAZA: Goodbye, my child."
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:Goodbye. And don’t forget what I told you. I’ll marry you and Nduna yet.",
+      "with": [
+        {
+          "para": "MFUNDISI: Goodbye. And don’t forget what I told you. I’ll marry you and Nduna yet."
+        }
+      ]
+    },
+    {
+      "find": "Exit Fusane.",
+      "with": [
+        {
+          "para": "Exit Fusane."
+        }
+      ]
+    },
+    {
+      "find": "MA-MTETWA:Fusane, if you don’t listen to your father the ancestors will turn their backs on you.",
+      "with": [
+        {
+          "para": "MA-MTETWA: Fusane, if you don’t listen to your father the ancestors will turn their backs on you."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE: Mother. I’ve toldyou- I’m not going to",
+      "with": [
+        {
+          "para": "FUSANE: Mother. I’ve told you — I’m not going to Shabangu."
+        }
+      ]
+    },
+    {
+      "find": "Shabangu.",
+      "with": []
+    },
+    {
+      "find": "MA-MTETWA:And what do you expect your father to do?",
+      "with": [
+        {
+          "para": "MA-MTETWA: And what do you expect your father to do? Think of that."
+        }
+      ]
+    },
+    {
+      "find": "Think of that.",
+      "with": []
+    },
+    {
+      "find": "FUSANE:(emphatically) l’m not going to Shabangu,",
+      "with": [
+        {
+          "para": "FUSANE: (emphatically) I’m not going to Shabangu, Mother."
+        }
+      ]
+    },
+    {
+      "find": "Mother.",
+      "with": []
+    },
+    {
+      "find": "MA·MTETWA (sighs): What do you think I am going to do?",
+      "with": [
+        {
+          "para": "MA-MTETWA (sighs): What do you think I am going to do?"
+        }
+      ]
+    },
+    {
+      "find": "(Change of tone) Tut, tut, Fusane. What’s wrong with Shabangu? He’s not a cripple or anything. He’s old. You can’t blame him for that. He’ll look after you. It’s said that old men make good husbands. Moreover, being old, he won’t trouble you much. He hasn’t even tried...",
+      "with": [
+        {
+          "para": "(Change of tone) Tut, tut, Fusane. What’s wrong with Shabangu? He’s not a cripple or anything. He’s old. You can’t blame him for that. He’ll look after you. It’s said that old men make good husbands. Moreover, being old, he won’t trouble you much. He hasn’t even tried..."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:(desperately): I’d kill him if he tried!",
+      "with": [
+        {
+          "para": "FUSANE: (desperately): I’d kill him if he tried!"
+        }
+      ]
+    },
+    {
+      "find": "MA-MTETWA: That’s what I thought about your father. Look at me, Fusane.",
+      "with": [
+        {
+          "para": "MA-MTETWA: That’s what I thought about your father. Look at me, Fusane."
+        }
+      ]
+    },
+    {
+      "find": "Look at me properly. Do you see anything wrong with me? Is there a mark, a brand on me? You see, nothing’s wrong with me, is there? Well, I was just like you. My father gave me to your father. Here I am. I’ve given birth to you and your brothers. I’ll tell you something else, Fusane-I also had someone I loved. Just like you. It’s hard at first, but one gets used to things...gets used to things...",
+      "with": [
+        {
+          "para": "Look at me properly. Do you see anything wrong with me? Is there a mark, a brand on me? You see, nothing’s wrong with me, is there? Well, I was just like you. My father gave me to your father. Here I am. I’ve given birth to you and your brothers. I’ll tell you something else, Fusane — I also had someone I loved. Just like you. It’s hard at first, but one gets used to things...gets used to things..."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:Did you love him very much, Mother, your sweetheart?",
+      "with": [
+        {
+          "para": "FUSANE: Did you love him very much, Mother, your sweetheart?"
+        }
+      ]
     }
   ],
   "theme": "english",
@@ -800,6 +1302,14 @@
     {
       "find": "“l have been saving that",
       "with": "“I have been saving that"
+    },
+    {
+      "find": "arranged marriages- an old tribal custom - ",
+      "with": "arranged marriages — an old tribal custom — "
+    },
+    {
+      "find": "customs survive -misfits",
+      "with": "customs survive — misfits"
     }
   ],
   "joinBrokenLines": true,
