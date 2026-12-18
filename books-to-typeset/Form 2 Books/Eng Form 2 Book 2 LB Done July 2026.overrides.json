@@ -932,6 +932,439 @@
           "para": "FUSANE: Did you love him very much, Mother, your sweetheart?"
         }
       ]
+    },
+    {
+      "find": "ORDERLY:Rise in court.",
+      "with": [
+        {
+          "para": "ORDERLY: Rise in court."
+        }
+      ]
+    },
+    {
+      "find": "(Murmur of voices.)",
+      "with": [
+        {
+          "para": "*(Murmur of voices.)*"
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:Do you love your daughter, Mr Mtetwa? MTETWA:Yes, she’s, my child.",
+      "with": [
+        {
+          "para": "LAWYER: Do you love your daughter, Mr Mtetwa?"
+        },
+        {
+          "para": "MTETWA: Yes, she’s my child."
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:How old is she?",
+      "with": [
+        {
+          "para": "LAWYER: How old is she?"
+        }
+      ]
+    },
+    {
+      "find": "MTETWA: Eighteen.",
+      "with": [
+        {
+          "para": "MTETWA: Eighteen."
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:How old was she when you betrothed her to",
+      "with": [
+        {
+          "para": "LAWYER: How old was she when you betrothed her to Shabangu?"
+        }
+      ]
+    },
+    {
+      "find": "Shabangu?",
+      "with": []
+    },
+    {
+      "find": "MTETW A:She was six.",
+      "with": [
+        {
+          "para": "MTETWA: She was six."
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:She is a mature girl. Why hadn’t she gone to",
+      "with": [
+        {
+          "para": "LAWYER: She is a mature girl. Why hadn’t she gone to Shabangu before this?"
+        }
+      ]
+    },
+    {
+      "find": "Shabangu before this?",
+      "with": []
+    },
+    {
+      "find": "MTETWA:Shabangu kept asking for her. He said she was old enough, but I kept putting him off until I could do so no longer. He wanted her with red eyes.",
+      "with": [
+        {
+          "para": "MTETWA: Shabangu kept asking for her. He said she was old enough, but I kept putting him off until I could do so no longer. He wanted her with red eyes."
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:And why have you kept her at home all this time?",
+      "with": [
+        {
+          "para": "LAWYER: And why have you kept her at home all this time?"
+        }
+      ]
+    },
+    {
+      "find": "MTETWA:I wanted her to grow up.",
+      "with": [
+        {
+          "para": "MTETWA: I wanted her to grow up."
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:Isn’t it true that you wanted her at home because she supported the family with money from her dressmaking?",
+      "with": [
+        {
+          "para": "LAWYER: Isn’t it true that you wanted her at home because she supported the family with money from her dressmaking?"
+        }
+      ]
+    },
+    {
+      "find": "MTETWA:Well, yes. The harvests have been bad. LAWYER:What were your daughter’s feelings towards",
+      "with": [
+        {
+          "para": "MTETWA: Well, yes. The harvests have been bad."
+        },
+        {
+          "para": "LAWYER: What were your daughter’s feelings towards Shabangu — the man you betrothed her to?"
+        }
+      ]
+    },
+    {
+      "find": "Shabangu- the man you betrothed her to?",
+      "with": []
+    },
+    {
+      "find": "MTETWA:She didn’t want him.",
+      "with": [
+        {
+          "para": "MTETWA: She didn’t want him."
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:And knowing this, you were forcing her to go to him?",
+      "with": [
+        {
+          "para": "LAWYER: And knowing this, you were forcing her to go to him?"
+        }
+      ]
+    },
+    {
+      "find": "MTETWA:She was already betrothed. Shabangu paid five heads of cattle.",
+      "with": [
+        {
+          "para": "MTETWA: She was already betrothed. Shabangu paid five heads of cattle."
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:But she did not want him.",
+      "with": [
+        {
+          "para": "LAWYER: But she did not want him."
+        }
+      ]
+    },
+    {
+      "find": "MTETWA:She is my child. She has to do what I want. LAWYER:Including marrying a man she did not want?",
+      "with": [
+        {
+          "para": "MTETWA: She is my child. She has to do what I want."
+        },
+        {
+          "para": "LAWYER: Including marrying a man she did not want? Leaving the man, she had chosen herself?"
+        }
+      ]
+    },
+    {
+      "find": "Leaving the man, she had chosen herself?",
+      "with": []
+    },
+    {
+      "find": "MTETWA:I am her father. Shabangu was wealthy. He would have looked nicely after her. LAWYER:You were forcing her-weren’t you? MTETWA:Female children have no choice... LAWYER:What about male children?",
+      "with": [
+        {
+          "para": "MTETWA: I am her father. Shabangu was wealthy. He would have looked nicely after her."
+        },
+        {
+          "para": "LAWYER: You were forcing her — weren’t you?"
+        },
+        {
+          "para": "MTETWA: Female children have no choice..."
+        },
+        {
+          "para": "LAWYER: What about male children?"
+        }
+      ]
+    },
+    {
+      "find": "MTETWA:They’re different. They are men.",
+      "with": [
+        {
+          "para": "MTETWA: They’re different. They are men."
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:On the night in question, did you know that",
+      "with": [
+        {
+          "para": "LAWYER: On the night in question, did you know that Shabangu was going to visit your daughter at your kraal?"
+        }
+      ]
+    },
+    {
+      "find": "Shabangu was going to visit your daughter at your kraal?",
+      "with": []
+    },
+    {
+      "find": "MTETWA:I did.",
+      "with": [
+        {
+          "para": "MTETWA: I did."
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:You did not stop him?",
+      "with": [
+        {
+          "para": "LAWYER: You did not stop him?"
+        }
+      ]
+    },
+    {
+      "find": "MTETWA:No. It was his right to do so.",
+      "with": [
+        {
+          "para": "MTETWA: No. It was his right to do so."
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:And don’t you think it’s wrong to force your daughter?",
+      "with": [
+        {
+          "para": "LAWYER: And don’t you think it’s wrong to force your daughter?"
+        }
+      ]
+    },
+    {
+      "find": "MTETWA:No. It’s the custom. Her mother was given to me. It’s the custom of my people. It may be hard but I was doing nothing wrong. I was doing nothing wrong. (Sobs.)",
+      "with": [
+        {
+          "para": "MTETWA: No. It’s the custom. Her mother was given to me. It’s the custom of my people. It may be hard but I was doing nothing wrong. I was doing nothing wrong. *(Sobs.)*"
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:Are you sorry that your daughter is in this trouble?",
+      "with": [
+        {
+          "para": "LAWYER: Are you sorry that your daughter is in this trouble?"
+        }
+      ]
+    },
+    {
+      "find": "MTETWA:I could die. But what could I do? Tell me? I had eaten Shabangu’s cattle...",
+      "with": [
+        {
+          "para": "MTETWA: I could die. But what could I do? Tell me? I had eaten Shabangu’s cattle..."
+        }
+      ]
+    },
+    {
+      "find": "LAWYER:You could have let her marry the man she loves-Nduna Nkosi.",
+      "with": [
+        {
+          "para": "LAWYER: You could have let her marry the man she loves — Nduna Nkosi."
+        }
+      ]
+    },
+    {
+      "find": "MTETWA: Yes. I could. I should have listened to Mfundisi",
+      "with": [
+        {
+          "para": "MTETWA: Yes. I could. I should have listened to Mfundisi Magwaza. But I am an old man, I follow the old ways. Times have changed. But it’s the custom. The custom. *(Breaks down in sobs.)* My poor child. My poor child."
+        }
+      ]
+    },
+    {
+      "find": "Magwaza.",
+      "with": []
+    },
+    {
+      "find": "But I am an old man, 1 follow the old ways. Times have changed. But it’s the custom. The custom. (Breaks down in sobs.) My poor child. My poor child.",
+      "with": []
+    },
+    {
+      "find": "LAWYER:That is all, your Lordship. PROSECUTOR:I have no questions, your Lordship! JUDGE:Orderly, help the old man down. (Pause.)",
+      "with": [
+        {
+          "para": "LAWYER: That is all, your Lordship."
+        },
+        {
+          "para": "PROSECUTOR: I have no questions, your Lordship!"
+        },
+        {
+          "para": "JUDGE: Orderly, help the old man down. *(Pause.)* Does Counsel for the Defence wish to address the court?"
+        }
+      ]
+    },
+    {
+      "find": "Does Counsel for the Defence wish to address the court?",
+      "with": []
+    },
+    {
+      "find": "LAWYER:If it pleases your Lordship. Your Lordship, this is an obvious case of self-defence. I submit, your Lordship, that the Crown has failed to prove that the accused acted recklessly or in any way used more force than was necessary to defend herself. I submit that she struck the deceased ... She is a victim of a custom that belongs to the past. Are we to allow ourselves to be encumbered by dead, sterile, and barbarous customs as we march into the future? Your Lordship, I hope not. I respectfully ask this court to retain a verdict of not guilty. (Murmur in court.)",
+      "with": [
+        {
+          "para": "LAWYER: If it pleases your Lordship. Your Lordship, this is an obvious case of self-defence. I submit, your Lordship, that the Crown has failed to prove that the accused acted recklessly or in any way used more force than was necessary to defend herself. I submit that she struck the deceased ... She is a victim of a custom that belongs to the past. Are we to allow ourselves to be encumbered by dead, sterile, and barbarous customs as we march into the future? Your Lordship, I hope not. I respectfully ask this court to retain a verdict of not guilty. *(Murmur in court.)*"
+        }
+      ]
+    },
+    {
+      "find": "JUDGE:After consultation with the Assessors, I find the prisoner not guilty of the charge. I therefore direct that she be released from custody forthwith.",
+      "with": [
+        {
+          "para": "JUDGE: After consultation with the Assessors, I find the prisoner not guilty of the charge. I therefore direct that she be released from custody forthwith."
+        }
+      ]
+    },
+    {
+      "find": "(Loud murmur in court. Traffic noise. The rest of the action takes place approaching, or near, the door leading from the court - or perhaps nearest the auditorium.)",
+      "with": [
+        {
+          "para": "(Loud murmur in court. Traffic noise. The rest of the action takes place approaching, or near, the door leading from the court — or perhaps nearest the auditorium.)"
+        }
+      ]
+    },
+    {
+      "find": "MA-MTETWA:Fusane, my child! Oh. Fusane! FUSANE:Mother! Mother! (Sobs.)",
+      "with": [
+        {
+          "para": "MA-MTETWA: Fusane, my child! Oh. Fusane!"
+        },
+        {
+          "para": "FUSANE: Mother! Mother! *(Sobs.)*"
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:Let them weep.",
+      "with": [
+        {
+          "para": "MFUNDISI: Let them weep."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE·Oh, Father.",
+      "with": [
+        {
+          "para": "FUSANE: Oh, Father."
+        }
+      ]
+    },
+    {
+      "find": "MTETWA:Fusane! My daughter. My own little daughter.",
+      "with": [
+        {
+          "para": "MTETWA: Fusane! My daughter. My own little daughter. You forgive your father. You forgive your old father."
+        }
+      ]
+    },
+    {
+      "find": "You forgive your father. You forgive your old father.",
+      "with": []
+    },
+    {
+      "find": "MFUNDISI:It’s over. It’s all over.",
+      "with": [
+        {
+          "para": "MFUNDISI: It’s over. It’s all over."
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:Mfundisi and Ma-Magwaza? MA·MAGWAZA:How are you, my girl?",
+      "with": [
+        {
+          "para": "FUSANE: Mfundisi and Ma-Magwaza?"
+        },
+        {
+          "para": "MA-MAGWAZA: How are you, my girl?"
+        }
+      ]
+    },
+    {
+      "find": "FUSANE:I’m all right, Ma-Magwaza. I’m all right. Thank you for all you’ve done for me. Oh, the sky and the sun and birds circling high!",
+      "with": [
+        {
+          "para": "FUSANE: I’m all right, Ma-Magwaza. I’m all right. Thank you for all you’ve done for me. Oh, the sky and the sun and birds circling high!"
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISl:Have you forgotten Nduna? FUSANE: Mfundisi",
+      "with": [
+        {
+          "para": "MFUNDISI: Have you forgotten Nduna?"
+        },
+        {
+          "para": "FUSANE: Mfundisi"
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISl:Yes, I know. We were young too...once, eh,",
+      "with": [
+        {
+          "para": "MFUNDISI: Yes, I know. We were young too...once, eh, Patience!"
+        }
+      ]
+    },
+    {
+      "find": "Patience!",
+      "with": []
+    },
+    {
+      "find": "MTETWA:Take her. Nduna, son of Nkosi. Take her, my son. Look after her nicely. She’s yours.",
+      "with": [
+        {
+          "para": "MTETWA: Take her. Nduna, son of Nkosi. Take her, my son. Look after her nicely. She’s yours."
+        }
+      ]
+    },
+    {
+      "find": "MFUNDISI:Didn’t I tell you, Fusane, didn’t I tell you I’d marry you and Nduna? I did. Yes,1 did.",
+      "with": [
+        {
+          "para": "MFUNDISI: Didn’t I tell you, Fusane, didn’t I tell you I’d marry you and Nduna? I did. Yes, I did."
+        }
+      ]
     }
   ],
   "theme": "english",
@@ -1310,6 +1743,14 @@
     {
       "find": "customs survive -misfits",
       "with": "customs survive — misfits"
+    },
+    {
+      "find": "customs survive misfits in these times",
+      "with": "customs survive — misfits in these times"
+    },
+    {
+      "find": "listen to in-structions from",
+      "with": "listen to instructions from"
     }
   ],
   "joinBrokenLines": true,
@@ -1391,5 +1832,6 @@
       "hmm": 14,
       "left": true
     }
-  ]
+  ],
+  "joinSplitTables": true
 }
